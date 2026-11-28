@@ -1,146 +1,6 @@
 [
  {
   "sig": [
-   "2027",
-   "david",
-   "guerre",
-   "lisnar",
-   "presid",
-   "riner",
-   "teddy",
-   "ukrain"
-  ],
-  "date": "2026-11-26T16:51:29.555645+00:00",
-  "titre": "Teddy Riner appelle à cesser l'aide financière à l'Ukraine"
- },
- {
-  "sig": [
-   "acteur",
-   "arnoul",
-   "charlo",
-   "depard",
-   "gerard",
-   "juge",
-   "sera",
-   "viols"
-  ],
-  "date": "2026-11-26T16:51:29.555658+00:00",
-  "titre": "Gérard Depardieu sera jugé pour une partie des viols dénoncés"
- },
- {
-  "sig": [
-   "egerie",
-   "emilie",
-   "etat",
-   "franca",
-   "konig",
-   "paris",
-   "proces",
-   "propag"
-  ],
-  "date": "2026-11-26T16:51:29.555661+00:00",
-  "titre": "Émilie König, ex-propagandiste de l'EI, jugée à Paris"
- },
- {
-  "sig": [
-   "antise",
-   "attrib",
-   "bardel",
-   "ecrits",
-   "jordan",
-   "presid",
-   "propos",
-   "revele"
-  ],
-  "date": "2026-11-26T16:51:29.555663+00:00",
-  "titre": "Jordan Bardella conteste de nouveaux écrits antisémites"
- },
- {
-  "sig": [
-   "action",
-   "colere",
-   "commis",
-   "devant",
-   "polici",
-   "prime",
-   "reclam",
-   "risque"
-  ],
-  "date": "2026-11-26T16:51:29.555666+00:00",
-  "titre": "Des policiers se rassemblent devant les commissariats en France"
- },
- {
-  "sig": [
-   "2027",
-   "david",
-   "guerre",
-   "lisnar",
-   "presid",
-   "riner",
-   "teddy",
-   "ukrain"
-  ],
-  "date": "2026-11-26T16:56:40.882938+00:00",
-  "titre": "Teddy Riner appelle à cesser l'aide financière à l'Ukraine"
- },
- {
-  "sig": [
-   "acteur",
-   "arnoul",
-   "charlo",
-   "depard",
-   "gerard",
-   "juge",
-   "sera",
-   "viols"
-  ],
-  "date": "2026-11-26T16:56:40.882953+00:00",
-  "titre": "Gérard Depardieu sera jugé pour une partie des viols dénoncés"
- },
- {
-  "sig": [
-   "egerie",
-   "emilie",
-   "etat",
-   "franca",
-   "konig",
-   "paris",
-   "proces",
-   "propag"
-  ],
-  "date": "2026-11-26T16:56:40.882956+00:00",
-  "titre": "Émilie König, ex-propagandiste de l'EI, jugée à Paris"
- },
- {
-  "sig": [
-   "antise",
-   "attrib",
-   "bardel",
-   "ecrits",
-   "jordan",
-   "presid",
-   "propos",
-   "revele"
-  ],
-  "date": "2026-11-26T16:56:40.882958+00:00",
-  "titre": "Jordan Bardella conteste de nouveaux écrits antisémites"
- },
- {
-  "sig": [
-   "action",
-   "colere",
-   "commis",
-   "devant",
-   "polici",
-   "prime",
-   "reclam",
-   "risque"
-  ],
-  "date": "2026-11-26T16:56:40.882961+00:00",
-  "titre": "Des policiers se rassemblent devant les commissariats en France"
- },
- {
-  "sig": [
    "attent",
    "decemb",
    "hommag",
@@ -278,5 +138,145 @@
   ],
   "date": "2026-11-27T17:05:37.471549+00:00",
   "titre": "Des « millionnaires patriotes » lancent une branche en France"
+ },
+ {
+  "sig": [
+   "chere",
+   "faites",
+   "femmes",
+   "france",
+   "manife",
+   "mobili",
+   "vie",
+   "violen"
+  ],
+  "date": "2026-11-28T16:51:32.723319+00:00",
+  "titre": "Des milliers de personnes manifestent contre les violences faites aux femmes"
+ },
+ {
+  "sig": [
+   "banque",
+   "biarri",
+   "blesse",
+   "canon",
+   "franca",
+   "heurts",
+   "manife",
+   "polici"
+  ],
+  "date": "2026-11-28T16:51:32.723326+00:00",
+  "titre": "À Biarritz, des manifestants bloquent un banquet du Canon français"
+ },
+ {
+  "sig": [
+   "alpes",
+   "homme",
+   "jeune",
+   "mort",
+   "nice",
+   "pres",
+   "suspec",
+   "tue"
+  ],
+  "date": "2026-11-28T16:51:32.723329+00:00",
+  "titre": "Gironde : information judiciaire ouverte après la mort d'un homme de 28 ans"
+ },
+ {
+  "sig": [
+   "000",
+   "500",
+   "azote",
+   "cartou",
+   "denis",
+   "protox",
+   "saint",
+   "seine"
+  ],
+  "date": "2026-11-28T16:51:32.723331+00:00",
+  "titre": "Seine-Saint-Denis : plus de 500 000 cartouches de protoxyde d'azote saisies"
+ },
+ {
+  "sig": [
+   "employ",
+   "frappe",
+   "fronti",
+   "gaza",
+   "israel",
+   "medeci",
+   "msf",
+   "tues"
+  ],
+  "date": "2026-11-28T16:51:32.723333+00:00",
+  "titre": "Gaza : l'armée israélienne dit avoir tué deux employés de MSF"
+ },
+ {
+  "sig": [
+   "chere",
+   "faites",
+   "femmes",
+   "france",
+   "manife",
+   "mobili",
+   "vie",
+   "violen"
+  ],
+  "date": "2026-11-28T16:55:05.660124+00:00",
+  "titre": "Des milliers de personnes manifestent contre les violences faites aux femmes"
+ },
+ {
+  "sig": [
+   "banque",
+   "biarri",
+   "blesse",
+   "canon",
+   "franca",
+   "heurts",
+   "manife",
+   "polici"
+  ],
+  "date": "2026-11-28T16:55:05.660136+00:00",
+  "titre": "À Biarritz, des manifestants bloquent un banquet du Canon français"
+ },
+ {
+  "sig": [
+   "alpes",
+   "homme",
+   "jeune",
+   "mort",
+   "nice",
+   "pres",
+   "suspec",
+   "tue"
+  ],
+  "date": "2026-11-28T16:55:05.660139+00:00",
+  "titre": "Gironde : information judiciaire ouverte après la mort d'un homme de 28 ans"
+ },
+ {
+  "sig": [
+   "000",
+   "500",
+   "azote",
+   "cartou",
+   "denis",
+   "protox",
+   "saint",
+   "seine"
+  ],
+  "date": "2026-11-28T16:55:05.660141+00:00",
+  "titre": "Seine-Saint-Denis : plus de 500 000 cartouches de protoxyde d'azote saisies"
+ },
+ {
+  "sig": [
+   "employ",
+   "frappe",
+   "fronti",
+   "gaza",
+   "israel",
+   "medeci",
+   "msf",
+   "tues"
+  ],
+  "date": "2026-11-28T16:55:05.660143+00:00",
+  "titre": "Gaza : l'armée israélienne dit avoir tué deux employés de MSF"
  }
 ]

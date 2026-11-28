@@ -1,486 +1,5 @@
 [
  {
-  "date": "2026-11-06T17:18:11.632442+00:00",
-  "edition": "2026-11-06T17:51:28.596999+01:00",
-  "semaine": false,
-  "titre": "Alertes à la bombe : une vague de fausses alertes touche l'Europe",
-  "texte": "En Europe, une nouvelle série de fausses alertes à la bombe perturbe le trafic aérien. Au moins vingt vols ont été visés jeudi, selon plusieurs médias.",
-  "iso": [
-   "MONDE"
-  ],
-  "pays": "Monde",
-  "sources": [
-   "20 Minutes",
-   "20 Minutes France",
-   "BFMTV",
-   "Courrier international",
-   "France 24",
-   "La Dépêche",
-   "Le Figaro",
-   "Le Figaro France",
-   "Le Monde",
-   "Le Parisien",
-   "Le Progrès",
-   "Midi Libre",
-   "Nice-Matin",
-   "Ouest-France",
-   "RFI",
-   "RTS",
-   "franceinfo",
-   "franceinfo faits divers"
-  ],
-  "liens": {
-   "20 Minutes": "https://www.20minutes.fr/monde/russie/4260993-20261106-france-irlande-republique-tcheque-nouvelle-vague-alertes-bombe-vols-commerciaux?at_medium=display&at_campaign=149",
-   "20 Minutes France": "https://www.20minutes.fr/monde/russie/4260876-20261106-quoi-male-state-group-masculinistes-russes-peut-etre-lies-alertes-bombe?at_medium=display&at_campaign=149",
-   "BFMTV": "https://www.bfmtv.com/international/asie/russie/mysogine-raciste-et-homophoque-qu-est-ce-que-l-etat-masculin-groupe-masculiniste-russe-qui-dement-etre-a-l-origine-de-fausses-alertes-a-la-bombe-contre-des-aeroports-europeens_AV-202611060644.html",
-   "Courrier international": "https://www.courrierinternational.com/article/destabilisation-une-nouvelle-vague-d-e-mails-malveillants-perturbe-le-trafic-aerien-europeen_285486",
-   "France 24": "https://www.france24.com/fr/vid%C3%A9o/20261106-alertes-%C3%A0-la-bombe-le-ciel-europ%C3%A9en-sous-tension",
-   "La Dépêche": "https://www.ladepeche.fr/2026/11/06/alertes-a-la-bombe-dans-une-vingtaine-davions-en-europe-quest-ce-que-letat-masculin-ce-mouvement-russe-dultra-droite-qui-serait-a-lorigine-de-ces-13639177.php",
-   "Le Figaro": "https://www.lefigaro.fr/international/alertes-a-la-bombe-attaques-cyber-survols-de-drones-la-guerre-hybride-s-intensifie-en-europe-20261105",
-   "Le Figaro France": "https://www.lefigaro.fr/conjoncture/une-nouvelle-fausse-alerte-a-la-bombe-vise-un-vol-ryanair-au-depart-de-lisbonne-20261106",
-   "Le Monde": "https://www.lemonde.fr/international/article/2026/11/06/alertes-a-la-bombe-quatre-vols-commerciaux-survolant-la-france-se-sont-poses-sans-encombre_6807787_3210.html",
-   "Le Parisien": "https://www.leparisien.fr/international/alertes-a-la-bombe-en-europe-qui-est-letat-masculin-ce-groupe-russe-qui-pourrait-etre-implique-dans-les-menaces-06-11-2026-C4IRCM7FHBHRDGLH6DWTOOMSKI.php",
-   "Le Progrès": "https://www.leprogres.fr/faits-divers-justice/2026/11/06/une-campagne-coordonnee-apres-les-avions-plusieurs-medias-evacues-pour-des-alertes-a-la-bombe",
-   "Midi Libre": "https://www.midilibre.fr/2026/11/06/alertes-a-la-bombe-au-lycee-clemenceau-a-montpellier-les-deux-lyceennes-placees-en-garde-a-vue-ont-ete-liberees-une-enquete-preliminaire-ouverte-13640077.php",
-   "Nice-Matin": "https://www.nicematin.com/societe/transports/lisbonne-prague-rome-une-nouvelle-vague-de-fausses-alertes-a-la-bombe-agite-l-europe-ce-vendredi-10754652",
-   "Ouest-France": "https://www.ouest-france.fr/gaming/pokemon/cartes-pokemon/coffret-collector-pokemon-30-ans-des-fans-passent-la-nuit-dehors-pour-obtenir-les-fameux-boosters-df761f7e-d9cb-11f1-a45f-49114163a350?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-   "RFI": "https://www.rfi.fr/fr/%C3%A9conomie/20261106-fausses-alertes-%C3%A0-la-bombe-l-europe-vis%C3%A9e-par-une-s%C3%A9rie-de-menaces-une-enqu%C3%AAte-en-cours",
-   "RTS": "https://www.rts.ch/info/monde/2026/article/11-vols-a-nouveau-vises-par-des-alertes-a-la-bombe-en-europe-29407850.html?rts_source=rss_t",
-   "franceinfo": "https://www.franceinfo.fr/monde/russie/fausse-alerte-a-la-bombe-un-groupuscule-russe-en-cause_8270486.html#xtor=RSS-3-%5Bgeneral%5D",
-   "franceinfo faits divers": "https://www.franceinfo.fr/faits-divers/alertes-a-la-bombe-qui-menace-les-avions-europeens_8271035.html#xtor=RSS-3-%5Bgeneral%5D"
-  },
-  "score": 162.99922894583332,
-  "personne": null,
-  "sig": [
-   "alerte",
-   "avions",
-   "bombe",
-   "etat",
-   "europe",
-   "fausse",
-   "mascul",
-   "russe"
-  ],
-  "youtube": "AuZ0WQo6q7c",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-06T17:18:11.632475+00:00",
-  "edition": "2026-11-06T17:51:28.596999+01:00",
-  "semaine": false,
-  "titre": "Un car sort de la route dans l'Ain, deux morts",
-  "texte": "Dans l'Ain, un car régional est sorti de route vendredi matin, près de Bourg-en-Bresse. L'accident a fait deux morts, une fillette de sept ans et un jeune homme de dix-huit ans, selon le ministre des Transports.",
-  "iso": [
-   "FRA"
-  ],
-  "pays": "France",
-  "sources": [
-   "20 Minutes France",
-   "BFMTV",
-   "DNA",
-   "France 24",
-   "France 3 Régions",
-   "L'Est Républicain",
-   "La Dépêche",
-   "Le Figaro France",
-   "Le Monde France",
-   "Le Parisien",
-   "Le Progrès",
-   "Midi Libre",
-   "Nice-Matin",
-   "Sud Ouest",
-   "franceinfo France",
-   "franceinfo faits divers"
-  ],
-  "liens": {
-   "20 Minutes France": "https://www.20minutes.fr/faits_divers/4260851-20261106-bourg-bresse-accident-car-fait-plusieurs-victimes?at_medium=display&at_campaign=149",
-   "BFMTV": "https://www.bfmtv.com/politique/elysee/la-nation-est-a-leurs-cotes-emmanuel-macron-adresse-ses-pensees-aux-victimes-et-a-leurs-proches-apres-le-terrible-accident-de-car-dans-l-ain_AN-202611060652.html",
-   "DNA": "https://www.dna.fr/faits-divers-justice/2026/11/06/accident-de-car-dans-l-ain-plusieurs-victimes-a-deplorer-suivez-notre-direct",
-   "France 24": "https://www.france24.com/fr/vid%C3%A9o/20261106-accident-de-car-dans-l-ain-deux-morts-dont-une-enfant-de-7-ans",
-   "France 3 Régions": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/ain/bourg-bresse/grave-accident-de-car-pres-de-bourg-en-bresse-de-nombreux-blesses-un-plan-de-crise-active-par-la-prefecture-3445206.html",
-   "L'Est Républicain": "https://www.estrepublicain.fr/faits-divers-justice/2026/11/06/accident-de-car-dans-l-ain-plusieurs-victimes-a-deplorer-suivez-notre-direct",
-   "La Dépêche": "https://www.ladepeche.fr/2026/11/06/accident-mortel-dun-car-dans-lain-deux-morts-chauffeur-hospitalise-ce-que-lon-sait-du-drame-survenu-pres-de-bourg-en-bresse-13639805.php",
-   "Le Figaro France": "https://www.lefigaro.fr/lyon/attention-accrochez-vous-les-bouleversants-recits-de-l-accident-de-car-mortel-dans-l-ain-20261106",
-   "Le Monde France": "https://www.lemonde.fr/societe/article/2026/11/06/un-accident-de-car-pres-de-bourg-en-bresse-fait-plusieurs-victimes_6807748_3224.html",
-   "Le Parisien": "https://www.leparisien.fr/faits-divers/il-a-commence-a-accelerer-puis-a-freiner-il-netait-pas-bien-le-chauffeur-du-car-accidente-dans-lain-victime-dun-malaise-06-11-2026-WBDQQPY6KRCKTEQH67I5LVS7VQ.php",
-   "Le Progrès": "https://www.leprogres.fr/faits-divers-justice/2026/11/06/un-grave-accident-de-car-s-est-produit-ce-matin",
-   "Midi Libre": "https://www.midilibre.fr/2026/11/06/accident-de-car-dans-lain-depistages-ethylotest-de-demarrage-quelles-sont-les-mesures-de-controle-des-conducteurs-de-transports-en-commun-13640062.php",
-   "Nice-Matin": "https://www.nicematin.com/faits-divers/un-grand-traumatisme-le-bilan-de-l-accident-de-car-dans-l-ain-s-eleve-a-deux-morts-dont-une-enfant-de-7-ans-une-enquete-ouverte-pour-homicide-routier-10754666",
-   "Sud Ouest": "https://www.sudouest.fr/faits-divers/accident-de-car-dans-l-ain-un-coup-de-volant-tres-fort-avant-la-chute-dans-un-fosse-une-passagere-raconte-31415806.php",
-   "franceinfo France": "https://www.franceinfo.fr/faits-divers/accident/direct-accident-d-un-car-scolaire-dans-l-ain-deux-enfants-sont-morts-le-ministre-des-transports-attendu-sur-place_8270534.html#xtor=RSS-3-%5Bgeneral%5D",
-   "franceinfo faits divers": "https://www.franceinfo.fr/faits-divers/accident-de-car-2-morts-et-16-blesses_8271047.html#xtor=RSS-3-%5Bgeneral%5D"
-  },
-  "score": 122.99922875277778,
-  "personne": null,
-  "sig": [
-   "accide",
-   "ain",
-   "blesse",
-   "bourg",
-   "dont",
-   "jeune",
-   "morts",
-   "pres"
-  ],
-  "youtube": "AuZ0WQo6q7c",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-06T17:18:11.632484+00:00",
-  "edition": "2026-11-06T17:51:28.596999+01:00",
-  "semaine": false,
-  "titre": "Manifestation à Paris : une journaliste de Politis frappée",
-  "texte": "À Paris, le journal Politis accuse la police d'avoir frappé l'une de ses journalistes lors de la manifestation du 5 novembre. Selon l'hebdomadaire, qui annonce porter plainte, elle portait un brassard presse.",
-  "iso": [
-   "FRA"
-  ],
-  "pays": "France",
-  "sources": [
-   "La Dépêche",
-   "Le Figaro France",
-   "Le Parisien",
-   "Midi Libre",
-   "Sud Ouest",
-   "actu.fr",
-   "franceinfo faits divers"
-  ],
-  "liens": {
-   "La Dépêche": "https://www.ladepeche.fr/2026/11/06/direct-presidentielle-2027-pourle-lfi-manuel-bompard-le-gouvernement-va-devoir-sortir-du-mepris-du-deni-et-apporter-des-reponses-concretes-13637890.php",
-   "Le Figaro France": "https://www.lefigaro.fr/actualite-france/manifestation-du-7-novembre-quel-sera-le-parcours-du-cortege-parisien-20261106",
-   "Le Parisien": "https://www.leparisien.fr/societe/colere-sociale-manifestations-parcours-a-paris-a-quoi-sattendre-pour-la-mobilisation-du-samedi-7-novembre-06-11-2026-YZHWGVJLYZHO3DCWRNBLJVPZPU.php",
-   "Midi Libre": "https://www.midilibre.fr/2026/11/06/mobilisation-du-5-novembre-lampleur-du-mouvement-loblige-sebastien-lecornu-prevoit-une-conference-sociale-avec-les-syndicats-et-le-patronat-lundi-13639210.php",
-   "Sud Ouest": "https://www.sudouest.fr/culture/medias/ils-veulent-que-je-me-taise-qui-est-yoani-sanchez-la-journaliste-arretee-a-cuba-et-qui-denonce-la-censure-de-la-police-politique-31415748.php",
-   "actu.fr": "https://actu.fr/auvergne-rhone-alpes/lyon_69123/un-commandant-de-police-roue-de-coups-devant-ce-lycee-de-lyon-ce-qu-il-s-est-il-passe_65026910.html",
-   "franceinfo faits divers": "https://www.franceinfo.fr/faits-divers/police/politis-accuse-la-police-d-avoir-roue-de-coups-une-de-ses-journalistes-lors-de-la-manifestation-parisienne-du-5-novembre_8271092.html#xtor=RSS-3-%5Bgeneral%5D"
-  },
-  "score": 107.9992290625,
-  "personne": null,
-  "sig": [
-   "confer",
-   "manife",
-   "mobili",
-   "novemb",
-   "parcou",
-   "police",
-   "politi",
-   "social"
-  ],
-  "youtube": "AuZ0WQo6q7c",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-06T17:18:11.632490+00:00",
-  "edition": "2026-11-06T17:51:28.596999+01:00",
-  "semaine": false,
-  "titre": "La France insoumise publie son programme pour 2027",
-  "texte": "La France insoumise publie son programme pour la présidentielle 2027, comportant 1 069 mesures.",
-  "iso": [
-   "FRA"
-  ],
-  "pays": "France",
-  "sources": [
-   "BFMTV",
-   "France 24",
-   "La Dépêche",
-   "Le Parisien",
-   "Sud Ouest"
-  ],
-  "liens": {
-   "BFMTV": "https://www.bfmtv.com/economie/entreprises/energie/jean-luc-melenchon-balaie-le-programme-epr2-la-france-insoumise-veut-sortir-des-energies-fossiles-avant-2050-mais-aussi-du-nucleaire-pour-passer-au-100-renouvelables_AV-202611060653.html",
-   "France 24": "https://www.france24.com/fr/france/20261106-france-insoumise-jean-luc-melenchon-presente-programme-presidentielle-2027-fidele-volonte-rupture-lfi",
-   "La Dépêche": "https://www.ladepeche.fr/2026/11/06/presidentielle-2027-de-la-retraite-a-60-ans-au-smic-a-1-700-euros-que-propose-jean-luc-melenchon-dans-son-programme-13639985.php",
-   "Le Parisien": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-liberte-egalite-solidarite-jean-luc-melenchon-devoile-une-nouvelle-affiche-de-campagne-06-11-2026-B6WRBL2BNNHSPFP7JVDPYCLSNI.php",
-   "Sud Ouest": "https://www.sudouest.fr/elections/presidentielle/info-sud-ouest-jean-lassalle-a-collecte-50-000-euros-et-lance-son-operation-parrainages-pour-etre-candidat-a-la-presidentielle-2027-31383653.php"
-  },
-  "score": 97.99922903694444,
-  "personne": "Jean-Luc Mélenchon",
-  "sig": [
-   "2027",
-   "campag",
-   "candid",
-   "jean",
-   "luc",
-   "melenc",
-   "presid",
-   "progra"
-  ],
-  "youtube": "AuZ0WQo6q7c",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-06T17:18:11.632497+00:00",
-  "edition": "2026-11-06T17:51:28.596999+01:00",
-  "semaine": false,
-  "titre": "Los Angeles élit Nithya Raman, figure de la gauche démocrate",
-  "texte": "À Los Angeles, Nithya Raman, issue de l'aile gauche démocrate, a été élue maire, battant la sortante Karen Bass.",
-  "iso": [
-   "USA"
-  ],
-  "pays": "États-Unis",
-  "sources": [
-   "20 Minutes",
-   "20 Minutes France",
-   "Courrier international",
-   "France 24",
-   "Le Monde",
-   "Le Monde France",
-   "RFI",
-   "RTS",
-   "franceinfo"
-  ],
-  "liens": {
-   "20 Minutes": "https://www.20minutes.fr/monde/etats-unis/4260805-20261106-etats-unis-elections-truquees-trump-furax-crie-scandale?at_medium=display&at_campaign=149",
-   "20 Minutes France": "https://www.20minutes.fr/monde/etats-unis/4260658-20261106-midterms-quoi-millennial-optimism-revivifie-defaite-donald-trump?at_medium=display&at_campaign=149",
-   "Courrier international": "https://www.courrierinternational.com/article/etats-unis-la-socialiste-nithya-raman-elue-maire-de-los-angeles-dans-les-pas-de-zohran-mamdani_285472",
-   "France 24": "https://www.france24.com/fr/vid%C3%A9o/20261106-%C3%A9tats-unis-apr%C3%A8s-les-midterms-quel-candidat-pour-unir-les-d%C3%A9mocrates",
-   "Le Monde": "https://www.lemonde.fr/international/article/2026/11/06/midterms-2026-l-espoir-ravive-des-gauches-latino-americaines-apres-la-victoire-des-democrates_6807788_3210.html",
-   "Le Monde France": "https://www.lemonde.fr/international/article/2026/11/06/midterms-2026-le-droit-a-l-avortement-conforte-dans-plusieurs-etats-sauf-en-idaho_6807813_3210.html",
-   "RFI": "https://www.rfi.fr/fr/am%C3%A9riques/20261106-%C3%A9tats-unis-nithya-raman-la-nouvelle-maire-de-los-angeles-issue-de-l-aile-gauche-du-parti-d%C3%A9mocrate",
-   "RTS": "https://www.rts.ch/info/monde/2026/article/midterms-2026-donald-trump-denonce-des-elections-truquees-29407527.html?rts_source=rss_t",
-   "franceinfo": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/il-y-a-donc-maintenant-de-l-espoir-que-pourrait-changer-pour-l-ukraine-la-victoire-des-democrates-aux-midterms-2026-aux-etats-unis_8269337.html#xtor=RSS-3-%5Bgeneral%5D"
-  },
-  "score": 97.31043006666667,
-  "personne": "Nithya Raman",
-  "sig": [
-   "2026",
-   "democr",
-   "donald",
-   "etats",
-   "midter",
-   "trump",
-   "unis",
-   "victoi"
-  ],
-  "youtube": "AuZ0WQo6q7c",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-06T22:48:16.525319+00:00",
-  "edition": "2026-11-06T23:23:19.576223+01:00",
-  "semaine": false,
-  "titre": "Une journaliste de Politis dit avoir été frappée par la police",
-  "texte": "À Paris, lors de la manifestation du 5 novembre, l'hebdomadaire Politis accuse la police d'avoir frappé l'une de ses journalistes à coups de matraque. Le journal annonce porter plainte.",
-  "iso": [
-   "FRA"
-  ],
-  "pays": "France",
-  "sources": [
-   "DNA",
-   "La Dépêche",
-   "Le Figaro France",
-   "Le Parisien",
-   "Midi Libre",
-   "Sud Ouest",
-   "actu.fr",
-   "franceinfo faits divers"
-  ],
-  "liens": {
-   "DNA": "https://www.dna.fr/faits-divers-justice/2026/11/06/appels-a-manifester-les-prefets-invoquent-des-raisons-de-craindre-des-debordements-ce-samedi-7-novembre",
-   "La Dépêche": "https://www.ladepeche.fr/2026/11/06/attaque-a-lacide-en-pleine-manifestation-a-toulouse-ce-5-novembre-24-crs-asperges-un-policier-touche-aux-yeux-13640086.php",
-   "Le Figaro France": "https://www.lefigaro.fr/actualite-france/manifestation-du-7-novembre-quel-sera-le-parcours-du-cortege-parisien-20261106",
-   "Le Parisien": "https://www.leparisien.fr/paris-75/manifestation-du-5-novembre-deux-journalistes-deposent-plainte-apres-avoir-ete-frappees-par-des-crs-place-de-la-nation-a-paris-06-11-2026-DRHIXEGYFVHSPHAYD5SXE6XF2U.php",
-   "Midi Libre": "https://www.midilibre.fr/2026/11/06/manifestation-du-7-novembre-rassemblements-interdits-ou-autorises-traces-des-corteges-a-quoi-sattendre-demain-en-occitanie-13640119.php",
-   "Sud Ouest": "https://www.sudouest.fr/economie/social/manifestation-du-7-novembre-corteges-syndicaux-manifestations-des-gilets-jaunes-dispositif-securitaire-a-quoi-s-attendre-ce-samedi-31418961.php",
-   "actu.fr": "https://actu.fr/ile-de-france/paris_75056/le-maire-de-paris-propose-que-les-noms-de-zyed-et-bouna-morts-en-2005-a-clichy-sous-bois-figurent-place-de-la-nation_65029112.html",
-   "franceinfo faits divers": "https://www.franceinfo.fr/faits-divers/police/politis-accuse-la-police-d-avoir-roue-de-coups-une-de-ses-journalistes-lors-de-la-manifestation-parisienne-du-5-novembre_8271092.html#xtor=RSS-3-%5Bgeneral%5D"
-  },
-  "score": 117.99930351333333,
-  "personne": null,
-  "sig": [
-   "attend",
-   "corteg",
-   "crs",
-   "journa",
-   "manife",
-   "novemb",
-   "polici",
-   "toulou"
-  ],
-  "youtube": "vbmEO2QIXqQ",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-06T22:48:16.525336+00:00",
-  "edition": "2026-11-06T23:23:19.576223+01:00",
-  "semaine": false,
-  "titre": "Un accident de car fait au moins deux morts dans l'Ain",
-  "texte": "Dans l'Ain, à Lent, un car scolaire a fait une sortie de route vendredi matin. Au moins deux personnes sont mortes et une vingtaine ont été blessées. Le chauffeur, qui dit s'être assoupi au volant, a été placé en garde à vue.",
-  "iso": [
-   "FRA"
-  ],
-  "pays": "France",
-  "sources": [
-   "20 Minutes France",
-   "BFMTV",
-   "DNA",
-   "L'Est Républicain",
-   "La Dépêche",
-   "Le Dauphiné",
-   "Le Parisien",
-   "Le Progrès",
-   "Midi Libre",
-   "RTS",
-   "franceinfo faits divers"
-  ],
-  "liens": {
-   "20 Minutes France": "https://www.20minutes.fr/faits_divers/4261082-20261106-accident-car-ain-bilan-causes-enquete-point-drame-fait-moins-deux-morts?at_medium=display&at_campaign=149",
-   "BFMTV": "https://www.bfmtv.com/police-justice/video-accident-de-car-mortel-dans-l-ain-retour-sur-ce-qu-il-s-est-passe_VN-202611060923.html",
-   "DNA": "https://www.dna.fr/faits-divers-justice/2026/11/06/deux-morts-dont-une-fillette-dans-un-accident-de-car-a-lent-le-choc-face-a-un-drame-terrible",
-   "L'Est Républicain": "https://www.estrepublicain.fr/faits-divers-justice/2026/11/06/accident-de-car-plusieurs-victimes-annoncees-le-ministre-se-rend-sur-place",
-   "La Dépêche": "https://www.ladepeche.fr/2026/11/06/accident-mortel-dun-car-dans-lain-le-chauffeur-age-de-26-ans-se-serait-assoupi-au-volant-lhomme-encore-hospitalise-a-ete-place-en-garde-a-vue-13640154.php",
-   "Le Dauphiné": "https://www.ledauphine.com/faits-divers-justice/2026/11/06/beaune-puisseguin-avant-le-drame-dans-l-ain-ces-accidents-de-car-meurtriers-survenus-en-france",
-   "Le Parisien": "https://www.leparisien.fr/faits-divers/on-a-vu-le-bus-deriver-puis-le-choc-scene-de-cauchemar-dans-lain-apres-laccident-mortel-dun-car-06-11-2026-5C24YQVKGJEI3GGDCLFJD2EGI4.php",
-   "Le Progrès": "https://www.leprogres.fr/faits-divers-justice/2026/11/06/apres-l-accident-mortel-d-un-car-le-maire-de-lent-face-a-une-scene-d-horreur",
-   "Midi Libre": "https://www.midilibre.fr/2026/11/06/en-direct-accident-de-car-scolaire-dans-lain-deux-morts-dont-un-enfant-16-personnes-blessees-suivez-les-dernieres-informations-13639477.php",
-   "RTS": "https://www.rts.ch/info/monde/2026/article/bourg-en-bresse-un-accident-de-car-fait-plusieurs-victimes-29407669.html?rts_source=rss_t",
-   "franceinfo faits divers": "https://www.franceinfo.fr/faits-divers/accident/deux-morts-une-enquete-ouverte-ce-que-l-on-sait-de-l-accident-de-car-pres-de-bourg-en-bresse-dans-l-ain_8270546.html#xtor=RSS-3-%5Bgeneral%5D"
-  },
-  "score": 107.99930368416666,
-  "personne": null,
-  "sig": [
-   "accide",
-   "ain",
-   "assoup",
-   "chauff",
-   "drame",
-   "fillet",
-   "morts",
-   "serait"
-  ],
-  "youtube": "vbmEO2QIXqQ",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-06T22:48:16.525342+00:00",
-  "edition": "2026-11-06T23:23:19.576223+01:00",
-  "semaine": false,
-  "titre": "Trump nomme Stephen Miller directeur de cabinet",
-  "texte": "À Washington, Donald Trump nomme Stephen Miller, un proche conseiller, au poste stratégique de directeur de cabinet. Ce choix intervient après la défaite républicaine aux élections de mi-mandat.",
-  "iso": [
-   "USA"
-  ],
-  "pays": "États-Unis",
-  "sources": [
-   "BFMTV",
-   "Courrier international",
-   "France 24",
-   "L'Est Républicain",
-   "Le Dauphiné",
-   "Le Figaro",
-   "Le Monde France",
-   "Le Parisien",
-   "Sud Ouest"
-  ],
-  "liens": {
-   "BFMTV": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-donald-trump-nomme-son-proche-conseiller-stephen-miller-au-poste-strategique-de-directeur-de-cabinet_VN-202611060937.html",
-   "Courrier international": "https://www.courrierinternational.com/article/etats-unis-les-marches-boursiers-essores-par-la-victoire-democrate-aux-midterms_285461",
-   "France 24": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261106-r%C3%A9sultats-des-midterms-cons%C3%A9quences-sur-la-politique-%C3%A9trang%C3%A8re-us-et-mobilisation-sociale-en-france",
-   "L'Est Républicain": "https://www.estrepublicain.fr/societe/2026/11/06/mort-de-rj-mitte-a-34-ans-on-en-sait-plus-sur-le-deces-de-l-acteur-star-de-breaking-bad",
-   "Le Dauphiné": "https://www.ledauphine.com/social/2026/11/06/70-000-policiers-et-gendarmes-de-nouveau-deployes-partout-en-france-samedi-annonce-nunez",
-   "Le Figaro": "https://www.lefigaro.fr/international/la-politique-etrangere-reste-entre-les-mains-de-donald-trump-malgre-sa-defaite-aux-midterms-20261106",
-   "Le Monde France": "https://www.lemonde.fr/international/article/2026/11/06/donald-trump-nomme-stephen-miller-representant-de-la-droite-identitaire-au-poste-strategique-de-directeur-de-cabinet_6807861_3210.html",
-   "Le Parisien": "https://www.leparisien.fr/international/vent-de-panique-a-wall-street-pourquoi-la-victoire-des-democrates-fait-vaciller-le-secteur-de-la-tech-et-de-lia-06-11-2026-CUS5ILP33RA7XIVARMJCO4UYSQ.php",
-   "Sud Ouest": "https://www.sudouest.fr/sciences-et-technologie/wall-street-apres-une-journee-noire-jeudi-la-tech-connait-un-timide-rebond-ce-vendredi-31422121.php"
-  },
-  "score": 107.99930358694445,
-  "personne": "Donald Trump",
-  "sig": [
-   "defait",
-   "democr",
-   "donald",
-   "electi",
-   "etats",
-   "midter",
-   "trump",
-   "unis"
-  ],
-  "youtube": "vbmEO2QIXqQ",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-06T22:48:16.525346+00:00",
-  "edition": "2026-11-06T23:23:19.576223+01:00",
-  "semaine": false,
-  "titre": "L'Irlande visée par de fausses alertes à la bombe",
-  "texte": "En Irlande, des médias et des vols en Europe visés par de fausses alertes à la bombe, dans une probable campagne coordonnée.",
-  "iso": [
-   "IRL",
-   "UE"
-  ],
-  "pays": "Irlande",
-  "sources": [
-   "20 Minutes",
-   "BFMTV",
-   "France 24",
-   "Le Monde",
-   "Le Monde France",
-   "Le Parisien",
-   "Midi Libre"
-  ],
-  "liens": {
-   "20 Minutes": "https://www.20minutes.fr/monde/4261072-20261106-serie-alertes-bombe-europe-due-campagne-coordonnee-denonce-irlande?at_medium=display&at_campaign=149",
-   "BFMTV": "https://www.bfmtv.com/international/europe/irlande/video-d-ou-viennent-les-fausses-alertes-a-la-bombe-qui-ont-touche-de-nombreux-pays-d-europe_VN-202611060889.html",
-   "France 24": "https://www.france24.com/fr/europe/20261106-vols-menac%C3%A9s-fausses-alertes-bombe-arme-redoutable-guerre-hybride",
-   "Le Monde": "https://www.lemonde.fr/economie/article/2026/11/06/l-irlande-visee-par-des-alertes-a-la-bombe-une-semaine-avant-la-tenue-de-deux-sommets-europeens-a-dublin_6807865_3234.html",
-   "Le Monde France": "https://www.lemonde.fr/economie/article/2026/11/06/l-irlande-visee-par-des-alertes-a-la-bombe-une-semaine-avant-la-tenue-de-deux-sommets-europeens-a-dublin_6807865_3234.html",
-   "Le Parisien": "https://www.leparisien.fr/international/alertes-a-la-bombe-en-europe-qui-est-letat-masculin-ce-groupe-russe-qui-pourrait-etre-implique-dans-les-menaces-06-11-2026-C4IRCM7FHBHRDGLH6DWTOOMSKI.php",
-   "Midi Libre": "https://www.midilibre.fr/2026/11/06/alertes-a-la-bombe-dans-des-avions-en-europe-les-passagers-des-vols-detournes-pourront-ils-etre-rembourses-13639983.php"
-  },
-  "score": 87.99930355694445,
-  "personne": null,
-  "sig": [
-   "alerte",
-   "avions",
-   "bombe",
-   "europe",
-   "fausse",
-   "irland",
-   "mascul",
-   "menace"
-  ],
-  "youtube": "vbmEO2QIXqQ",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-06T22:48:16.525350+00:00",
-  "edition": "2026-11-06T23:23:19.576223+01:00",
-  "semaine": false,
-  "titre": "70 000 policiers et gendarmes mobilisés samedi",
-  "texte": "En France, 70 000 policiers et gendarmes seront déployés samedi pour une nouvelle journée de manifestations.",
-  "iso": [
-   "FRA"
-  ],
-  "pays": "France",
-  "sources": [
-   "BFMTV",
-   "France 24",
-   "La Dépêche",
-   "Le Parisien",
-   "Midi Libre"
-  ],
-  "liens": {
-   "BFMTV": "https://www.bfmtv.com/politique/direct-colere-sociale-organisations-de-jeunesse-et-gilets-jaunes-prevoient-de-nouvelles-actions-avant-la-conference-sociale-organisee-lundi-par-sebastien-lecornu_LN-202611060151.html",
-   "France 24": "https://www.france24.com/fr/france/20261106-manifestations-de-samedi-en-france-70-000-policiers-et-gendarmes-%C3%A0-nouveau-mobilis%C3%A9s",
-   "La Dépêche": "https://www.ladepeche.fr/2026/11/06/ca-fait-presque-4-5-millions-et-jai-touche-400-000-euros-cest-pas-bon-le-rappeur-ninho-regle-ses-comptes-avec-ses-anciens-producteurs-qui-crient-a-la-13639799.php",
-   "Le Parisien": "https://www.leparisien.fr/societe/575-000-manifestants-selon-la-police-15-million-pour-les-syndicats-comment-sont-comptes-les-participants-aux-mobilisations-06-11-2026-2FHKBXZP3ZHWFFPDHP3O3Z3CEE.php",
-   "Midi Libre": "https://www.midilibre.fr/2026/11/06/manifestation-du-7-novembre-70-000-forces-de-lordre-reconduites-le-ministre-de-linterieur-annonce-le-dispositif-dencadrement-pour-demain-13640253.php"
-  },
-  "score": 87.99930354972221,
-  "personne": null,
-  "sig": [
-   "000",
-   "compte",
-   "confer",
-   "demain",
-   "manife",
-   "mobili",
-   "novemb",
-   "social"
-  ],
-  "youtube": "vbmEO2QIXqQ",
-  "yt_attente": null
- },
- {
   "date": "2026-11-07T17:20:16.320922+00:00",
   "edition": "2026-11-07T17:51:04.915163+01:00",
   "semaine": false,
@@ -5817,6 +5336,240 @@
    "veulen"
   ],
   "youtube": "BNeCFfN1Vho",
+  "yt_attente": null
+ },
+ {
+  "date": "2026-11-28T16:58:29.280842+00:00",
+  "edition": "2026-11-28T17:51:10.181740+01:00",
+  "semaine": false,
+  "titre": "Des milliers de personnes manifestent contre les violences faites aux femmes",
+  "texte": "En France, des rassemblements ont eu lieu samedi contre les violences faites aux femmes. À Paris, deux cortèges ont défilé, l'un place de la République, l'autre depuis le Panthéon.",
+  "iso": [
+   "FRA"
+  ],
+  "pays": "France",
+  "sources": [
+   "BFMTV",
+   "Courrier international",
+   "DNA",
+   "France 24",
+   "Le Figaro France",
+   "Le Monde France",
+   "Le Parisien",
+   "Le Progrès",
+   "Midi Libre",
+   "Ouest-France",
+   "RFI",
+   "Sud Ouest"
+  ],
+  "liens": {
+   "BFMTV": "https://www.bfmtv.com/societe/manifestations/video-violences-faites-aux-femmes-des-milliers-de-personnes-defilent-a-paris_VN-202611280324.html",
+   "Courrier international": "https://www.courrierinternational.com/article/opinion-messieurs-arretez-de-vous-vexer-quand-on-parle-de-violences-faites-aux-femmes_222112_1",
+   "DNA": "https://www.dna.fr/social/2026/11/28/mobilisation-contre-la-vie-chere-et-pour-la-jeunesse-une-centaine-de-personnes-pour-l-acte-vii",
+   "France 24": "https://www.france24.com/fr/vid%C3%A9o/20261128-manifestations-partout-en-france-contre-les-violences-faites-aux-femmes",
+   "Le Figaro France": "https://www.lefigaro.fr/flash-actu/nous-appelons-a-organiser-un-raz-de-maree-feministe-nouvelle-journee-de-mobilisation-samedi-contre-les-violences-faites-aux-femmes-20261128",
+   "Le Monde France": "https://www.lemonde.fr/societe/article/2026/11/28/manifestations-contre-les-violences-faites-aux-femmes-des-corteges-s-elancent-dans-plusieurs-villes-deux-defiles-distincts-a-paris_6816120_3224.html",
+   "Le Parisien": "https://www.leparisien.fr/societe/direct-mobilisation-les-questions-de-pouvoir-dachat-vont-elles-rencontrer-la-lutte-contre-les-violences-faites-aux-femmes-ce-samedi-28-11-2026-AX6MH5Q2WFFN7LYHKIWMNAD5FU.php",
+   "Le Progrès": "https://www.leprogres.fr/politique/2026/11/28/mobilisation-sociale-des-appels-a-manifester-ce-samedi-notamment-contres-les-violences-faites-aux-femmes",
+   "Midi Libre": "https://www.midilibre.fr/2026/11/28/tant-que-le-patriarcat-sera-la-on-sera-la-des-milliers-de-manifestants-contre-les-violences-faites-aux-femmes-pour-ce-septieme-samedi-de-mobilisation-13676192.php",
+   "Ouest-France": "https://www.ouest-france.fr/societe/manifestation/manifestation-contre-la-vie-chere-a-angers-le-cortege-dun-millier-de-personnes-pris-en-etau-par-les-forces-de-lordre-4f32dd1e-eb44-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "RFI": "https://www.rfi.fr/fr/france/20261128-direct-france-journ%C3%A9e-de-mobilisation-pour-un-acte-vii-ralli%C3%A9-par-la-lutte-contre-les-violences-faites-aux-femmes",
+   "Sud Ouest": "https://www.sudouest.fr/sport/meurtre-en-bande-organisee-a-paris-cinq-personnes-ecrouees-apres-les-violences-du-sacre-du-psg-31708117.php"
+  },
+  "score": 147.99916699722223,
+  "personne": null,
+  "sig": [
+   "chere",
+   "faites",
+   "femmes",
+   "france",
+   "manife",
+   "mobili",
+   "vie",
+   "violen"
+  ],
+  "youtube": "j_rt94tAeSk",
+  "yt_attente": null
+ },
+ {
+  "date": "2026-11-28T16:58:29.280861+00:00",
+  "edition": "2026-11-28T17:51:10.181740+01:00",
+  "semaine": false,
+  "titre": "À Biarritz, des manifestants bloquent un banquet du Canon français",
+  "texte": "À Biarritz, un banquet du Canon français a été perturbé samedi par des manifestants. Des policiers ont été blessés et les forces de l'ordre ont fait usage de gaz lacrymogènes. Le parquet de Bayonne a ouvert une enquête.",
+  "iso": [
+   "FRA"
+  ],
+  "pays": "France",
+  "sources": [
+   "20 Minutes France",
+   "BFMTV",
+   "La Dépêche",
+   "Le Dauphiné",
+   "Le Figaro France",
+   "Le Monde France",
+   "Le Parisien",
+   "Le Progrès",
+   "Midi Libre",
+   "Sud Ouest"
+  ],
+  "liens": {
+   "20 Minutes France": "https://www.20minutes.fr/faits_divers/4266471-20261128-biarritz-blocage-parti-peu-vrille-violents-heurts-marge-banquet-canon-francais?at_medium=display&at_campaign=149",
+   "BFMTV": "https://www.bfmtv.com/police-justice/video-manifestation-contre-le-canon-francais-il-y-a-cinq-participants-legerement-blesses-detaille-la-procureure-de-bayonne_VN-202611280340.html",
+   "La Dépêche": "https://www.ladepeche.fr/2026/11/28/banquet-du-canon-francais-a-biarritz-tensions-a-lexterieur-barrages-en-feu-un-policier-blesse-pendant-que-1-600-participants-dejeunent-a-linterieur-de-13675996.php",
+   "Le Dauphiné": "https://www.ledauphine.com/politique/2026/11/28/banquet-du-canon-francais-a-biarritz-des-heurts-entre-opposants-et-participants",
+   "Le Figaro France": "https://www.lefigaro.fr/faits-divers/banquet-du-canon-francais-a-biarritz-au-moins-8-policiers-blesses-dont-un-par-arme-blanche-20261128",
+   "Le Monde France": "https://www.lemonde.fr/societe/article/2026/11/28/a-un-banquet-du-canon-francais-a-biarritz-des-manifestants-bloquent-les-participants-des-policiers-blesses_6816103_3225.html",
+   "Le Parisien": "https://www.leparisien.fr/societe/manifestation-contre-le-canon-francais-a-biarritz-des-heurts-entre-opposants-et-participants-28-11-2026-E25UKLYI75CQJMURHIMQQV2LUE.php",
+   "Le Progrès": "https://www.leprogres.fr/politique/2026/11/28/banquet-du-canon-francais-a-biarritz-des-heurts-entre-opposants-et-participants",
+   "Midi Libre": "https://www.midilibre.fr/2026/11/28/tirs-de-mortiers-gaz-lacrymogenes-policiers-blesses-un-banquet-du-canon-francais-tourne-a-laffrontement-13676065.php",
+   "Sud Ouest": "https://www.sudouest.fr/pyrenees-atlantiques/biarritz/en-images-fumee-boucliers-et-colere-sous-le-ciel-de-biarritz-autour-du-banquet-du-canon-francais-31706030.php"
+  },
+  "score": 127.99916694138889,
+  "personne": null,
+  "sig": [
+   "banque",
+   "biarri",
+   "blesse",
+   "canon",
+   "franca",
+   "heurts",
+   "manife",
+   "polici"
+  ],
+  "youtube": "j_rt94tAeSk",
+  "yt_attente": null
+ },
+ {
+  "date": "2026-11-28T16:58:29.280869+00:00",
+  "edition": "2026-11-28T17:51:10.181740+01:00",
+  "semaine": false,
+  "titre": "Gironde : information judiciaire ouverte après la mort d'un homme de 28 ans",
+  "texte": "À Saint-Vivien-de-Médoc, en Gironde, un homme de 28 ans est mort. Une information judiciaire pour assassinat a été ouverte. Un suspect de 34 ans a été interpellé et déféré samedi.",
+  "iso": [
+   "FRA"
+  ],
+  "pays": "France",
+  "sources": [
+   "France 3 Régions",
+   "L'Est Républicain",
+   "Le Figaro France",
+   "Le Parisien",
+   "Le Progrès",
+   "Sud Ouest",
+   "actu.fr",
+   "franceinfo faits divers"
+  ],
+  "liens": {
+   "France 3 Régions": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/un-homme-connu-pour-trafic-de-stupefiants-retrouve-mort-dans-un-parking-une-enquete-ouverte-pour-homicide-en-bande-organisee-3457589.html",
+   "L'Est Républicain": "https://www.estrepublicain.fr/faits-divers-justice/2026/11/28/un-jeune-homme-tue-par-balles-pres-d-une-cite-de-nice",
+   "Le Figaro France": "https://www.lefigaro.fr/faits-divers/jeune-homme-mort-le-soir-de-la-victoire-du-psg-cinq-suspects-ecroues-pour-meurtre-en-bande-organisee-20261128",
+   "Le Parisien": "https://www.leparisien.fr/faits-divers/reglement-de-comptes-durant-la-nuit-du-sacre-du-psg-a-paris-cinq-suspects-ecroues-pour-avoir-battu-imran-b-a-mort-28-11-2026-HDVZMDF53VFHBCCCVKRBGJTOKE.php",
+   "Le Progrès": "https://www.leprogres.fr/faits-divers-justice/2026/11/28/un-jeune-homme-tue-par-balles-pres-d-une-cite-de-nice",
+   "Sud Ouest": "https://www.sudouest.fr/faits-divers/narcotrafic/nice-un-jeune-homme-d-une-vingtaine-d-annees-tue-par-balle-pres-du-quartier-de-l-ariane-31705122.php",
+   "actu.fr": "https://actu.fr/nouvelle-aquitaine/saint-vivien-de-medoc_33490/un-homme-de-28-ans-tue-d-une-balle-dans-la-tete-dans-un-garage-de-gironde-le-suspect-se-sentait-persecute_65113783.html",
+   "franceinfo faits divers": "https://www.franceinfo.fr/faits-divers/une-information-judiciaire-ouverte-pour-assassinat-apres-la-mort-d-un-homme-de-28-ans-a-saint-vivien-de-medoc-en-gironde-un-suspect-interpelle_8304861.html#xtor=RSS-3-%5Bfaits-divers%5D"
+  },
+  "score": 97.99916686083333,
+  "personne": null,
+  "sig": [
+   "alpes",
+   "homme",
+   "jeune",
+   "mort",
+   "nice",
+   "pres",
+   "suspec",
+   "tue"
+  ],
+  "youtube": "j_rt94tAeSk",
+  "yt_attente": null
+ },
+ {
+  "date": "2026-11-28T16:58:29.280874+00:00",
+  "edition": "2026-11-28T17:51:10.181740+01:00",
+  "semaine": false,
+  "titre": "Seine-Saint-Denis : plus de 500 000 cartouches de protoxyde d'azote saisies",
+  "texte": "En Seine-Saint-Denis, la police saisit plus de 500 000 cartouches de protoxyde d'azote, estimées à 900 000 euros.",
+  "iso": [
+   "FRA"
+  ],
+  "pays": "France",
+  "sources": [
+   "20 Minutes France",
+   "BFMTV",
+   "France 3 Régions",
+   "L'Est Républicain",
+   "La Dépêche",
+   "Le Progrès",
+   "Sud Ouest",
+   "franceinfo faits divers"
+  ],
+  "liens": {
+   "20 Minutes France": "https://www.20minutes.fr/faits_divers/faits-divers-paris/4266478-20261128-seine-saint-denis-plus-500-000-cartouches-protoxyde-azote-saisies?at_medium=display&at_campaign=149",
+   "BFMTV": "https://www.bfmtv.com/police-justice/plus-d-un-demi-million-de-cartouches-de-protoxyde-d-azote-saisies-en-seine-saint-denis_AD-202611280318.html",
+   "France 3 Régions": "https://france3-regions.franceinfo.fr/paris-ile-de-france/seine-saint-denis/gaz-hilarant-une-enorme-saisie-de-500-000-cartouches-de-protoxyde-d-azote-en-seine-saint-denis-3457652.html",
+   "L'Est Républicain": "https://www.estrepublicain.fr/faits-divers-justice/2026/11/28/plus-de-500-000-cartouches-de-protoxyde-d-azote-decouvertes-dans-un-entrepot",
+   "La Dépêche": "https://www.ladepeche.fr/2026/11/28/une-valeur-de-900-000-euros-plus-de-500-000-fioles-de-gaz-hilarant-decouvertes-pres-de-paris-13676103.php",
+   "Le Progrès": "https://www.leprogres.fr/faits-divers-justice/2026/11/28/plus-de-500-000-cartouches-de-protoxyde-d-azote-decouvertes-dans-un-entrepot",
+   "Sud Ouest": "https://www.sudouest.fr/faits-divers/seine-saint-denis-saisie-record-de-plus-de-500-000-cartouches-de-protoxyde-d-azote-31705354.php",
+   "franceinfo faits divers": "https://www.franceinfo.fr/faits-divers/police/plus-de-500-000-cartouches-de-protoxyde-d-azote-saisies-dans-un-entrepot-en-seine-saint-denis_8304681.html#xtor=RSS-3-%5Bfaits-divers%5D"
+  },
+  "score": 96.89876354611111,
+  "personne": null,
+  "sig": [
+   "000",
+   "500",
+   "azote",
+   "cartou",
+   "denis",
+   "protox",
+   "saint",
+   "seine"
+  ],
+  "youtube": "j_rt94tAeSk",
+  "yt_attente": null
+ },
+ {
+  "date": "2026-11-28T16:58:29.280879+00:00",
+  "edition": "2026-11-28T17:51:10.181740+01:00",
+  "semaine": false,
+  "titre": "Gaza : l'armée israélienne dit avoir tué deux employés de MSF",
+  "texte": "À Gaza, deux employés de Médecins sans frontières sont tués par une frappe israélienne, selon l'ONG et l'armée israélienne.",
+  "iso": [
+   "PSE",
+   "ISR"
+  ],
+  "pays": "Palestine",
+  "sources": [
+   "BFMTV",
+   "France 24",
+   "Le Parisien",
+   "RFI",
+   "RTS",
+   "franceinfo"
+  ],
+  "liens": {
+   "BFMTV": "https://www.bfmtv.com/international/moyen-orient/palestine/video-deux-employes-de-medecins-sans-frontieres-ont-ete-tues-dans-une-frappe-israelienne-a-gaza_VN-202611280336.html",
+   "France 24": "https://www.france24.com/fr/vid%C3%A9o/20261128-gaza-deux-employ%C3%A9s-de-msf-tu%C3%A9s-l-ong-fait-part-de-son-indignation",
+   "Le Parisien": "https://www.leparisien.fr/international/israel/gaza-une-frappe-israelienne-tue-deux-employes-de-medecins-sans-frontieres-28-11-2026-NMJ6JPSPKVBAHOPZFUVGPWDIEU.php",
+   "RFI": "https://www.rfi.fr/fr/moyen-orient/20261128-deux-employ%C3%A9s-de-m%C3%A9decins-sans-fronti%C3%A8res-tu%C3%A9s-par-une-frappe-isra%C3%A9lienne-%C3%A0-gaza",
+   "RTS": "https://www.rts.ch/info/monde/2026/article/bande-de-gaza-l-armee-israelienne-tue-deux-employes-de-msf-29430782.html?rts_source=rss_t",
+   "franceinfo": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/deux-employes-de-medecins-sans-frontieres-tues-par-une-frappe-israelienne-a-gaza_8304309.html#xtor=RSS-3-%5Bmonde%5D"
+  },
+  "score": 92.9991668386111,
+  "personne": null,
+  "sig": [
+   "employ",
+   "frappe",
+   "fronti",
+   "gaza",
+   "israel",
+   "medeci",
+   "msf",
+   "tues"
+  ],
+  "youtube": "j_rt94tAeSk",
   "yt_attente": null
  }
 ]
