@@ -1,801 +1,5 @@
 [
  {
-  "date": "2026-11-07T17:20:16.320922+00:00",
-  "edition": "2026-11-07T17:51:04.915163+01:00",
-  "semaine": false,
-  "titre": "Mélenchon présente au Bourget son programme pour 2027",
-  "texte": "Jean-Luc Mélenchon a présenté samedi au Bourget la version actualisée du programme de La France insoumise pour la présidentielle. Il a déclaré qu'il fallait tout changer.",
-  "iso": [
-   "FRA"
-  ],
-  "pays": "France",
-  "sources": [
-   "BFMTV",
-   "Courrier international",
-   "France 24",
-   "L'Est Républicain",
-   "La Dépêche",
-   "Le Dauphiné",
-   "Le Figaro France",
-   "Le Monde France",
-   "Le Parisien",
-   "Le Progrès",
-   "Midi Libre",
-   "Nice-Matin",
-   "RFI",
-   "Sud Ouest"
-  ],
-  "liens": {
-   "BFMTV": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-attendu-pour-un-meeting-au-bourget-edouard-philippe-a-la-ciotat-et-saint-raphael_LN-202611070180.html",
-   "Courrier international": "https://www.courrierinternational.com/article/entretien-il-y-a-un-vrai-phenomene-jean-luc-melenchon-mais-inarretable-non_285480",
-   "France 24": "https://www.france24.com/fr/vid%C3%A9o/20261107-jean-luc-m%C3%A9lenchon-pr%C3%A9sente-son-programme-au-bourget-20-000-personnes-attendues",
-   "L'Est Républicain": "https://www.estrepublicain.fr/politique/2026/11/07/pour-le-pcf-les-elus-qui-soutiennent-melenchon-se-mettent-en-dehors-du-parti",
-   "La Dépêche": "https://www.ladepeche.fr/2026/11/07/direct-presidentielle-2027-jean-luc-melenchon-le-leader-de-la-france-insoumise-attendu-au-bourget-pour-un-grand-meeting-13641089.php",
-   "Le Dauphiné": "https://www.ledauphine.com/elections/2026/11/07/demonstration-de-force-melenchon-presente-son-progamme-ce-samedi-20-000-personnes-attendues",
-   "Le Figaro France": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-jean-luc-melenchon-fait-de-la-conquete-de-la-rue-un-tremplin-vers-sa-revolution-citoyenne-20261106",
-   "Le Monde France": "https://www.lemonde.fr/politique/article/2026/11/07/presidentielle-2027-je-n-ai-qu-une-chose-raisonnable-a-vous-proposer-il-faut-tout-changer-lance-jean-luc-melenchon-en-introduction-de-son-meeting-au-bourget_6808296_823448.html",
-   "Le Parisien": "https://www.leparisien.fr/yvelines-78/apres-lattentat-de-trappes-la-famille-a-dit-au-revoir-a-pengo-07-11-2026-5XK3CCCHLBGJFMA7UFYK7D2PLI.php",
-   "Le Progrès": "https://www.leprogres.fr/politique/2026/11/07/pour-le-pcf-les-elus-qui-soutiennent-melenchon-se-mettent-en-dehors-du-parti",
-   "Midi Libre": "https://www.midilibre.fr/2026/11/07/presidentielle-2027-jean-luc-melenchon-revele-son-programme-ce-samedi-retour-sur-les-mille-mesures-de-la-france-insoumise-13641333.php",
-   "Nice-Matin": "https://www.nicematin.com/societe/aidez-nous-a-restaurer-la-chapelle-saint-jean-baptiste-la-turbie-lance-un-appel-aux-dons-officiel-pour-sauver-l-edifice-en-piteux-etat-10753670",
-   "RFI": "https://www.rfi.fr/fr/podcasts/politique-le-choix-de-la-semaine/20261107-m%C3%A9lenchon-en-campagne-des-meetings-peu-de-terrain",
-   "Sud Ouest": "https://www.sudouest.fr/politique/jean-luc-melenchon/presidentielle-2027-le-parti-communiste-annonce-que-les-deputes-qui-soutiennent-jean-luc-melenchon-se-sont-mis-en-dehors-du-parti-31426302.php"
-  },
-  "score": 152.99900506777777,
-  "personne": "Jean-Luc Mélenchon",
-  "sig": [
-   "2027",
-   "candid",
-   "electi",
-   "jean",
-   "lfi",
-   "luc",
-   "melenc",
-   "presid"
-  ],
-  "youtube": "hnDEB51ufBE",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-07T17:20:16.320941+00:00",
-  "edition": "2026-11-07T17:51:04.915163+01:00",
-  "semaine": false,
-  "titre": "Colère sociale : 46 000 manifestants à Paris selon la préfecture",
-  "texte": "Pour le quatrième samedi consécutif, des manifestations se sont tenues en France. Selon la préfecture de police, 46 000 personnes ont défilé à Paris, sous haute sécurité.",
-  "iso": [
-   "FRA"
-  ],
-  "pays": "France",
-  "sources": [
-   "BFMTV",
-   "DNA",
-   "France 24",
-   "L'Est Républicain",
-   "La Dépêche",
-   "Le Dauphiné",
-   "Le Parisien",
-   "Le Progrès",
-   "Midi Libre",
-   "Nice-Matin",
-   "RFI",
-   "Sud Ouest",
-   "actu.fr",
-   "franceinfo France"
-  ],
-  "liens": {
-   "BFMTV": "https://www.bfmtv.com/societe/manifestations/direct-mobilisation-du-7-novembre-de-nouvelles-manifestations-prevues-sous-haute-securite-pour-l-acte-iv-de-la-contestation-70-000-forces-de-l-ordre-mobilisees_LN-202611070074.html",
-   "DNA": "https://www.dna.fr/social/2026/11/07/acte-iv-au-moins-un-millier-de-personnes-rassemblees-a-strasbourg-faible-mobilisation-a-colmar-et-mulhouse",
-   "France 24": "https://www.france24.com/fr/vid%C3%A9o/20261107-acte-iv-de-la-col%C3%A8re-sociale-avant-les-annonces-attendues-du-gouvernement",
-   "L'Est Républicain": "https://www.estrepublicain.fr/social/2026/11/07/manifestation-du-7-novembre-un-nouveau-samedi-de-colere-sociale-attendu-des-actions-prevues-dans-les-grandes-villes",
-   "La Dépêche": "https://www.ladepeche.fr/2026/11/07/direct-manifestation-du-7-novembre-nouvel-acte-de-mobilisation-contre-la-vie-chere-70-000-policiers-et-gendarmes-deployes-en-france-13641096.php",
-   "Le Dauphiné": "https://www.ledauphine.com/social/2026/11/07/mobilisation-du-7-novembre-un-appel-a-bloquer-la-vru-a-chambery-des-manifestations-a-annecy-albertville-saint-jean-de-maurienne",
-   "Le Parisien": "https://www.leparisien.fr/societe/manifestations-du-7-novembre-la-mobilisation-en-net-recul-en-france-plusieurs-milliers-de-personnes-ont-defile-pour-maintenir-la-pression-07-11-2026-4JP3O26V6ZDBBIJOBFX2G55WAY.php",
-   "Le Progrès": "https://www.leprogres.fr/social/2026/11/07/mobilisation-du-7-novembre-une-journee-sous-surveillance-entre-appels-a-rassemblement-et-perimetre-interdit",
-   "Midi Libre": "https://www.midilibre.fr/2026/11/07/manifestations-du-7-novembre-avant-les-annonces-du-gouvernement-la-mobilisation-se-poursuit-dans-la-rue-ce-samedi-pour-lacte-iv-13641080.php",
-   "Nice-Matin": "https://www.nicematin.com/societe/greves/acte-iv-de-la-mobilisation-contre-la-vie-chere-4-000-manifestants-rassembles-a-nice-le-cortege-defile-dans-le-calme-ce-samedi-10755189",
-   "RFI": "https://www.rfi.fr/fr/france/20261107-direct-col%C3%A8re-sociale-en-france-des-milliers-de-personnes-attendues-dans-la-rue-pour-maintenir-la-pression",
-   "Sud Ouest": "https://www.sudouest.fr/pyrenees-atlantiques/pau/pau-la-mobilisation-contre-la-vie-chere-ne-veut-rien-lacher-31426679.php",
-   "actu.fr": "https://actu.fr/nouvelle-aquitaine/bordeaux_33063/manifestation-du-7-novembre-a-bordeaux-interdictions-parcours-perturbations-suivez-la-situation-en-direct_65029414.html",
-   "franceinfo France": "https://www.franceinfo.fr/societe/manifestations/en-prevision-des-manifestations-de-samedi-a-paris-la-prefecture-de-police-a-prevu-un-dispositif-tres-agile-tres-mobile-previent-sa-porte-parole_8272037.html#xtor=RSS-3-%5Bgeneral%5D"
-  },
-  "score": 147.9990053475,
-  "personne": null,
-  "sig": [
-   "000",
-   "250",
-   "france",
-   "inters",
-   "manife",
-   "mobili",
-   "novemb",
-   "paris"
-  ],
-  "youtube": "hnDEB51ufBE",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-07T17:20:16.320947+00:00",
-  "edition": "2026-11-07T17:51:04.915163+01:00",
-  "semaine": false,
-  "titre": "Une fusillade fait au moins cinq morts à Cracovie",
-  "texte": "En Pologne, une fusillade a fait au moins cinq morts et une dizaine de blessés samedi dans le centre de Cracovie. Selon la police, le tireur a été interpellé.",
-  "iso": [
-   "POL"
-  ],
-  "pays": "Pologne",
-  "sources": [
-   "20 Minutes",
-   "20 Minutes France",
-   "BFMTV",
-   "France 24",
-   "L'Est Républicain",
-   "La Dépêche",
-   "Le Dauphiné",
-   "Le Figaro France",
-   "Le Monde",
-   "Le Monde France",
-   "Le Parisien",
-   "Le Progrès",
-   "Midi Libre",
-   "RFI",
-   "RTS",
-   "Sud Ouest",
-   "franceinfo faits divers"
-  ],
-  "liens": {
-   "20 Minutes": "https://www.20minutes.fr/monde/pologne/4261187-20261107-pologne-fusillade-fait-cinq-morts-cracovie-tireur-interpelle?at_medium=display&at_campaign=149",
-   "20 Minutes France": "https://www.20minutes.fr/monde/pologne/4261187-20261107-pologne-fusillade-fait-cinq-morts-cracovie-tireur-interpelle?at_medium=display&at_campaign=149",
-   "BFMTV": "https://www.bfmtv.com/international/europe/cinq-morts-dans-une-fusillade-en-pologne-le-tireur-interpelle_AD-202611070379.html",
-   "France 24": "https://www.france24.com/fr/europe/20261107-fusillade-pologne-au-moins-cinq-morts-plusieurs-bless%C3%A9s-tireur-interpell%C3%A9",
-   "L'Est Républicain": "https://www.estrepublicain.fr/faits-divers-justice/2026/11/07/cinq-morts-dans-une-fusillade-sur-la-grand-place-de-cracovie",
-   "La Dépêche": "https://www.ladepeche.fr/2026/11/07/fusillade-en-pologne-plusieurs-blesses-apres-des-tirs-a-cracovie-le-tireur-interpelle-par-la-police-13641487.php",
-   "Le Dauphiné": "https://www.ledauphine.com/faits-divers-justice/2026/11/07/cinq-morts-dans-une-fusillade-sur-la-grand-place-de-cracovie",
-   "Le Figaro France": "https://www.lefigaro.fr/international/pologne-2-morts-et-10-blesses-a-cracovie-donald-tusk-evoque-une-fusillade-tragique-le-tireur-a-ete-interpelle-20261107",
-   "Le Monde": "https://www.lemonde.fr/international/article/2026/11/07/en-pologne-au-moins-cinq-morts-dans-une-fusillade-a-cracovie-le-tireur-interpelle_6808293_3210.html",
-   "Le Monde France": "https://www.lemonde.fr/international/article/2026/11/07/en-pologne-au-moins-cinq-morts-dans-une-fusillade-a-cracovie-le-tireur-interpelle_6808293_3210.html",
-   "Le Parisien": "https://www.leparisien.fr/international/pologne-au-moins-cinq-morts-dans-une-fusillade-tragique-a-cracovie-le-tireur-interpelle-07-11-2026-L7YMUR6F5VET5HPMW72LMJEM5Q.php",
-   "Le Progrès": "https://www.leprogres.fr/faits-divers-justice/2026/11/07/cinq-morts-dans-une-fusillade-sur-la-grand-place-de-cracovie",
-   "Midi Libre": "https://www.midilibre.fr/2026/11/07/fusillade-en-pologne-un-homme-ouvre-le-feu-au-hasard-sur-des-passants-au-moins-cinq-morts-et-de-nombreux-blesses-13641506.php",
-   "RFI": "https://www.rfi.fr/fr/europe/20261107-pologne-fusillade-dans-le-centre-de-cracovie-le-tireur-interpell%C3%A9",
-   "RTS": "https://www.rts.ch/info/monde/2026/article/pologne-5-morts-dans-une-fusillade-au-centre-de-cracovie-29408882.html?rts_source=rss_t",
-   "Sud Ouest": "https://www.sudouest.fr/international/pologne-une-fusillade-fait-cinq-morts-et-une-dizaine-de-blesses-en-plein-centre-de-cracovie-31428907.php",
-   "franceinfo faits divers": "https://www.franceinfo.fr/faits-divers/en-pologne-une-fusillade-a-cracovie-fait-cinq-morts-et-plusieurs-blesses-selon-le-porte-parole-de-la-police_8272454.html#xtor=RSS-3-%5Bgeneral%5D"
-  },
-  "score": 142.99900506083333,
-  "personne": null,
-  "sig": [
-   "blesse",
-   "cracov",
-   "dizain",
-   "fusill",
-   "interp",
-   "morts",
-   "pologn",
-   "tireur"
-  ],
-  "youtube": "hnDEB51ufBE",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-07T17:20:16.320952+00:00",
-  "edition": "2026-11-07T17:51:04.915163+01:00",
-  "semaine": false,
-  "titre": "Des frappes russes massives visent l'énergie en Ukraine",
-  "texte": "En Ukraine, de nouvelles frappes russes ont visé des infrastructures énergétiques dans la nuit, avec des coupures de courant dans cinq régions.",
-  "iso": [
-   "UKR",
-   "RUS"
-  ],
-  "pays": "Ukraine",
-  "sources": [
-   "20 Minutes",
-   "France 24",
-   "La Dépêche",
-   "Le Parisien",
-   "Midi Libre",
-   "Nice-Matin",
-   "RFI",
-   "RTS",
-   "franceinfo"
-  ],
-  "liens": {
-   "20 Minutes": "https://www.20minutes.fr/monde/ukraine/4261132-20261107-guerre-ukraine-frappes-russes-kiev-region-endommagent-pont-installations-energetiques?at_medium=display&at_campaign=149",
-   "France 24": "https://www.france24.com/fr/vid%C3%A9o/20261107-l-ukraine-frapp%C3%A9e-par-des-frappes-nocturnes-russes-%C3%A0-kiev-et-sa-r%C3%A9gion",
-   "La Dépêche": "https://www.ladepeche.fr/2026/11/07/guerre-en-ukraine-accuse-davoir-transmis-des-secrets-militaires-a-larmee-ukrainienne-un-membre-du-contre-espionnage-canadien-risque-lexclusion-de-son-13641218.php",
-   "Le Parisien": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-la-russie-frappe-a-nouveau-un-pont-et-des-infrastructures-energetiques-a-kiev-et-dans-sa-region-07-11-2026-3OQI4LGT4JBLFE4M7XIBZ4BIBU.php",
-   "Midi Libre": "https://www.midilibre.fr/2026/11/07/guerre-en-ukraine-un-adolescent-de-14-ans-touche-dans-des-attaques-nocturnes-russes-avant-la-reprise-des-negociations-pour-la-paix-13641085.php",
-   "Nice-Matin": "https://www.nicematin.com/societe/conflits/l-ukraine-frappee-par-des-bombardements-nocturnes-russes-massifs-contre-ses-infrastructures-energetiques-10755117",
-   "RFI": "https://www.rfi.fr/fr/europe/20261107-ukraine-de-nouvelles-frappes-nocturnes-russes-massives-contre-des-infrastructures-%C3%A9nerg%C3%A9tiques",
-   "RTS": "https://www.rts.ch/info/monde/2026/article/ukraine-les-frappes-russes-perturbent-l-approvisionnement-de-kiev-29408635.html?rts_source=rss_t",
-   "franceinfo": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-pont-et-des-infrastructures-energetiques-endommages-par-des-frappes-russes-dans-la-region-de-kiev_8272043.html#xtor=RSS-3-%5Bgeneral%5D"
-  },
-  "score": 112.99900533694445,
-  "personne": null,
-  "sig": [
-   "energe",
-   "frappe",
-   "guerre",
-   "kiev",
-   "noctur",
-   "region",
-   "russes",
-   "ukrain"
-  ],
-  "youtube": "hnDEB51ufBE",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-07T17:20:16.320957+00:00",
-  "edition": "2026-11-07T17:51:04.915163+01:00",
-  "semaine": false,
-  "titre": "Le parquet de Paris enquête sur les fausses alertes à la bombe",
-  "texte": "Le parquet de Paris ouvre une enquête sur les fausses alertes à la bombe visant des avions, évoquant un lien éventuel avec des puissances étrangères.",
-  "iso": [
-   "FRA"
-  ],
-  "pays": "France",
-  "sources": [
-   "BFMTV",
-   "Le Figaro France",
-   "Le Monde France",
-   "Le Parisien",
-   "Ouest-France",
-   "Sud Ouest",
-   "franceinfo faits divers"
-  ],
-  "liens": {
-   "BFMTV": "https://www.bfmtv.com/police-justice/alertes-a-la-bombe-visant-des-avions-le-parquet-de-paris-annonce-l-ouverture-d-une-enquete-et-evoque-un-lien-eventuel-avec-des-puissances-etrangeres_AD-202611070377.html",
-   "Le Figaro France": "https://www.lefigaro.fr/faits-divers/fausses-alertes-a-la-bombe-le-parquet-de-paris-ouvre-une-enquete-en-lien-eventuel-avec-des-puissances-etrangeres-20261107",
-   "Le Monde France": "https://www.lemonde.fr/societe/article/2026/11/07/alertes-a-la-bombe-visant-des-avions-une-enquete-ouverte-par-le-parquet-de-paris-notamment-sur-un-lien-eventuel-avec-des-puissances-etrangeres_6808294_3224.html",
-   "Le Parisien": "https://www.leparisien.fr/economie/alertes-a-la-bombe-visant-des-avions-enquete-ouverte-du-parquet-de-paris-sur-un-lien-eventuel-avec-des-puissances-etrangeres-07-11-2026-ZWWGYL25E5CHHDRT4H2QBVJBJQ.php",
-   "Ouest-France": "https://www.ouest-france.fr/economie/transports/avion/alertes-a-la-bombe-visant-des-avions-une-enquete-notamment-sur-un-possible-lien-avec-des-puissances-etrangeres-83239e2a-dac2-11f1-81f5-8e32b0872d76?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-   "Sud Ouest": "https://www.sudouest.fr/faits-divers/alertes-a-la-bombe-visant-des-avions-le-parquet-de-paris-enquete-sur-un-lien-eventuel-avec-des-puissances-etrangeres-31429529.php",
-   "franceinfo faits divers": "https://www.franceinfo.fr/faits-divers/le-parquet-de-paris-ouvre-une-enquete-sur-les-recentes-alertes-a-la-bombe-visant-des-avions-survolant-la-france-et-recherche-un-lien-eventuel-avec-des-puissances-etrangeres_8272469.html#xtor=RSS-3-%5Bgeneral%5D"
-  },
-  "score": 109.99900503833334,
-  "personne": null,
-  "sig": [
-   "alerte",
-   "avions",
-   "bombe",
-   "enquet",
-   "etrang",
-   "eventu",
-   "lien",
-   "puissa"
-  ],
-  "youtube": "hnDEB51ufBE",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-07T21:18:47.742314+00:00",
-  "edition": "2026-11-07T22:05:42.888416+01:00",
-  "semaine": false,
-  "titre": "Mélenchon présente son programme devant 20 000 personnes",
-  "texte": "À Paris, Jean-Luc Mélenchon a présenté son programme au Bourget, devant environ vingt mille sympathisants. Le candidat de La France insoumise se dit confiant pour la présidentielle de 2027.",
-  "iso": [
-   "FRA"
-  ],
-  "pays": "France",
-  "sources": [
-   "20 Minutes France",
-   "BFMTV",
-   "Courrier international",
-   "France 24",
-   "L'Est Républicain",
-   "La Dépêche",
-   "Le Dauphiné",
-   "Le Figaro France",
-   "Le Monde France",
-   "Le Parisien",
-   "Le Progrès",
-   "Midi Libre",
-   "RFI",
-   "RTS",
-   "Sud Ouest"
-  ],
-  "liens": {
-   "20 Minutes France": "https://www.20minutes.fr/politique/4261148-20261107-presidentielle-2027-victoire-crois-bourget-jean-luc-melenchon-insoumis-pleine-euphorie?at_medium=display&at_campaign=149",
-   "BFMTV": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-attendu-pour-un-meeting-au-bourget-edouard-philippe-a-la-ciotat-et-saint-raphael_LN-202611070180.html",
-   "Courrier international": "https://www.courrierinternational.com/article/entretien-il-y-a-un-vrai-phenomene-jean-luc-melenchon-mais-inarretable-non_285480",
-   "France 24": "https://www.france24.com/fr/france/20261107-france-presidentielle-2027-nouvelle-demonstration-de-force-de-jean-luc-melenchon-meeting-le-bourget-victoire",
-   "L'Est Républicain": "https://www.estrepublicain.fr/elections/2026/11/07/il-faut-tout-changer-au-bourget-jean-luc-melenchon-brandit-son-programme",
-   "La Dépêche": "https://www.ladepeche.fr/2026/11/07/presidentielle-2027-il-a-une-fin-de-mandat-compliquee-francois-hollande-recadre-emmanuel-macron-et-lui-conseille-de-soccuper-du-pays-plutot-que-de-13641786.php",
-   "Le Dauphiné": "https://www.ledauphine.com/elections/2026/11/07/il-faut-tout-changer-au-bourget-jean-luc-melenchon-brandit-son-programme",
-   "Le Figaro France": "https://www.lefigaro.fr/elections/presidentielles/il-faut-tout-changer-au-bourget-jean-luc-melenchon-assume-sa-radicalite-et-s-offre-une-demonstration-de-force-20261107",
-   "Le Monde France": "https://www.lemonde.fr/politique/article/2026/11/07/presidentielle-2027-je-n-ai-qu-une-chose-raisonnable-a-vous-proposer-il-faut-tout-changer-lance-jean-luc-melenchon-en-introduction-de-son-meeting-au-bourget_6808296_823448.html",
-   "Le Parisien": "https://www.leparisien.fr/elections/presidentielle/ici-est-la-force-depuis-le-bourget-jean-luc-melenchon-pret-a-decoller-pour-le-second-tour-de-la-presidentielle-07-11-2026-5AP5ZDQ7V5CATKZPLLC7VKHT6I.php",
-   "Le Progrès": "https://www.leprogres.fr/elections/2026/11/07/il-faut-tout-changer-au-bourget-jean-luc-melenchon-brandit-son-programme",
-   "Midi Libre": "https://www.midilibre.fr/2026/11/07/presidentielle-2027-maintien-de-sa-ligne-clivante-tacle-contre-marine-le-pen-ce-quil-faut-retenir-du-meeting-de-jean-luc-melenchon-au-bourget-13641808.php",
-   "RFI": "https://www.rfi.fr/fr/podcasts/politique-le-choix-de-la-semaine/20261107-m%C3%A9lenchon-en-campagne-des-meetings-peu-de-terrain",
-   "RTS": "https://www.rts.ch/info/monde/2026/article/presidentielle-2027-jean-luc-melenchon-en-meeting-au-bourget-29408898.html?rts_source=rss_t",
-   "Sud Ouest": "https://www.sudouest.fr/politique/presidentielle-2027-sur-de-sa-force-melenchon-refuse-d-etre-moins-clivant-lors-de-son-meeting-geant-au-bourget-31432700.php"
-  },
-  "score": 162.99928489027778,
-  "personne": "Jean-Luc Mélenchon",
-  "sig": [
-   "2027",
-   "bourge",
-   "jean",
-   "luc",
-   "meetin",
-   "melenc",
-   "presid",
-   "progra"
-  ],
-  "youtube": "nBJjMUzxWic",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-07T21:18:47.742339+00:00",
-  "edition": "2026-11-07T22:05:42.888416+01:00",
-  "semaine": false,
-  "titre": "Des dizaines de milliers de manifestants contre la vie chère",
-  "texte": "En France, la mobilisation contre la vie chère a rassemblé des dizaines de milliers de personnes samedi, en baisse. Selon le ministère de l'Intérieur, 146 000 personnes ont défilé, contre 250 000 selon l'intersyndicale de la jeunesse. Une rencontre avec le gouvernement est prévue lundi.",
-  "iso": [
-   "FRA"
-  ],
-  "pays": "France",
-  "sources": [
-   "DNA",
-   "France 24",
-   "L'Est Républicain",
-   "La Dépêche",
-   "Le Dauphiné",
-   "Le Figaro France",
-   "Le Monde France",
-   "Le Parisien",
-   "Le Progrès",
-   "Midi Libre",
-   "Nice-Matin",
-   "Ouest-France",
-   "RTS",
-   "Sud Ouest",
-   "actu.fr"
-  ],
-  "liens": {
-   "DNA": "https://www.dna.fr/faits-divers-justice/2026/11/07/de-la-joyeuse-colere-a-la-casse",
-   "France 24": "https://www.france24.com/fr/vid%C3%A9o/20261107-col%C3%A8re-sociale-malgr%C3%A9-une-mobilisation-en-baisse-la-rue-veut-maintenir-la-pression",
-   "L'Est Républicain": "https://www.estrepublicain.fr/social/2026/11/07/mobilisation-du-7-novembre-acte-iv-contre-la-vie-chere-70-000-policiers-et-gendarmes-deployes",
-   "La Dépêche": "https://www.ladepeche.fr/2026/11/07/direct-manifestation-du-7-novembre-nouvel-acte-de-mobilisation-contre-la-vie-chere-70-000-policiers-et-gendarmes-deployes-en-france-13641096.php",
-   "Le Dauphiné": "https://www.ledauphine.com/social/2026/11/07/mobilisation-du-7-novembre-acte-iv-contre-la-vie-chere-70-000-policiers-et-gendarmes-deployes",
-   "Le Figaro France": "https://www.lefigaro.fr/actualite-france/solidarite-avec-la-jeunesse-broyee-par-le-systeme-a-paris-l-acte-iv-de-la-colere-sociale-marque-par-une-baisse-de-la-mobilisation-20261107",
-   "Le Monde France": "https://www.lemonde.fr/politique/article/2026/11/07/mobilisation-sociale-malgre-une-affluence-en-baisse-les-manifestants-veulent-maintenir-le-pression-avant-la-conference-sociale-de-lundi-a-matignon_6808311_823448.html",
-   "Le Parisien": "https://www.leparisien.fr/societe/manifestations-du-7-novembre-la-mobilisation-en-net-recul-en-france-plusieurs-milliers-de-personnes-ont-defile-pour-maintenir-la-pression-07-11-2026-4JP3O26V6ZDBBIJOBFX2G55WAY.php",
-   "Le Progrès": "https://www.leprogres.fr/social/2026/11/07/on-manifeste-pour-le-droit-de-manifester-3-300-personnes-a-lyon-ce-7-novembre-malgre-l-interdiction-prefectorale",
-   "Midi Libre": "https://www.midilibre.fr/2026/11/07/manifestation-du-7-novembre-a-montpellier-5-000-manifestants-defilent-dans-le-calme-une-soiree-sous-tension-presque-ineluctable-13641790.php",
-   "Nice-Matin": "https://www.nicematin.com/societe/greves/acte-iv-de-la-mobilisation-contre-la-vie-chere-4-000-manifestants-rassembles-a-nice-le-cortege-defile-dans-le-calme-ce-samedi-10755189",
-   "Ouest-France": "https://www.ouest-france.fr/societe/manifestation/manifestations-du-7-novembre-moins-de-monde-dans-les-rues-mais-la-pression-maintenue-53fd7c8a-dac0-11f1-81f5-8e32b0872d76?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-   "RTS": "https://www.rts.ch/info/monde/2026/article/france-des-milliers-de-manifestants-contre-la-vie-chere-29408857.html?rts_source=rss_t",
-   "Sud Ouest": "https://www.sudouest.fr/politique/mobilisation-sociale-du-7-novembre-moins-nombreux-mais-toujours-determines-les-manifestants-ont-battu-le-pave-dans-le-sud-ouest-et-partout-en-france-31432041.php",
-   "actu.fr": "https://actu.fr/nouvelle-aquitaine/bordeaux_33063/manifestation-du-7-novembre-a-bordeaux-interdictions-parcours-perturbations-suivez-la-situation-en-direct_65029414.html"
-  },
-  "score": 147.9992848086111,
-  "personne": null,
-  "sig": [
-   "000",
-   "acte",
-   "france",
-   "manife",
-   "mobili",
-   "novemb",
-   "person",
-   "social"
-  ],
-  "youtube": "nBJjMUzxWic",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-07T21:18:47.742347+00:00",
-  "edition": "2026-11-07T22:05:42.888416+01:00",
-  "semaine": false,
-  "titre": "Israël : Gadi Eisenkot chargé de former un gouvernement",
-  "texte": "En Israël, le président Isaac Herzog doit confier dimanche à Gadi Eisenkot la formation d'un nouveau gouvernement. Principal opposant de Benyamin Nétanyahou, il devra réunir au moins 61 députés, dans un paysage politique fragmenté.",
-  "iso": [
-   "ISR"
-  ],
-  "pays": "Israël",
-  "sources": [
-   "20 Minutes",
-   "20 Minutes France",
-   "France 24",
-   "Le Figaro France",
-   "Le Monde",
-   "Le Monde France",
-   "Le Parisien",
-   "Ouest-France",
-   "RFI",
-   "franceinfo"
-  ],
-  "liens": {
-   "20 Minutes": "https://www.20minutes.fr/monde/israel/4261212-20261107-israel-gadi-eisenkot-charge-dimanche-former-gouvernement?at_medium=display&at_campaign=149",
-   "20 Minutes France": "https://www.20minutes.fr/monde/israel/4261212-20261107-israel-gadi-eisenkot-charge-dimanche-former-gouvernement?at_medium=display&at_campaign=149",
-   "France 24": "https://www.france24.com/fr/vid%C3%A9o/20261107-isra%C3%ABl-gadi-eisenkot-charg%C3%A9-de-former-un-gouvernement",
-   "Le Figaro France": "https://www.lefigaro.fr/international/israel-benyamin-netanyahou-affirme-qu-un-gouvernement-avec-les-partis-arabes-demantelerait-l-etat-hebreu-20261107",
-   "Le Monde": "https://www.lemonde.fr/international/article/2026/11/07/israel-gadi-eisenkot-le-principal-opposant-de-benyamin-netanyahou-va-etre-charge-de-former-un-gouvernement_6808313_3210.html",
-   "Le Monde France": "https://www.lemonde.fr/international/article/2026/11/07/israel-gadi-eisenkot-le-principal-opposant-de-benyamin-netanyahou-va-etre-charge-de-former-un-gouvernement_6808313_3210.html",
-   "Le Parisien": "https://www.leparisien.fr/international/israel/elections-en-israel-gadi-eisenkot-principal-opposant-de-benyamin-netanyahou-charge-de-former-le-prochain-gouvernement-07-11-2026-HAU2ENDF65F5TLZTX3LBE2HODQ.php",
-   "Ouest-France": "https://www.ouest-france.fr/monde/israel/israel-lancien-general-gadi-eisenkot-charge-de-former-un-gouvernement-94fd5ee6-dae6-11f1-81f5-8e32b0872d76?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-   "RFI": "https://www.rfi.fr/fr/moyen-orient/20261107-isra%C3%ABl-la-pr%C3%A9sidence-va-charger-gadi-eisenkot-de-former-le-prochain-gouvernement",
-   "franceinfo": "https://www.franceinfo.fr/monde/israel/en-israel-le-chef-de-l-opposition-a-benyamin-netanyahou-gadi-eisenkot-sera-charge-dimanche-de-former-le-prochain-gouvernement-annonce-la-presidence_8272685.html#xtor=RSS-3-%5Bgeneral%5D"
-  },
-  "score": 112.99928460194444,
-  "personne": "Gadi Eisenkot",
-  "sig": [
-   "benyam",
-   "charge",
-   "eisenk",
-   "former",
-   "gadi",
-   "gouver",
-   "israel",
-   "netany"
-  ],
-  "youtube": "nBJjMUzxWic",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-07T21:18:47.742353+00:00",
-  "edition": "2026-11-07T22:05:42.888416+01:00",
-  "semaine": false,
-  "titre": "Trump nomme Stephen Miller chef de cabinet de la Maison Blanche",
-  "texte": "Aux États-Unis, Donald Trump nomme Stephen Miller directeur de cabinet de la Maison Blanche, une décision critiquée par les démocrates.",
-  "iso": [
-   "USA"
-  ],
-  "pays": "États-Unis",
-  "sources": [
-   "BFMTV",
-   "La Dépêche",
-   "Le Monde",
-   "Le Monde France",
-   "RFI",
-   "RTS",
-   "actu.fr",
-   "franceinfo"
-  ],
-  "liens": {
-   "BFMTV": "https://rmcsport.bfmtv.com/sports-de-combat/mma/ufc/j-ai-propose-a-dana-white-de-devenir-porte-parole-de-la-maison-blanche-l-annonce-improbable-de-donald-trump-sur-le-patron-de-l-ufc_AV-202611070481.html",
-   "La Dépêche": "https://www.ladepeche.fr/2026/11/07/pour-se-defendre-contre-la-gauche-cinglee-donald-trump-demande-au-patron-la-principale-federation-de-mma-de-devenir-son-nouveau-porte-parole-13641821.php",
-   "Le Monde": "https://www.lemonde.fr/international/article/2026/11/07/dana-white-le-patron-de-l-ufc-sollicite-par-donald-trump-au-poste-de-porte-parole-de-la-maison-blanche_6808316_3210.html",
-   "Le Monde France": "https://www.lemonde.fr/international/article/2026/11/07/dana-white-le-patron-de-l-ufc-sollicite-par-donald-trump-au-poste-de-porte-parole-de-la-maison-blanche_6808316_3210.html",
-   "RFI": "https://www.rfi.fr/fr/am%C3%A9riques/20261107-%C3%A9tats-unis-cerveau-de-donald-trump-stephen-miller-nomm%C3%A9-directeur-de-cabinet-de-la-maison-blanche",
-   "RTS": "https://www.rts.ch/info/monde/2026/article/donald-trump-nomme-stephen-miller-directeur-de-cabinet-29408482.html?rts_source=rss_t",
-   "actu.fr": "https://actu.fr/monde/de-la-mma-a-la-maison-blanche-donald-trump-a-propose-au-patron-de-l-ufc-dana-white-de-devenir-son-porte-parole_65030780.html",
-   "franceinfo": "https://www.franceinfo.fr/monde/usa/donald-trump-propose-le-poste-de-porte-parole-de-la-maison-blanche-a-dana-white-patron-d-une-federation-de-mma_8272667.html#xtor=RSS-3-%5Bgeneral%5D"
-  },
-  "score": 102.790125645,
-  "personne": "Donald Trump",
-  "sig": [
-   "blanch",
-   "dana",
-   "donald",
-   "maison",
-   "parole",
-   "patron",
-   "porte",
-   "trump"
-  ],
-  "youtube": "nBJjMUzxWic",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-07T21:18:47.742359+00:00",
-  "edition": "2026-11-07T22:05:42.888416+01:00",
-  "semaine": false,
-  "titre": "À Gaza, des pluies privent d'abri des dizaines de milliers de déplacés",
-  "texte": "À Gaza, des pluies diluviennes inondent des dizaines de milliers de tentes de déplacés, selon les autorités locales.",
-  "iso": [
-   "PSE"
-  ],
-  "pays": "Palestine",
-  "sources": [
-   "20 Minutes France",
-   "France 24",
-   "Le Figaro France",
-   "Le Monde",
-   "RTS",
-   "Sud Ouest"
-  ],
-  "liens": {
-   "20 Minutes France": "https://www.20minutes.fr/monde/4261199-20261107-gaza-pluies-diluviennes-privent-abri-dizaines-milliers-deplaces?at_medium=display&at_campaign=149",
-   "France 24": "https://www.france24.com/fr/vid%C3%A9o/20261107-gaza-des-pluies-diluviennes-privent-d-abri-des-dizaines-de-milliers-de-d%C3%A9plac%C3%A9s",
-   "Le Figaro France": "https://www.lefigaro.fr/international/a-gaza-des-dizaines-de-milliers-de-refugies-prives-d-abris-apres-des-pluies-diluviennes-20261107",
-   "Le Monde": "https://www.lemonde.fr/international/article/2026/11/07/a-gaza-des-inondations-privent-d-abri-des-dizaines-de-milliers-de-deplaces_6808287_3210.html",
-   "RTS": "https://www.rts.ch/info/monde/2026/article/gaza-70-000-tentes-inondees-par-des-pluies-diluviennes-29408903.html?rts_source=rss_t",
-   "Sud Ouest": "https://www.sudouest.fr/international/gaza-des-pluies-diluviennes-inondent-des-dizaines-de-milliers-de-tentes-de-deplaces-31428040.php"
-  },
-  "score": 89.46401453388889,
-  "personne": null,
-  "sig": [
-   "abri",
-   "deplac",
-   "diluvi",
-   "dizain",
-   "gaza",
-   "millie",
-   "pluies",
-   "priven"
-  ],
-  "youtube": "nBJjMUzxWic",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-08T16:58:35.828293+00:00",
-  "edition": "2026-11-08T17:51:13.244937+01:00",
-  "semaine": false,
-  "titre": "Une fusillade fait au moins six morts à Cracovie, en Pologne",
-  "texte": "À Cracovie, en Pologne, une fusillade dans le centre historique a fait au moins six morts. Selon Donald Tusk, il s'agit d'un acte de terrorisme. Un homme de 24 ans, fasciné par l'extrême droite, est visé par l'enquête.",
-  "iso": [
-   "POL"
-  ],
-  "pays": "Pologne",
-  "sources": [
-   "20 Minutes",
-   "20 Minutes France",
-   "BFMTV",
-   "Courrier international",
-   "Euronews",
-   "France 24",
-   "L'Est Républicain",
-   "La Dépêche",
-   "Le Monde",
-   "Le Monde France",
-   "Le Parisien",
-   "Le Progrès",
-   "Midi Libre",
-   "Nice-Matin",
-   "Ouest-France",
-   "RTS",
-   "Sud Ouest",
-   "franceinfo",
-   "franceinfo faits divers"
-  ],
-  "liens": {
-   "20 Minutes": "https://www.20minutes.fr/monde/pologne/4261256-20261108-fusillade-pologne-trois-corps-domicile-fascine-extreme-droite-sait-tireur?at_medium=display&at_campaign=149",
-   "20 Minutes France": "https://www.20minutes.fr/monde/pologne/4261256-20261108-fusillade-pologne-trois-corps-domicile-fascine-extreme-droite-sait-tireur?at_medium=display&at_campaign=149",
-   "BFMTV": "https://www.bfmtv.com/international/europe/l-assaillant-fascine-par-l-extreme-droite-tirs-au-hasard-au-moins-six-morts-ce-que-l-on-sait-de-la-fusillade-en-pologne-qualifiee-de-terroriste-par-le-premier-ministre_AD-202611070545.html",
-   "Courrier international": "https://www.courrierinternational.com/article/terrorisme-en-pologne-apres-l-attentat-de-cracovie-plus-rien-ne-sera-comme-avant_285750",
-   "Euronews": "https://fr.euronews.com/video/2026/11/07/krakow-une-fusillade-fait-6-morts-et-16-blesses-sur-la-place-du-marche",
-   "France 24": "https://www.france24.com/fr/vid%C3%A9o/20261108-pologne-un-tireur-fascin%C3%A9-par-l-extr%C3%AAme-droite-abat-six-personnes-%C3%A0-cracovie-1",
-   "L'Est Républicain": "https://www.estrepublicain.fr/faits-divers-justice/2026/11/08/la-seyne-sur-mer-une-femme-de-59-ans-avoue-avoir-tue-sa-mere-de-89-ans-au-fusil-de-chasse",
-   "La Dépêche": "https://www.ladepeche.fr/2026/11/08/fusillade-en-pologne-touristes-etrangers-cochers-policiers-qui-sont-les-victimes-de-lattaque-meurtriere-a-cracovie-13642565.php",
-   "Le Monde": "https://www.lemonde.fr/international/article/2026/11/08/la-pologne-en-etat-de-choc-apres-la-fusillade-de-cracovie_6808422_3210.html",
-   "Le Monde France": "https://www.lemonde.fr/international/article/2026/11/08/la-pologne-en-etat-de-choc-apres-la-fusillade-de-cracovie_6808422_3210.html",
-   "Le Parisien": "https://www.leparisien.fr/faits-divers/tuerie-en-pologne-qui-est-michal-o-lassaillant-soupconne-davoir-fait-six-morts-et-quinze-blesses-a-cracovie-08-11-2026-Y32TOQ7VDJGWTPVRYPEEDKO4K4.php",
-   "Le Progrès": "https://www.leprogres.fr/faits-divers-justice/2026/11/08/la-seyne-sur-mer-une-femme-de-59-ans-avoue-avoir-tue-sa-mere-de-89-ans-au-fusil-de-chasse",
-   "Midi Libre": "https://www.midilibre.fr/2026/11/08/fusillade-en-pologne-suspect-fascine-par-lextreme-droite-famille-decimee-ce-que-lon-sait-au-lendemain-de-lattaque-qui-a-fait-six-morts-13642567.php",
-   "Nice-Matin": "https://www.nicematin.com/faits-divers/le-corps-sans-vie-d-une-femme-agee-de-89-ans-decouvert-a-son-domicile-a-la-seyne-sur-mer-sa-fille-placee-en-garde-a-vue-10755903",
-   "Ouest-France": "https://www.ouest-france.fr/europe/pologne/fusillade-en-pologne-les-polonais-en-deuil-confrontes-au-terrorisme-8d610946-db75-11f1-a45f-49114163a350?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-   "RTS": "https://www.rts.ch/info/monde/2026/article/pologne-5-morts-dans-une-fusillade-au-centre-de-cracovie-29408882.html?rts_source=rss_t",
-   "Sud Ouest": "https://www.sudouest.fr/justice/un-homme-tue-par-arme-blanche-lors-d-une-soiree-en-seine-saint-denis-plusieurs-personnes-placees-en-garde-a-vue-31442816.php",
-   "franceinfo": "https://www.franceinfo.fr/monde/europe/ce-que-l-on-sait-de-l-attentat-en-pologne-qui-a-fait-six-morts-et-quinze-blesses-dans-le-centre-de-cracovie_8273087.html#xtor=RSS-3-%5Bgeneral%5D",
-   "franceinfo faits divers": "https://www.franceinfo.fr/faits-divers/attentat-en-pologne-le-tireur-etait-fascine-par-l-extreme-droite_8273414.html#xtor=RSS-3-%5Bgeneral%5D"
-  },
-  "score": 172.99930568027779,
-  "personne": null,
-  "sig": [
-   "cracov",
-   "droite",
-   "extrem",
-   "fascin",
-   "fusill",
-   "morts",
-   "pologn",
-   "six"
-  ],
-  "youtube": "hxa3SP5RC4s",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-08T16:58:35.828309+00:00",
-  "edition": "2026-11-08T17:51:13.244937+01:00",
-  "semaine": false,
-  "titre": "Mélenchon promet de « tout changer » au Bourget",
-  "texte": "Au Bourget, près de Paris, Jean-Luc Mélenchon a présenté son programme présidentiel. Il a estimé que tout doit changer. Jean-Noël Barrot accuse le candidat de relayer les positions du Kremlin sur le Donbass.",
-  "iso": [
-   "FRA",
-   "RUS",
-   "UKR"
-  ],
-  "pays": "France",
-  "sources": [
-   "20 Minutes France",
-   "BFMTV",
-   "France 24",
-   "La Dépêche",
-   "Le Dauphiné",
-   "Le Figaro France",
-   "Le Monde",
-   "Le Monde France",
-   "Le Parisien",
-   "Midi Libre",
-   "RFI",
-   "Sud Ouest"
-  ],
-  "liens": {
-   "20 Minutes France": "https://www.20minutes.fr/politique/4261257-20261108-presidentielle-2027-france-avant-egos-signent-primaire-contre-extremes?at_medium=display&at_campaign=149",
-   "BFMTV": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-laurent-wauquiez-demande-un-candidat-unique-de-la-droite-avant-noel-et-appelle-les-candidats-a-se-rencontrer_AD-202611080305.html",
-   "France 24": "https://www.france24.com/fr/vid%C3%A9o/20261108-pr%C3%A9sidentielle-il-faut-tout-changer-lance-m%C3%A9lenchon-%C3%A0-son-meeting-au-bourget",
-   "La Dépêche": "https://www.ladepeche.fr/2026/11/08/presidentielle-2027-jamais-deux-sans-trois-jean-lassalle-veut-retenter-sa-chance-et-part-a-la-chasse-aux-500-parrainages-13642432.php",
-   "Le Dauphiné": "https://www.ledauphine.com/elections/2026/11/08/gabriel-attal-repond-a-edouard-philippe-et-juge-la-primaire-ineluctable",
-   "Le Figaro France": "https://www.lefigaro.fr/international/guerre-en-ukraine-jean-luc-melenchon-s-est-fait-porte-parole-du-kremlin-sur-le-donbass-denonce-jean-noel-barrot-20261108",
-   "Le Monde": "https://www.lemonde.fr/politique/article/2026/11/08/jean-luc-melenchon-accuse-de-relayer-le-discours-du-kremlin-sur-le-donbass-il-s-est-fait-porte-parole-du-kremlin-tance-jean-noel-barrot_6808430_823448.html",
-   "Le Monde France": "https://www.lemonde.fr/politique/article/2026/11/08/presidentielle-2027-gabriel-attal-repond-a-edouard-philippe-et-continue-de-defendre-une-primaire-de-la-droite-et-du-centre_6808434_823448.html",
-   "Le Parisien": "https://www.leparisien.fr/elections/presidentielle/guerre-en-ukraine-jean-luc-melenchon-est-le-porte-parole-du-kremlin-selon-le-ministre-des-affaires-etrangeres-08-11-2026-YNC3FXHFYNEMFIMXI4Y6PRF6VU.php",
-   "Midi Libre": "https://www.midilibre.fr/2026/11/08/presidentielle-2027-vers-un-candidat-unique-avant-noel-les-partis-de-droite-et-du-centre-de-plus-en-plus-tentes-par-une-primaire-13642623.php",
-   "RFI": "https://www.rfi.fr/fr/france/20261108-pr%C3%A9sidentielle-en-france-jean-luc-m%C3%A9lenchon-pr%C3%A9sente-son-programme-lors-d-un-grand-meeting-au-bourget",
-   "Sud Ouest": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-wauquiez-reclame-un-candidat-unique-de-la-droite-avant-noel-31443933.php"
-  },
-  "score": 142.99930573611113,
-  "personne": "Jean-Luc Mélenchon",
-  "sig": [
-   "2027",
-   "bourge",
-   "france",
-   "jean",
-   "luc",
-   "melenc",
-   "presid",
-   "primai"
-  ],
-  "youtube": "hxa3SP5RC4s",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-08T16:58:35.828315+00:00",
-  "edition": "2026-11-08T17:51:13.244937+01:00",
-  "semaine": false,
-  "titre": "Herzog confie à Gadi Eisenkot la formation du gouvernement",
-  "texte": "En Israël, le président Isaac Herzog a officiellement confié à Gadi Eisenkot la mission de former le prochain gouvernement. Il dispose de 28 jours, prolongeables de 14 jours.",
-  "iso": [
-   "ISR"
-  ],
-  "pays": "Israël",
-  "sources": [
-   "Euronews",
-   "France 24",
-   "L'Est Républicain",
-   "Le Figaro",
-   "Le Figaro France",
-   "Le Monde",
-   "Le Monde France",
-   "Le Progrès",
-   "Midi Libre",
-   "Ouest-France",
-   "RFI",
-   "RTS",
-   "franceinfo"
-  ],
-  "liens": {
-   "Euronews": "https://fr.euronews.com/2026/11/08/le-rival-de-netanyahu-gadi-eisenkot-charge-de-former-le-prochain-gouvernement-israelien",
-   "France 24": "https://www.france24.com/fr/vid%C3%A9o/20261108-isra%C3%ABl-eisenkot-opposant-%C3%A0-netanyahu-au-d%C3%A9fi-de-former-une-coalition",
-   "L'Est Républicain": "https://www.estrepublicain.fr/politique/2026/11/08/gadi-eisenkot-principal-rival-de-netanyahou-charge-de-former-le-prochain-gouvernement",
-   "Le Figaro": "https://www.lefigaro.fr/international/en-israel-gadi-eisenkot-charge-de-former-un-gouvernement-avec-une-majorite-encore-introuvable-20261108",
-   "Le Figaro France": "https://www.lefigaro.fr/international/en-israel-gadi-eisenkot-charge-de-former-un-gouvernement-avec-une-majorite-encore-introuvable-20261108",
-   "Le Monde": "https://www.lemonde.fr/international/article/2026/11/08/israel-gadi-eisenkot-officiellement-charge-de-former-un-nouveau-gouvernement-invite-le-likoud-de-benyamin-netanyahou-a-participer-a-une-coalition_6808446_3210.html",
-   "Le Monde France": "https://www.lemonde.fr/international/article/2026/11/08/israel-gadi-eisenkot-officiellement-charge-de-former-un-nouveau-gouvernement-invite-le-likoud-de-benyamin-netanyahou-a-participer-a-une-coalition_6808446_3210.html",
-   "Le Progrès": "https://www.leprogres.fr/politique/2026/11/08/gadi-eisenkot-principal-rival-de-netanyahou-charge-de-former-le-prochain-gouvernement",
-   "Midi Libre": "https://www.midilibre.fr/2026/11/08/elections-legislatives-en-israel-bientot-la-fin-pour-benjamin-netanyahu-le-chef-du-bloc-de-lopposition-appele-a-former-un-gouvernement-ce-dimanche-13641841.php",
-   "Ouest-France": "https://www.ouest-france.fr/monde/israel/elections-legislatives-en-israel-quels-enjeux-pour-gadi-eisenkot-charge-de-former-le-prochain-gouvernement-f5c0fe82-db58-11f1-a45f-49114163a350?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-   "RFI": "https://www.rfi.fr/fr/moyen-orient/20261108-isra%C3%ABl-eisenkot-officiellement-charg%C3%A9-de-former-le-prochain-gouvernement-tend-la-main-%C3%A0-netanyahu",
-   "RTS": "https://www.rts.ch/info/2026/article/israel-gadi-eisenkot-charge-de-former-le-gouvernement-29409630.html?rts_source=rss_t",
-   "franceinfo": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-affirme-que-le-likoud-parti-de-benyamin-netanyahou-est-bienvenu-pour-former-une-coalition-gouvernementale_8273507.html#xtor=RSS-3-%5Bgeneral%5D"
-  },
-  "score": 127.62668232444445,
-  "personne": "Gadi Eisenkot",
-  "sig": [
-   "charge",
-   "eisenk",
-   "former",
-   "gadi",
-   "gouver",
-   "israel",
-   "netany",
-   "procha"
-  ],
-  "youtube": "hxa3SP5RC4s",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-08T16:58:35.828319+00:00",
-  "edition": "2026-11-08T17:51:13.244937+01:00",
-  "semaine": false,
-  "titre": "Les Houthis tirent des missiles sur Riyad",
-  "texte": "En Arabie saoudite, des missiles tirés par les Houthis visent Riyad et touchent le quartier financier, selon des témoins.",
-  "iso": [
-   "SAU",
-   "YEM"
-  ],
-  "pays": "Arabie saoudite",
-  "sources": [
-   "20 Minutes",
-   "Courrier international",
-   "France 24",
-   "Le Monde",
-   "Le Parisien",
-   "RFI",
-   "RTS",
-   "Sud Ouest",
-   "franceinfo"
-  ],
-  "liens": {
-   "20 Minutes": "https://www.20minutes.fr/monde/4261267-20261108-arabie-saoudite-quartier-financier-riyad-attaque-deux-missiles-balistiques-interceptes?at_medium=display&at_campaign=149",
-   "Courrier international": "https://www.courrierinternational.com/article/moyen-orient-en-arabie-saoudite-le-quartier-d-affaires-de-riyad-cible-une-tour-du-geant-aramco-endommagee_285717",
-   "France 24": "https://www.france24.com/fr/vid%C3%A9o/20261108-frappes-intenses-entre-les-houthis-et-l-arabie-saoudite-sanaa-et-riyad-touch%C3%A9s",
-   "Le Monde": "https://www.lemonde.fr/international/article/2026/11/08/arabie-saoudite-le-quartier-financier-de-riyad-attaque-deux-missiles-balistiques-interceptes_6808413_3210.html",
-   "Le Parisien": "https://www.leparisien.fr/international/iran/guerre-au-moyen-orient-la-tour-aramco-a-riyad-a-ete-la-cible-dune-tentative-dattaque-annonce-larabie-saoudite-08-11-2026-O22KJA5AWFBYBJYKAVIWZ3SJBM.php",
-   "RFI": "https://www.rfi.fr/fr/moyen-orient/20261108-arabie-saoudite-deux-missiles-tir%C3%A9s-par-les-houthis-vers-riyad-intercept%C3%A9s-le-quartier-financier-vis%C3%A9",
-   "RTS": "https://www.rts.ch/info/monde/2026/article/riyad-le-quartier-financier-vise-par-des-missiles-houthis-29409325.html?rts_source=rss_t",
-   "Sud Ouest": "https://www.sudouest.fr/international/moyen-orient/un-gratte-ciel-d-aramco-endommage-dans-la-capitale-saoudienne-selon-des-temoins-31443347.php",
-   "franceinfo": "https://www.franceinfo.fr/monde/moyen-orient/un-batiment-d-aramco-a-riyad-a-ete-la-cible-d-une-tentative-d-attaque-affirme-l-arabie-saoudite_8273063.html#xtor=RSS-3-%5Bgeneral%5D"
-  },
-  "score": 122.99930563055555,
-  "personne": null,
-  "sig": [
-   "arabie",
-   "aramco",
-   "attaqu",
-   "financ",
-   "houthi",
-   "quarti",
-   "riyad",
-   "saoudi"
-  ],
-  "youtube": "hxa3SP5RC4s",
-  "yt_attente": null
- },
- {
-  "date": "2026-11-08T16:58:35.828323+00:00",
-  "edition": "2026-11-08T17:51:13.244937+01:00",
-  "semaine": false,
-  "titre": "Des frappes russes privent des Ukrainiens d'électricité",
-  "texte": "En Ukraine, de nouvelles frappes russes privent des centaines de milliers d'usagers d'électricité dans les régions de Dnipropetrovsk et Kharkiv.",
-  "iso": [
-   "UKR",
-   "RUS"
-  ],
-  "pays": "Ukraine",
-  "sources": [
-   "20 Minutes",
-   "20 Minutes France",
-   "Euronews",
-   "La Dépêche",
-   "Le Figaro France",
-   "Le Parisien",
-   "Midi Libre",
-   "Nice-Matin",
-   "RTS",
-   "franceinfo"
-  ],
-  "liens": {
-   "20 Minutes": "https://www.20minutes.fr/monde/ukraine/4261273-20261108-guerre-ukraine-centaines-milliers-habitants-prives-electricite-apres-frappes-russes?at_medium=display&at_campaign=149",
-   "20 Minutes France": "https://www.20minutes.fr/monde/ukraine/4261273-20261108-guerre-ukraine-centaines-milliers-habitants-prives-electricite-apres-frappes-russes?at_medium=display&at_campaign=149",
-   "Euronews": "https://fr.euronews.com/video/2026/11/07/ukraine-des-frappes-russes-touchent-la-region-de-kyiv-et-endommagent-des-infrastructures-c",
-   "La Dépêche": "https://www.ladepeche.fr/2026/11/08/direct-guerre-en-ukraine-frappes-attaques-de-drones-suivez-les-dernieres-informations-sur-le-conflit-13642318.php",
-   "Le Figaro France": "https://www.lefigaro.fr/international/des-centaines-de-milliers-d-ukrainiens-sans-electricite-apres-des-frappes-russes-20261108",
-   "Le Parisien": "https://www.leparisien.fr/international/guerre-en-ukraine-600-000-habitants-sans-electricite-a-lest-du-pays-dans-la-region-de-dnipropetrovsk-08-11-2026-YIUQ4C6FMJDZ3DDHPMBCTX6PNE.php",
-   "Midi Libre": "https://www.midilibre.fr/2026/11/08/guerre-en-ukraine-la-temperature-est-proche-de-0-c-plus-de-600-000-personnes-privees-delectricite-apres-des-attaques-russes-menees-dans-la-nuit-13642371.php",
-   "Nice-Matin": "https://www.nicematin.com/societe/conflits/des-centaines-de-milliers-d-ukrainiens-prives-d-electricite-apres-de-nouvelles-frappes-russes-contre-les-infrastructures-energetiques-10755549",
-   "RTS": "https://www.rts.ch/info/monde/2026/article/guerre-en-ukraine-850-000-usagers-prives-d-electricite-29409411.html?rts_source=rss_t",
-   "franceinfo": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-centaines-de-milliers-d-ukrainiens-se-trouvent-sans-electricite-apres-des-frappes-russes_8273186.html#xtor=RSS-3-%5Bgeneral%5D"
-  },
-  "score": 112.9993057,
-  "personne": null,
-  "sig": [
-   "000",
-   "centai",
-   "electr",
-   "frappe",
-   "guerre",
-   "millie",
-   "russes",
-   "ukrain"
-  ],
-  "youtube": "hxa3SP5RC4s",
-  "yt_attente": null
- },
- {
   "date": "2026-11-09T18:06:44.417181+00:00",
   "edition": "2026-11-09T18:01:06.784666+01:00",
   "semaine": false,
@@ -5570,6 +4774,235 @@
    "tues"
   ],
   "youtube": "j_rt94tAeSk",
+  "yt_attente": null
+ },
+ {
+  "date": "2026-11-29T17:09:41.471421+00:00",
+  "edition": "2026-11-29T17:51:23.791905+01:00",
+  "semaine": false,
+  "titre": "Biarritz : quatre gardes à vue après des heurts au Canon français",
+  "texte": "En France, quatre personnes ont été placées en garde à vue après des violences à Biarritz. Des opposants à un banquet du Canon français ont affronté les forces de l'ordre samedi. Une douzaine de personnes ont été blessées.",
+  "iso": [
+   "FRA"
+  ],
+  "pays": "France",
+  "sources": [
+   "20 Minutes France",
+   "L'Est Républicain",
+   "La Dépêche",
+   "Le Dauphiné",
+   "Le Figaro France",
+   "Le Monde",
+   "Le Parisien",
+   "Le Progrès",
+   "Midi Libre"
+  ],
+  "liens": {
+   "20 Minutes France": "https://www.20minutes.fr/societe/4266561-20261129-violences-inadmissibles-policier-hospitalise-sait-heurts-marge-canon-francais-biarritz?at_medium=display&at_campaign=149",
+   "L'Est Républicain": "https://www.estrepublicain.fr/politique/2026/11/29/banquet-du-canon-francais-a-biarritz-quatre-personnes-en-garde-a-vue-apres-les-heurts",
+   "La Dépêche": "https://www.ladepeche.fr/2026/11/29/polemique-du-canon-francais-a-biarritz-sans-antecedents-judiciaires-en-possession-de-matraque-qui-sont-les-quatre-personnes-interpellees-et-que-leur-13677387.php",
+   "Le Dauphiné": "https://www.ledauphine.com/politique/2026/11/29/banquet-du-canon-francais-a-biarritz-quatre-personnes-en-garde-a-vue-apres-les-heurts",
+   "Le Figaro France": "https://www.lefigaro.fr/actualite-france/violences-contre-le-banquet-du-canon-francais-craignez-vous-que-la-violence-politique-n-entrave-le-bon-deroulement-de-la-campagne-presidentielle-20261129",
+   "Le Monde": "https://www.lemonde.fr/idees/article/2026/11/29/oksana-mitrofanova-politiste-l-ukraine-represente-deja-un-des-enjeux-majeurs-de-l-election-presidentielle-francaise_6816332_3232.html",
+   "Le Parisien": "https://www.leparisien.fr/faits-divers/violences-en-marge-du-canon-francais-a-biarritz-quatre-personnes-en-garde-a-vue-29-11-2026-SPN7CLIAYJDCXNLMRVTKCD4J6M.php",
+   "Le Progrès": "https://www.leprogres.fr/politique/2026/11/29/banquet-du-canon-francais-a-biarritz-quatre-personnes-en-garde-a-vue-apres-les-heurts",
+   "Midi Libre": "https://www.midilibre.fr/2026/11/29/banquet-du-canon-a-biarritz-4-personnes-placees-en-garde-a-vue-ports-darmes-prohibees-utilisation-dun-drone-et-rebellion-13677153.php"
+  },
+  "score": 107.99950488027778,
+  "personne": null,
+  "sig": [
+   "banque",
+   "biarri",
+   "canon",
+   "franca",
+   "garde",
+   "heurts",
+   "person",
+   "vue"
+  ],
+  "youtube": "OvMlfpD_ovQ",
+  "yt_attente": null
+ },
+ {
+  "date": "2026-11-29T17:09:41.471443+00:00",
+  "edition": "2026-11-29T17:51:23.791905+01:00",
+  "semaine": false,
+  "titre": "La SNCF et la RATP sans perturbation le 1er décembre",
+  "texte": "En France, la SNCF et la RATP estiment que la mobilisation du mardi 1er décembre n'aura pas d'impact sur le trafic. Les trains, métros et RER devraient circuler normalement. La SNCF n'a reçu aucun préavis pour cette journée.",
+  "iso": [
+   "FRA"
+  ],
+  "pays": "France",
+  "sources": [
+   "20 Minutes France",
+   "BFMTV",
+   "DNA",
+   "L'Est Républicain",
+   "Le Parisien",
+   "Le Progrès",
+   "Midi Libre",
+   "Sud Ouest",
+   "actu.fr"
+  ],
+  "liens": {
+   "20 Minutes France": "https://www.20minutes.fr/societe/greve/4266590-20261129-mobilisation-1er-decembre-impact-transports-assurent-sncf-ratp?at_medium=display&at_campaign=149",
+   "BFMTV": "https://www.bfmtv.com/economie/entreprises/transports/les-trains-prevus-seront-assures-la-sncf-et-la-ratp-estiment-que-la-greve-du-mardi-1er-decembre-n-aura-pas-d-impact-sur-le-trafic_AD-202611290303.html",
+   "DNA": "https://www.dna.fr/social/2026/11/29/greve-du-1er-decembre-la-sncf-et-la-ratp-n-attendent-pas-de-perturbations",
+   "L'Est Républicain": "https://www.estrepublicain.fr/social/2026/11/29/greve-du-1er-decembre-la-sncf-et-la-ratp-n-attendent-pas-de-perturbations",
+   "Le Parisien": "https://www.leparisien.fr/economie/pas-dimpact-sur-les-transports-la-sncf-et-la-ratp-rassurent-avant-la-mobilisation-du-1er-decembre-29-11-2026-IXSROX3MGBHRNPCUD4A7BVCVJ4.php",
+   "Le Progrès": "https://www.leprogres.fr/social/2026/11/29/greve-du-1er-decembre-la-sncf-et-la-ratp-n-attendent-pas-de-perturbations",
+   "Midi Libre": "https://www.midilibre.fr/2026/11/29/manifestation-du-1er-decembre-58-millions-dagents-publics-appeles-a-se-mobiliser-la-cgt-et-la-cfdt-veulent-entrainer-le-prive-dans-la-bataille-13677136.php",
+   "Sud Ouest": "https://www.sudouest.fr/economie/greve-du-1er-decembre-pas-de-perturbations-prevues-dans-les-transports-a-la-sncf-et-a-la-ratp-31720159.php",
+   "actu.fr": "https://actu.fr/ile-de-france/paris_75056/ratp-et-sncf-les-perturbations-attendues-dans-les-transports-a-paris-et-en-ile-de-france-cette-semaine-83_65115190.html"
+  },
+  "score": 107.99950483305555,
+  "personne": null,
+  "sig": [
+   "1er",
+   "attend",
+   "decemb",
+   "greve",
+   "pertur",
+   "ratp",
+   "sncf",
+   "transp"
+  ],
+  "youtube": "OvMlfpD_ovQ",
+  "yt_attente": null
+ },
+ {
+  "date": "2026-11-29T17:09:41.471449+00:00",
+  "edition": "2026-11-29T17:51:23.791905+01:00",
+  "semaine": false,
+  "titre": "Netanyahou et Eisenkot divisés sur un gouvernement d'union",
+  "texte": "En Israël, Benyamin Nétanyahou et Gadi Eisenkot n'ont pas réussi à s'entendre sur un gouvernement d'union. Selon leurs partis, de profondes divergences subsistent. Une réunion des équipes de négociation a été annulée.",
+  "iso": [
+   "ISR"
+  ],
+  "pays": "Israël",
+  "sources": [
+   "20 Minutes",
+   "BFMTV",
+   "Courrier international",
+   "Le Monde",
+   "Le Parisien",
+   "Midi Libre",
+   "RTS"
+  ],
+  "liens": {
+   "20 Minutes": "https://www.20minutes.fr/monde/4266505-20261128-israel-netanyahou-propose-eisenkot-etre-premier-cas-rotation-poste-premier-ministre?at_medium=display&at_campaign=149",
+   "BFMTV": "https://www.bfmtv.com/international/moyen-orient/israel/gadi-eisenkot-et-benjamin-netanyahu-constatent-leurs-profondes-divergences-la-piste-d-un-gouvernement-d-union-nationale-s-eloigne_AD-202611290268.html",
+   "Courrier international": "https://www.courrierinternational.com/article/israel-apres-une-concession-surprise-de-netanyahou-eisenkot-accepte-une-rencontre-pour-d-ultimes-negociations_291162",
+   "Le Monde": "https://www.lemonde.fr/international/article/2026/11/29/en-israel-de-profondes-divergences-persistent-entre-benyamin-netanyahou-et-gadi-eisenkot-sur-un-gouvernement-d-union_6816327_3211.html",
+   "Le Parisien": "https://www.leparisien.fr/international/israel/israel-vers-un-gouvernement-dunion-dirige-en-alternance-par-netanyahou-et-eisenkot-les-deux-hommes-se-rencontrent-ce-dimanche-29-11-2026-OEFZM32QQNCZTPYBAYTBR3UC7Y.php",
+   "Midi Libre": "https://www.midilibre.fr/2026/11/29/netanyahu-pret-a-laisser-eisenkot-gouverner-en-premier-rencontre-sous-haute-tension-ce-matin-pour-tenter-de-former-un-gouvernement-13676904.php",
+   "RTS": "https://www.rts.ch/info/monde/2026/article/israel-netanyahu-rencontre-eisenkot-en-vue-d-une-coalition-29431437.html?rts_source=rss_t"
+  },
+  "score": 102.99950504472223,
+  "personne": "Benyamin Nétanyahou",
+  "sig": [
+   "benjam",
+   "eisenk",
+   "gadi",
+   "gouver",
+   "israel",
+   "netany",
+   "rencon",
+   "union"
+  ],
+  "youtube": "OvMlfpD_ovQ",
+  "yt_attente": null
+ },
+ {
+  "date": "2026-11-29T17:09:41.471455+00:00",
+  "edition": "2026-11-29T17:51:23.791905+01:00",
+  "semaine": false,
+  "titre": "Des dizaines de milliers de manifestants contre les violences faites aux femmes",
+  "texte": "En France, plusieurs dizaines de milliers de personnes ont manifesté contre les violences faites aux femmes, samedi, dans plusieurs villes.",
+  "iso": [
+   "FRA"
+  ],
+  "pays": "France",
+  "sources": [
+   "L'Est Républicain",
+   "Le Dauphiné",
+   "Le Monde",
+   "Le Monde France",
+   "Le Parisien",
+   "Le Progrès",
+   "RTS"
+  ],
+  "liens": {
+   "L'Est Républicain": "https://www.estrepublicain.fr/faits-divers-justice/2026/11/29/exclu-d-une-marche-contre-les-violences-faites-aux-femmes-le-collectif-nous-vivrons-porte-plainte",
+   "Le Dauphiné": "https://www.ledauphine.com/faits-divers-justice/2026/11/29/exclu-d-une-marche-contre-les-violences-faites-aux-femmes-le-collectif-nous-vivrons-porte-plainte",
+   "Le Monde": "https://www.lemonde.fr/international/article/2026/11/29/en-turquie-des-milliers-de-personnes-manifestent-a-istanbul-pour-denoncer-la-pauvrete-et-la-corruption_6816362_3210.html",
+   "Le Monde France": "https://www.lemonde.fr/societe/article/2026/11/29/manifestation-contre-les-violences-faites-aux-femmes-le-collectif-nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt_6816357_3224.html",
+   "Le Parisien": "https://www.leparisien.fr/paris-75/jamais-nous-naccepterons-le-collectif-nous-vivrons-porte-plainte-contre-la-cgt-au-lendemain-de-la-manifestation-a-paris-29-11-2026-HBHTS7YHUVGJXCQVQDBIZNR5TE.php",
+   "Le Progrès": "https://www.leprogres.fr/faits-divers-justice/2026/11/29/exclu-d-une-marche-contre-les-violences-faites-aux-femmes-le-collectif-nous-vivrons-porte-plainte",
+   "RTS": "https://www.rts.ch/info/monde/2026/article/violences-faites-aux-femmes-forte-mobilisation-a-travers-la-france-29431266.html?rts_source=rss_t"
+  },
+  "score": 87.99950479111112,
+  "personne": null,
+  "sig": [
+   "collec",
+   "faites",
+   "femmes",
+   "nous",
+   "plaint",
+   "porte",
+   "violen",
+   "vivron"
+  ],
+  "youtube": "OvMlfpD_ovQ",
+  "yt_attente": null
+ },
+ {
+  "date": "2026-11-29T17:09:41.471460+00:00",
+  "edition": "2026-11-29T17:51:23.791905+01:00",
+  "semaine": false,
+  "titre": "Le corps de Robert Boulin exhumé pour une autopsie",
+  "texte": "En France, le corps de l'ancien ministre Robert Boulin, mort en 1979, a été exhumé pour une autopsie, à la demande de sa fille.",
+  "iso": [
+   "FRA"
+  ],
+  "pays": "France",
+  "sources": [
+   "20 Minutes France",
+   "L'Est Républicain",
+   "La Dépêche",
+   "Le Dauphiné",
+   "Le Monde France",
+   "Le Parisien",
+   "Le Progrès",
+   "Midi Libre",
+   "Nice-Matin",
+   "Sud Ouest"
+  ],
+  "liens": {
+   "20 Minutes France": "https://www.20minutes.fr/faits_divers/4266578-20261129-affaire-robert-boulin-corps-ancien-ministre-exhume-etre-autopsie?at_medium=display&at_campaign=149",
+   "L'Est Républicain": "https://www.estrepublicain.fr/faits-divers-justice/2026/11/29/affaire-robert-boulin-le-corps-de-l-ancien-ministre-a-ete-exhume-pour-etre-autopsie",
+   "La Dépêche": "https://www.ladepeche.fr/2026/11/29/affaire-robert-boulin-le-corps-de-lancien-ministre-a-ete-exhume-pour-etre-autopsie-47-ans-apres-sa-mort-13677165.php",
+   "Le Dauphiné": "https://www.ledauphine.com/faits-divers-justice/2026/11/29/affaire-robert-boulin-le-corps-de-l-ancien-ministre-a-ete-exhume-pour-etre-autopsie",
+   "Le Monde France": "https://www.lemonde.fr/societe/article/2026/11/29/affaire-boulin-le-corps-de-l-ancien-ministre-mort-en-1979-exhume-pour-de-nouvelles-analyses_6816339_3224.html",
+   "Le Parisien": "https://www.leparisien.fr/faits-divers/affaire-robert-boulin-le-corps-de-lancien-ministre-exhume-pour-etre-autopsie-45-ans-apres-sa-mort-29-11-2026-ZX3HJ2XNABB5FHOLTVEIWEPRAU.php",
+   "Le Progrès": "https://www.leprogres.fr/faits-divers-justice/2026/11/29/affaire-robert-boulin-le-corps-de-l-ancien-ministre-a-ete-exhume-pour-etre-autopsie",
+   "Midi Libre": "https://www.midilibre.fr/2026/11/29/le-corps-de-lancien-ministre-robert-boulin-exhume-puis-autopsie-pres-de-cinquante-ans-apres-sa-mort-mysterieuse-13677190.php",
+   "Nice-Matin": "https://www.nicematin.com/societe/affaire-robert-boulin-le-corps-de-l-ancien-ministre-exhume-pour-etre-autopsie-10769950",
+   "Sud Ouest": "https://www.sudouest.fr/faits-divers/affaire-robert-boulin-47-ans-apres-sa-mort-on-lui-doit-la-verite-clame-sa-fille-fabienne-boulin-burgeat-31720229.php"
+  },
+  "score": 82.99950490583333,
+  "personne": null,
+  "sig": [
+   "affair",
+   "ancien",
+   "autops",
+   "boulin",
+   "corps",
+   "exhume",
+   "minist",
+   "robert"
+  ],
+  "youtube": "OvMlfpD_ovQ",
   "yt_attente": null
  }
 ]

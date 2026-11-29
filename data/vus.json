@@ -1,146 +1,6 @@
 [
  {
   "sig": [
-   "attent",
-   "decemb",
-   "hommag",
-   "invali",
-   "nation",
-   "racist",
-   "trappe",
-   "victim"
-  ],
-  "date": "2026-11-27T16:51:36.569000+00:00",
-  "titre": "Un hommage national aux victimes de Trappes le 4 décembre"
- },
- {
-  "sig": [
-   "defici",
-   "derail",
-   "examen",
-   "homme",
-   "intell",
-   "jeune",
-   "mis",
-   "ter"
-  ],
-  "date": "2026-11-27T16:51:36.569009+00:00",
-  "titre": "Trappes : des proches demandent à réentendre un collègue du suspect"
- },
- {
-  "sig": [
-   "2027",
-   "antise",
-   "bardel",
-   "ecrits",
-   "jordan",
-   "marine",
-   "pen",
-   "presid"
-  ],
-  "date": "2026-11-27T16:51:36.569013+00:00",
-  "titre": "Présidentielle : Lisnard à 12 %, Philippe recule dans un sondage"
- },
- {
-  "sig": [
-   "000",
-   "120",
-   "500",
-   "cocain",
-   "condam",
-   "euros",
-   "ferme",
-   "prison"
-  ],
-  "date": "2026-11-27T16:51:36.569015+00:00",
-  "titre": "Manifestations du 28 novembre contre les violences faites aux femmes"
- },
- {
-  "sig": [
-   "beauco",
-   "change",
-   "impots",
-   "millio",
-   "patrio",
-   "payer",
-   "riches",
-   "veulen"
-  ],
-  "date": "2026-11-27T16:51:36.569017+00:00",
-  "titre": "Des « millionnaires patriotes » lancent une branche en France"
- },
- {
-  "sig": [
-   "attent",
-   "decemb",
-   "hommag",
-   "invali",
-   "nation",
-   "racist",
-   "trappe",
-   "victim"
-  ],
-  "date": "2026-11-27T17:05:37.471526+00:00",
-  "titre": "Un hommage national aux victimes de Trappes le 4 décembre"
- },
- {
-  "sig": [
-   "defici",
-   "derail",
-   "examen",
-   "homme",
-   "intell",
-   "jeune",
-   "mis",
-   "ter"
-  ],
-  "date": "2026-11-27T17:05:37.471539+00:00",
-  "titre": "Trappes : des proches demandent à réentendre un collègue du suspect"
- },
- {
-  "sig": [
-   "2027",
-   "antise",
-   "bardel",
-   "ecrits",
-   "jordan",
-   "marine",
-   "pen",
-   "presid"
-  ],
-  "date": "2026-11-27T17:05:37.471542+00:00",
-  "titre": "Présidentielle : Lisnard à 12 %, Philippe recule dans un sondage"
- },
- {
-  "sig": [
-   "000",
-   "120",
-   "500",
-   "cocain",
-   "condam",
-   "euros",
-   "ferme",
-   "prison"
-  ],
-  "date": "2026-11-27T17:05:37.471545+00:00",
-  "titre": "Manifestations du 28 novembre contre les violences faites aux femmes"
- },
- {
-  "sig": [
-   "beauco",
-   "change",
-   "impots",
-   "millio",
-   "patrio",
-   "payer",
-   "riches",
-   "veulen"
-  ],
-  "date": "2026-11-27T17:05:37.471549+00:00",
-  "titre": "Des « millionnaires patriotes » lancent une branche en France"
- },
- {
-  "sig": [
    "chere",
    "faites",
    "femmes",
@@ -278,5 +138,145 @@
   ],
   "date": "2026-11-28T16:55:05.660143+00:00",
   "titre": "Gaza : l'armée israélienne dit avoir tué deux employés de MSF"
+ },
+ {
+  "sig": [
+   "banque",
+   "biarri",
+   "canon",
+   "franca",
+   "garde",
+   "heurts",
+   "person",
+   "vue"
+  ],
+  "date": "2026-11-29T16:51:51.654945+00:00",
+  "titre": "Biarritz : quatre gardes à vue après des heurts au Canon français"
+ },
+ {
+  "sig": [
+   "1er",
+   "attend",
+   "decemb",
+   "greve",
+   "pertur",
+   "ratp",
+   "sncf",
+   "transp"
+  ],
+  "date": "2026-11-29T16:51:51.654974+00:00",
+  "titre": "La SNCF et la RATP sans perturbation le 1er décembre"
+ },
+ {
+  "sig": [
+   "benjam",
+   "eisenk",
+   "gadi",
+   "gouver",
+   "israel",
+   "netany",
+   "rencon",
+   "union"
+  ],
+  "date": "2026-11-29T16:51:51.654977+00:00",
+  "titre": "Netanyahou et Eisenkot divisés sur un gouvernement d'union"
+ },
+ {
+  "sig": [
+   "collec",
+   "faites",
+   "femmes",
+   "nous",
+   "plaint",
+   "porte",
+   "violen",
+   "vivron"
+  ],
+  "date": "2026-11-29T16:51:51.654979+00:00",
+  "titre": "Des dizaines de milliers de manifestants contre les violences faites aux femmes"
+ },
+ {
+  "sig": [
+   "affair",
+   "ancien",
+   "autops",
+   "boulin",
+   "corps",
+   "exhume",
+   "minist",
+   "robert"
+  ],
+  "date": "2026-11-29T16:51:51.654980+00:00",
+  "titre": "Le corps de Robert Boulin exhumé pour une autopsie"
+ },
+ {
+  "sig": [
+   "banque",
+   "biarri",
+   "canon",
+   "franca",
+   "garde",
+   "heurts",
+   "person",
+   "vue"
+  ],
+  "date": "2026-11-29T17:08:09.284566+00:00",
+  "titre": "Biarritz : quatre gardes à vue après des heurts au Canon français"
+ },
+ {
+  "sig": [
+   "1er",
+   "attend",
+   "decemb",
+   "greve",
+   "pertur",
+   "ratp",
+   "sncf",
+   "transp"
+  ],
+  "date": "2026-11-29T17:08:09.284576+00:00",
+  "titre": "La SNCF et la RATP sans perturbation le 1er décembre"
+ },
+ {
+  "sig": [
+   "benjam",
+   "eisenk",
+   "gadi",
+   "gouver",
+   "israel",
+   "netany",
+   "rencon",
+   "union"
+  ],
+  "date": "2026-11-29T17:08:09.284579+00:00",
+  "titre": "Netanyahou et Eisenkot divisés sur un gouvernement d'union"
+ },
+ {
+  "sig": [
+   "collec",
+   "faites",
+   "femmes",
+   "nous",
+   "plaint",
+   "porte",
+   "violen",
+   "vivron"
+  ],
+  "date": "2026-11-29T17:08:09.284581+00:00",
+  "titre": "Des dizaines de milliers de manifestants contre les violences faites aux femmes"
+ },
+ {
+  "sig": [
+   "affair",
+   "ancien",
+   "autops",
+   "boulin",
+   "corps",
+   "exhume",
+   "minist",
+   "robert"
+  ],
+  "date": "2026-11-29T17:08:09.284582+00:00",
+  "titre": "Le corps de Robert Boulin exhumé pour une autopsie"
  }
 ]
