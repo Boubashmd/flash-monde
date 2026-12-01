@@ -1,146 +1,6 @@
 [
  {
   "sig": [
-   "banque",
-   "biarri",
-   "canon",
-   "franca",
-   "garde",
-   "heurts",
-   "person",
-   "vue"
-  ],
-  "date": "2026-11-29T16:51:51.654945+00:00",
-  "titre": "Biarritz : quatre gardes à vue après des heurts au Canon français"
- },
- {
-  "sig": [
-   "1er",
-   "attend",
-   "decemb",
-   "greve",
-   "pertur",
-   "ratp",
-   "sncf",
-   "transp"
-  ],
-  "date": "2026-11-29T16:51:51.654974+00:00",
-  "titre": "La SNCF et la RATP sans perturbation le 1er décembre"
- },
- {
-  "sig": [
-   "benjam",
-   "eisenk",
-   "gadi",
-   "gouver",
-   "israel",
-   "netany",
-   "rencon",
-   "union"
-  ],
-  "date": "2026-11-29T16:51:51.654977+00:00",
-  "titre": "Netanyahou et Eisenkot divisés sur un gouvernement d'union"
- },
- {
-  "sig": [
-   "collec",
-   "faites",
-   "femmes",
-   "nous",
-   "plaint",
-   "porte",
-   "violen",
-   "vivron"
-  ],
-  "date": "2026-11-29T16:51:51.654979+00:00",
-  "titre": "Des dizaines de milliers de manifestants contre les violences faites aux femmes"
- },
- {
-  "sig": [
-   "affair",
-   "ancien",
-   "autops",
-   "boulin",
-   "corps",
-   "exhume",
-   "minist",
-   "robert"
-  ],
-  "date": "2026-11-29T16:51:51.654980+00:00",
-  "titre": "Le corps de Robert Boulin exhumé pour une autopsie"
- },
- {
-  "sig": [
-   "banque",
-   "biarri",
-   "canon",
-   "franca",
-   "garde",
-   "heurts",
-   "person",
-   "vue"
-  ],
-  "date": "2026-11-29T17:08:09.284566+00:00",
-  "titre": "Biarritz : quatre gardes à vue après des heurts au Canon français"
- },
- {
-  "sig": [
-   "1er",
-   "attend",
-   "decemb",
-   "greve",
-   "pertur",
-   "ratp",
-   "sncf",
-   "transp"
-  ],
-  "date": "2026-11-29T17:08:09.284576+00:00",
-  "titre": "La SNCF et la RATP sans perturbation le 1er décembre"
- },
- {
-  "sig": [
-   "benjam",
-   "eisenk",
-   "gadi",
-   "gouver",
-   "israel",
-   "netany",
-   "rencon",
-   "union"
-  ],
-  "date": "2026-11-29T17:08:09.284579+00:00",
-  "titre": "Netanyahou et Eisenkot divisés sur un gouvernement d'union"
- },
- {
-  "sig": [
-   "collec",
-   "faites",
-   "femmes",
-   "nous",
-   "plaint",
-   "porte",
-   "violen",
-   "vivron"
-  ],
-  "date": "2026-11-29T17:08:09.284581+00:00",
-  "titre": "Des dizaines de milliers de manifestants contre les violences faites aux femmes"
- },
- {
-  "sig": [
-   "affair",
-   "ancien",
-   "autops",
-   "boulin",
-   "corps",
-   "exhume",
-   "minist",
-   "robert"
-  ],
-  "date": "2026-11-29T17:08:09.284582+00:00",
-  "titre": "Le corps de Robert Boulin exhumé pour une autopsie"
- },
- {
-  "sig": [
    "appel",
    "condam",
    "ferme",
@@ -278,5 +138,75 @@
   ],
   "date": "2026-11-30T17:05:06.815551+00:00",
   "titre": "Présidentielle 2027 : le PS débat de la candidature de Hollande"
+ },
+ {
+  "sig": [
+   "2027",
+   "accord",
+   "candid",
+   "jean",
+   "luc",
+   "marine",
+   "melenc",
+   "presid"
+  ],
+  "date": "2026-12-01T16:52:02.893640+00:00",
+  "titre": "Mélenchon et Tondelier scellent un accord de coalition"
+ },
+ {
+  "sig": [
+   "000",
+   "amende",
+   "condam",
+   "euros",
+   "menard",
+   "nicola",
+   "robert",
+   "sarkoz"
+  ],
+  "date": "2026-12-01T16:52:02.893654+00:00",
+  "titre": "Nicolas Sarkozy condamné en appel à cinq ans ferme"
+ },
+ {
+  "sig": [
+   "chine",
+   "coreen",
+   "dirige",
+   "etat",
+   "jong",
+   "kim",
+   "nord",
+   "visite"
+  ],
+  "date": "2026-12-01T16:52:02.893658+00:00",
+  "titre": "Kim Jong-un en visite d'État historique à Pékin"
+ },
+ {
+  "sig": [
+   "cavale",
+   "condam",
+   "fille",
+   "interp",
+   "jura",
+   "orient",
+   "pyrene",
+   "recher"
+  ],
+  "date": "2026-12-01T16:52:02.893661+00:00",
+  "titre": "Un homme recherché par Europol arrêté dans les Pyrénées"
+ },
+ {
+  "sig": [
+   "attaqu",
+   "chreti",
+   "cisjor",
+   "colons",
+   "culte",
+   "eglise",
+   "israel",
+   "occupe"
+  ],
+  "date": "2026-12-01T16:52:02.893664+00:00",
+  "titre": "Des colons israéliens attaquent des églises en Cisjordanie"
  }
 ]
