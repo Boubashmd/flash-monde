@@ -1,212 +1,142 @@
 [
  {
   "sig": [
-   "appel",
-   "condam",
-   "ferme",
-   "financ",
-   "libyen",
-   "nicola",
-   "prison",
-   "sarkoz"
-  ],
-  "date": "2026-11-30T16:51:35.995939+00:00",
-  "titre": "Paris condamne Sarkozy à cinq ans de prison ferme en appel"
- },
- {
-  "sig": [
-   "droite",
-   "espagn",
-   "extrem",
-   "legisl",
-   "parti",
-   "pedro",
-   "sanche",
-   "vox"
-  ],
-  "date": "2026-11-30T16:51:35.995949+00:00",
-  "titre": "L'opposition de droite remporte les législatives en Espagne"
- },
- {
-  "sig": [
-   "benyam",
-   "eisenk",
-   "gadi",
-   "gouver",
-   "impass",
-   "israel",
-   "negoci",
-   "netany"
-  ],
-  "date": "2026-11-30T16:51:35.995952+00:00",
-  "titre": "Gadi Eisenkot juge impasse les négociations avec Netanyahou"
- },
- {
-  "sig": [
-   "adrien",
-   "condam",
-   "franca",
-   "guihal",
-   "irak",
-   "jihadi",
-   "perpet",
-   "sept"
-  ],
-  "date": "2026-11-30T16:51:35.995954+00:00",
-  "titre": "Sept jihadistes français condamnés à perpétuité en Irak"
- },
- {
-  "sig": [
    "2027",
-   "bejo",
-   "bereni",
-   "candid",
-   "france",
-   "glucks",
-   "presid",
-   "raphae"
-  ],
-  "date": "2026-11-30T16:51:35.995955+00:00",
-  "titre": "Présidentielle 2027 : le PS débat de la candidature de Hollande"
- },
- {
-  "sig": [
-   "appel",
-   "condam",
-   "ferme",
-   "financ",
-   "libyen",
-   "nicola",
-   "prison",
-   "sarkoz"
-  ],
-  "date": "2026-11-30T17:05:06.815532+00:00",
-  "titre": "Paris condamne Sarkozy à cinq ans de prison ferme en appel"
- },
- {
-  "sig": [
-   "droite",
-   "espagn",
-   "extrem",
-   "legisl",
-   "parti",
-   "pedro",
-   "sanche",
-   "vox"
-  ],
-  "date": "2026-11-30T17:05:06.815544+00:00",
-  "titre": "L'opposition de droite remporte les législatives en Espagne"
- },
- {
-  "sig": [
-   "benyam",
-   "eisenk",
-   "gadi",
-   "gouver",
-   "impass",
-   "israel",
-   "negoci",
-   "netany"
-  ],
-  "date": "2026-11-30T17:05:06.815547+00:00",
-  "titre": "Gadi Eisenkot juge impasse les négociations avec Netanyahou"
- },
- {
-  "sig": [
-   "adrien",
-   "condam",
-   "franca",
-   "guihal",
-   "irak",
-   "jihadi",
-   "perpet",
-   "sept"
-  ],
-  "date": "2026-11-30T17:05:06.815549+00:00",
-  "titre": "Sept jihadistes français condamnés à perpétuité en Irak"
- },
- {
-  "sig": [
-   "2027",
-   "bejo",
-   "bereni",
-   "candid",
-   "france",
-   "glucks",
-   "presid",
-   "raphae"
-  ],
-  "date": "2026-11-30T17:05:06.815551+00:00",
-  "titre": "Présidentielle 2027 : le PS débat de la candidature de Hollande"
- },
- {
-  "sig": [
-   "2027",
-   "accord",
-   "candid",
-   "jean",
-   "luc",
-   "marine",
+   "avance",
+   "avril",
+   "dates",
+   "electi",
    "melenc",
-   "presid"
+   "presid",
+   "semain"
   ],
-  "date": "2026-12-01T16:52:02.893640+00:00",
-  "titre": "Mélenchon et Tondelier scellent un accord de coalition"
+  "date": "2026-12-23T16:51:41.729653+00:00",
+  "titre": "L'Élysée avance la présidentielle au 11 et 25 avril 2027"
  },
  {
   "sig": [
-   "000",
-   "amende",
-   "condam",
-   "euros",
-   "menard",
-   "nicola",
-   "robert",
-   "sarkoz"
+   "acteur",
+   "avait",
+   "cinema",
+   "clint",
+   "eastwo",
+   "hollyw",
+   "legend",
+   "mort"
   ],
-  "date": "2026-12-01T16:52:02.893654+00:00",
-  "titre": "Nicolas Sarkozy condamné en appel à cinq ans ferme"
+  "date": "2026-12-23T16:51:41.729669+00:00",
+  "titre": "Clint Eastwood est mort à l'âge de 96 ans"
  },
  {
   "sig": [
-   "chine",
-   "coreen",
-   "dirige",
-   "etat",
-   "jong",
-   "kim",
-   "nord",
-   "visite"
+   "frappe",
+   "guerre",
+   "heures",
+   "kiev",
+   "noel",
+   "russie",
+   "treve",
+   "ukrain"
   ],
-  "date": "2026-12-01T16:52:02.893658+00:00",
-  "titre": "Kim Jong-un en visite d'État historique à Pékin"
+  "date": "2026-12-23T16:51:41.729672+00:00",
+  "titre": "La Russie frappe Kiev avant la trêve de Noël"
  },
  {
   "sig": [
-   "cavale",
-   "condam",
-   "fille",
-   "interp",
-   "jura",
-   "orient",
-   "pyrene",
-   "recher"
+   "abattu",
+   "drone",
+   "engin",
+   "finlan",
+   "objet",
+   "proven",
+   "russie",
+   "volant"
   ],
-  "date": "2026-12-01T16:52:02.893661+00:00",
-  "titre": "Un homme recherché par Europol arrêté dans les Pyrénées"
+  "date": "2026-12-23T16:51:41.729675+00:00",
+  "titre": "La Finlande abat un engin volant venu de Russie"
  },
  {
   "sig": [
-   "attaqu",
-   "chreti",
-   "cisjor",
-   "colons",
-   "culte",
-   "eglise",
+   "donald",
+   "eisenk",
+   "gadi",
+   "guerre",
+   "iran",
    "israel",
-   "occupe"
+   "moyen",
+   "trump"
   ],
-  "date": "2026-12-01T16:52:02.893664+00:00",
-  "titre": "Des colons israéliens attaquent des églises en Cisjordanie"
+  "date": "2026-12-23T16:51:41.729677+00:00",
+  "titre": "Trump reçoit Gadi Eisenkot en Floride"
+ },
+ {
+  "sig": [
+   "2027",
+   "avance",
+   "avril",
+   "dates",
+   "electi",
+   "melenc",
+   "presid",
+   "semain"
+  ],
+  "date": "2026-12-23T16:56:17.637993+00:00",
+  "titre": "L'Élysée avance la présidentielle au 11 et 25 avril 2027"
+ },
+ {
+  "sig": [
+   "acteur",
+   "avait",
+   "cinema",
+   "clint",
+   "eastwo",
+   "hollyw",
+   "legend",
+   "mort"
+  ],
+  "date": "2026-12-23T16:56:17.638006+00:00",
+  "titre": "Clint Eastwood est mort à l'âge de 96 ans"
+ },
+ {
+  "sig": [
+   "frappe",
+   "guerre",
+   "heures",
+   "kiev",
+   "noel",
+   "russie",
+   "treve",
+   "ukrain"
+  ],
+  "date": "2026-12-23T16:56:17.638009+00:00",
+  "titre": "La Russie frappe Kiev avant la trêve de Noël"
+ },
+ {
+  "sig": [
+   "abattu",
+   "drone",
+   "engin",
+   "finlan",
+   "objet",
+   "proven",
+   "russie",
+   "volant"
+  ],
+  "date": "2026-12-23T16:56:17.638011+00:00",
+  "titre": "La Finlande abat un engin volant venu de Russie"
+ },
+ {
+  "sig": [
+   "donald",
+   "eisenk",
+   "gadi",
+   "guerre",
+   "iran",
+   "israel",
+   "moyen",
+   "trump"
+  ],
+  "date": "2026-12-23T16:56:17.638014+00:00",
+  "titre": "Trump reçoit Gadi Eisenkot en Floride"
  }
 ]
