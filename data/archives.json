@@ -257,5 +257,263 @@
   ],
   "youtube": "RnfENmd9uMk",
   "yt_attente": null
+ },
+ {
+  "date": "2026-12-24T17:01:17.117886+00:00",
+  "edition": "2026-12-24T17:51:16.497564+01:00",
+  "semaine": false,
+  "titre": "Macron demande à Téhéran de cesser ses « actions hostiles »",
+  "texte": "Emmanuel Macron a demandé au président iranien de faire cesser les actions hostiles contre la France. Paris accuse Téhéran d'être à l'origine de cyberattaques contre des réfrigérateurs connectés.",
+  "iso": [
+   "FRA",
+   "IRN"
+  ],
+  "pays": "France",
+  "sources": [
+   "20 Minutes",
+   "20 Minutes France",
+   "BFMTV",
+   "France 24",
+   "France 3 Régions",
+   "La Dépêche",
+   "Le Figaro France",
+   "Le Monde",
+   "Le Monde France",
+   "Le Parisien",
+   "Nice-Matin",
+   "Ouest-France",
+   "Sud Ouest",
+   "franceinfo"
+  ],
+  "liens": {
+   "20 Minutes": "https://www.20minutes.fr/monde/4272012-20261224-president-iranien-somme-cesser-actions-hostiles-contre-france-emmanuel-macron?at_medium=display&at_campaign=149",
+   "20 Minutes France": "https://www.20minutes.fr/monde/4272012-20261224-president-iranien-somme-cesser-actions-hostiles-contre-france-emmanuel-macron?at_medium=display&at_campaign=149",
+   "BFMTV": "https://www.bfmtv.com/international/asie/russie/video-emmanuel-macron-friedrich-merz-ursula-von-der-leyen-le-message-de-dmitri-medvedev-vice-president-du-conseil-de-securite-de-russie-aux-dirigeants-europeens_VN-202612240437.html",
+   "France 24": "https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france",
+   "France 3 Régions": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/var/seyne-mer/cancer-du-pancreas-emmanuel-macron-repond-a-une-patiente-varoise-et-annonce-un-acces-accelere-au-rasonque-en-france-3471377.html",
+   "La Dépêche": "https://www.ladepeche.fr/2026/12/20/temoignages-la-presidentielle-sinvite-a-noel-je-trouve-que-ma-mere-est-trop-a-gauche-sujets-tabous-provocations-ces-familles-apprehendent-le-reveillon-13698026.php",
+   "Le Figaro France": "https://sante.lefigaro.fr/cancer-du-pancreas-le-gouvernement-accentue-sa-pression-sur-le-laboratoire-du-rasonque-pour-un-acces-precoce-a-son-traitement-20261224",
+   "Le Monde": "https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html",
+   "Le Monde France": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
+   "Le Parisien": "https://www.leparisien.fr/societe/sante/cancer-du-pancreas-emmanuel-macron-annonce-que-le-rasonque-traitement-contre-la-maladie-devrait-etre-disponible-des-janvier-en-france-24-12-2026-TWBUCF5MBNFOTM6TQV4B4FUG5I.php",
+   "Nice-Matin": "https://www.nicematin.com/societe/politique/emmanuel-macron-passe-son-dernier-reveillon-de-noel-en-tant-que-president-de-la-republique-au-fort-de-bregancon-dans-le-var-10780381",
+   "Ouest-France": "https://sante.ouest-france.fr/cancer/cancer-du-pancreas-emmanuel-macron-annonce-avoir-obtenu-lengagement-du-laboratoire-developpant-le-rasonque-pour-un-acces-accelere-05b4aa92-ffac-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "Sud Ouest": "https://www.sudouest.fr/sante/cancer-du-pancreas-la-france-accentue-sa-pression-pour-obtenir-l-acces-a-un-traitement-revolutionnaire-32025750.php",
+   "franceinfo": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html#xtor=RSS-3-%5Bmonde%5D"
+  },
+  "score": 157.99929370305557,
+  "personne": "Emmanuel Macron",
+  "sig": [
+   "action",
+   "cancer",
+   "cesser",
+   "emmanu",
+   "france",
+   "hostil",
+   "macron",
+   "presid"
+  ],
+  "youtube": "9hBbWxr_60Q",
+  "yt_attente": null
+ },
+ {
+  "date": "2026-12-24T17:01:17.117905+00:00",
+  "edition": "2026-12-24T17:51:16.497564+01:00",
+  "semaine": false,
+  "titre": "Trêve de Noël en Ukraine : une pause fragile de 48 heures",
+  "texte": "En Ukraine, une trêve de 48 heures est entrée en vigueur mercredi au soir entre Kiev et Moscou. Dans la région de Donetsk, elle pourrait permettre à des civils de fuir. Les Européens y voient une occasion pour une paix durable.",
+  "iso": [
+   "UKR",
+   "RUS",
+   "UE"
+  ],
+  "pays": "Ukraine",
+  "sources": [
+   "20 Minutes",
+   "20 Minutes France",
+   "BFMTV",
+   "France 24",
+   "La Dépêche",
+   "Le Figaro",
+   "Le Parisien",
+   "Midi Libre",
+   "RFI",
+   "RTS",
+   "franceinfo"
+  ],
+  "liens": {
+   "20 Minutes": "https://www.20minutes.fr/monde/ukraine/4271946-20261224-guerre-ukraine-debut-treve-fragile-apres-journee-sous-bombes-russes?at_medium=display&at_campaign=149",
+   "20 Minutes France": "https://www.20minutes.fr/monde/ukraine/4271946-20261224-guerre-ukraine-debut-treve-fragile-apres-journee-sous-bombes-russes?at_medium=display&at_campaign=149",
+   "BFMTV": "https://www.bfmtv.com/international/asie/russie/video-guerre-en-ukraine-cote-russe-le-cessez-le-feu-sera-applique-assure-le-porte-parole-du-kremlin-dmitri-peskov_VN-202612240429.html",
+   "France 24": "https://www.france24.com/fr/europe/20261224-ukraine-banquet-noel-sensibiliser-adoption-orphelins-guerre-russie",
+   "La Dépêche": "https://www.ladepeche.fr/2026/12/24/guerre-en-ukraine-vous-navez-pas-honte-il-y-a-une-guerre-dans-le-pays-a-moscou-les-decorations-de-noel-qui-ont-coute-plus-de-6-millions-deuros-font-13718733.php",
+   "Le Figaro": "https://www.lefigaro.fr/international/attaques-meurtrieres-infrastructures-detruites-plusieurs-villes-touchees-en-ukraine-pluie-de-missiles-avant-la-treve-de-noel-20261223",
+   "Le Parisien": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-zaporijjia-visee-par-un-drone-russe-malgre-la-treve-de-noel-moscou-accuse-egalement-kiev-de-frappes-24-12-2026-K7QX6R7RQFFDPMQNDFM2GFOD64.php",
+   "Midi Libre": "https://www.midilibre.fr/2026/12/24/guerre-en-ukraine-vladimir-poutine-assure-que-la-treve-de-noel-tient-malgre-quelques-violations-mineures-13719080.php",
+   "RFI": "https://www.rfi.fr/fr/europe/20261224-guerre-en-ukraine-dans-le-donbass-une-tr%C3%AAve-de-no%C3%ABl-pour-%C3%A9vacuer-les-civils-sous-la-menace-russe",
+   "RTS": "https://www.rts.ch/info/monde/2026/article/guerre-en-ukraine-moscou-accuse-kiev-de-violer-la-treve-de-noel-29458508.html?rts_source=rss_t",
+   "franceinfo": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-en-ukraine-est-une-occasion-unique-pour-une-paix-plus-durable-avec-la-russie-jugent-l-ue-et-cinq-grandes-puissances-europeennes_8343056.html#xtor=RSS-3-%5Bmonde%5D"
+  },
+  "score": 117.99929390444444,
+  "personne": null,
+  "sig": [
+   "euros",
+   "fragil",
+   "guerre",
+   "kiev",
+   "noel",
+   "russie",
+   "treve",
+   "ukrain"
+  ],
+  "youtube": "9hBbWxr_60Q",
+  "yt_attente": null
+ },
+ {
+  "date": "2026-12-24T17:01:17.117912+00:00",
+  "edition": "2026-12-24T17:51:16.497564+01:00",
+  "semaine": false,
+  "titre": "Tempête de neige et pluies perturbent les transports",
+  "texte": "Aux États-Unis, une forte tempête de neige et des pluies intenses perturbent les fêtes de Noël. Plus de 226 000 foyers et entreprises étaient privés d'électricité jeudi matin. Un record de près de 50 000 vols était programmé mercredi.",
+  "iso": [
+   "USA"
+  ],
+  "pays": "États-Unis",
+  "sources": [
+   "20 Minutes",
+   "La Dépêche",
+   "Le Monde",
+   "Le Monde France",
+   "Le Parisien",
+   "Le Progrès",
+   "Midi Libre",
+   "RTS",
+   "Radio-Canada",
+   "Sud Ouest",
+   "franceinfo"
+  ],
+  "liens": {
+   "20 Minutes": "https://www.20minutes.fr/monde/etats-unis/4271910-20261223-etats-unis-routes-fermees-vols-annules-deplacements-noel-perturbes-neige-vent?at_medium=display&at_campaign=149",
+   "La Dépêche": "https://www.ladepeche.fr/2026/12/24/decryptage-comment-des-puces-americaines-nvidia-ont-pu-se-retrouver-dans-des-drones-iraniens-qui-ont-frappe-des-soldats-des-etats-unis-13717206.php",
+   "Le Monde": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-les-fetes-de-noel-perturbees-par-de-fortes-pluies-de-la-neige-et-du-blizzard_6825103_3210.html",
+   "Le Monde France": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-les-fetes-de-noel-perturbees-par-de-fortes-pluies-de-la-neige-et-du-blizzard_6825103_3210.html",
+   "Le Parisien": "https://www.leparisien.fr/international/etats-unis/neige-blizzard-trafic-aerien-tres-perturbe-les-etats-unis-en-alerte-a-lapproche-de-noel-24-12-2026-TXN7UCMQHFESBCOKWYSMOEWX3M.php",
+   "Le Progrès": "https://www.leprogres.fr/insolite/2026/12/24/en-pleine-tempete-un-conducteur-de-chasse-neige-vole-au-secours-d-un-nouveau-ne",
+   "Midi Libre": "https://www.midilibre.fr/2026/12/24/il-vivait-en-france-depuis-70-ans-mais-etait-menace-dexpulsion-la-justice-annule-finalement-loqtf-de-giuseppe-a-la-veille-de-noel-13718723.php",
+   "RTS": "https://www.rts.ch/info/monde/2026/article/etats-unis-une-tempete-hivernale-paralyse-les-transports-29458368.html?rts_source=rss_t",
+   "Radio-Canada": "https://ici.radio-canada.ca/article/info/2309291/meteo-etats-unis-perturbations-aeroports",
+   "Sud Ouest": "https://www.sudouest.fr/international/etats-unis-tempete-neige-et-fortes-pluies-perturbent-les-transports-a-la-veille-de-noel-32026134.php",
+   "franceinfo": "https://www.franceinfo.fr/monde/usa/tempete-de-neige-aux-etats-unis/une-tempete-de-neige-paralyse-les-transports-aux-etats-unis_8342927.html#xtor=RSS-3-%5Bmonde%5D"
+  },
+  "score": 112.99929354277778,
+  "personne": null,
+  "sig": [
+   "annule",
+   "etats",
+   "neige",
+   "noel",
+   "pertur",
+   "tempet",
+   "transp",
+   "unis"
+  ],
+  "youtube": "9hBbWxr_60Q",
+  "yt_attente": null
+ },
+ {
+  "date": "2026-12-24T17:01:17.117920+00:00",
+  "edition": "2026-12-24T17:51:16.497564+01:00",
+  "semaine": false,
+  "titre": "Présidentielle 2027 : le scrutin avancé au 11 et 25 avril",
+  "texte": "En France, la présidentielle de 2027 est avancée au 11 et 25 avril pour éviter le second tour après le 1er-Mai.",
+  "iso": [
+   "FRA"
+  ],
+  "pays": "France",
+  "sources": [
+   "DNA",
+   "France 24",
+   "L'Est Républicain",
+   "La Dépêche",
+   "Le Dauphiné",
+   "Le Parisien",
+   "Le Progrès",
+   "Midi Libre",
+   "Nice-Matin",
+   "Sud Ouest"
+  ],
+  "liens": {
+   "DNA": "https://www.dna.fr/elections/2026/12/24/dates-de-l-election-avancees-tout-ce-qui-change-pour-les-candidats-et-les-electeurs",
+   "France 24": "https://www.france24.com/fr/vid%C3%A9o/20261224-elections-pr%C3%A9sidentielles-fran%C3%A7aises-en-2027-comment-s-organiser",
+   "L'Est Républicain": "https://www.estrepublicain.fr/elections/2026/12/24/dates-de-l-election-avancees-tout-ce-qui-change-pour-les-candidats-et-les-electeurs",
+   "La Dépêche": "https://www.ladepeche.fr/2026/12/24/presidentielle-2027-pourquoi-le-changement-des-dates-du-scrutin-pourrait-couter-des-milliers-de-voix-a-jean-luc-melenchon-13718959.php",
+   "Le Dauphiné": "https://www.ledauphine.com/sante/2026/12/24/cancer-du-pancreas-le-rasonque-accessible-en-france-des-janvier-apres-la-pression-de-l-executif",
+   "Le Parisien": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-changement-de-dates-du-scrutin-peut-il-perturber-les-elections-legislatives-24-12-2026-7GGF5MX4JJGCNOZ2EXQTS4AJAQ.php",
+   "Le Progrès": "https://www.leprogres.fr/sante/2026/12/24/cancer-du-pancreas-le-rasonque-accessible-en-france-des-janvier-apres-la-pression-de-l-executif",
+   "Midi Libre": "https://www.midilibre.fr/2026/12/24/le-rasonque-bientot-sur-le-marche-francais-emmanuel-macron-annonce-un-acces-accelere-un-espoir-pour-les-patients-atteints-dun-cancer-13719076.php",
+   "Nice-Matin": "https://www.nicematin.com/societe/politique/gouvernement-depasse-plaisanterie-mieux-vaut-tard-que-jamais-les-reactions-politiques-au-changement-de-dates-de-la-presidentielle-2027-10780258",
+   "Sud Ouest": "https://www.sudouest.fr/sport/judo/teddy-riner/presidentielle-2027-teddy-riner-organise-son-premier-meeting-de-campagne-en-guadeloupe-samedi-32024183.php"
+  },
+  "score": 107.99929396583333,
+  "personne": null,
+  "sig": [
+   "2027",
+   "change",
+   "dates",
+   "electi",
+   "emmanu",
+   "france",
+   "macron",
+   "presid"
+  ],
+  "youtube": "9hBbWxr_60Q",
+  "yt_attente": null
+ },
+ {
+  "date": "2026-12-24T17:01:17.117924+00:00",
+  "edition": "2026-12-24T17:51:16.497564+01:00",
+  "semaine": false,
+  "titre": "Pantin : un homme défenestre les jumelles de son ex-compagne",
+  "texte": "À Pantin, en Seine-Saint-Denis, l'une des jumelles de trois mois défenestrées est morte, l'autre est entre la vie et la mort.",
+  "iso": [
+   "FRA"
+  ],
+  "pays": "France",
+  "sources": [
+   "20 Minutes France",
+   "BFMTV",
+   "La Dépêche",
+   "Le Monde France",
+   "Le Parisien",
+   "Midi Libre",
+   "Nice-Matin",
+   "franceinfo France",
+   "franceinfo faits divers"
+  ],
+  "liens": {
+   "20 Minutes France": "https://www.20minutes.fr/faits_divers/4271948-20261224-bebes-jetes-fenetre-pantin-deux-jumelles-decedee?at_medium=display&at_campaign=149",
+   "BFMTV": "https://www.bfmtv.com/police-justice/video-bebes-defenestres-le-suspect-passe-a-tabac-par-des-jeunes-selon-le-maire-de-pantin_VN-202612240432.html",
+   "La Dépêche": "https://www.ladepeche.fr/2026/12/24/bebes-jetes-du-troisieme-etage-dun-immeuble-a-pantin-lune-des-jumelles-est-decedee-sa-soeur-toujours-hospitalisee-en-soins-intensifs-13718604.php",
+   "Le Monde France": "https://www.lemonde.fr/societe/article/2026/12/24/bebes-defenestres-a-pantin-l-une-des-jumelles-est-morte-un-homme-a-ete-place-en-garde-a-vue_6825063_3224.html",
+   "Le Parisien": "https://www.leparisien.fr/seine-saint-denis-93/bebes-defenestres-a-pantin-le-maire-decrit-une-scene-abominable-et-horrible-un-rassemblement-prevu-ce-soir-24-12-2026-2D43ASJWB5G7XIAJ4M3XSYVZDQ.php",
+   "Midi Libre": "https://www.midilibre.fr/2026/12/24/bebes-de-trois-mois-defenestres-en-ile-de-france-jai-entendu-tout-un-vacarme-sous-le-choc-temoins-et-passants-racontent-le-moment-du-drame-13718669.php",
+   "Nice-Matin": "https://www.nicematin.com/faits-divers/pantin-l-une-des-jumelles-de-trois-mois-jetees-du-3e-etage-est-decedee-l-ex-compagnon-de-la-mere-en-garde-a-vue-10780229",
+   "franceinfo France": "https://www.franceinfo.fr/faits-divers/l-une-des-jumelles-de-trois-mois-defenestrees-a-pantin-est-decedee_8342909.html#xtor=RSS-3-%5Bfrance%5D",
+   "franceinfo faits divers": "https://www.franceinfo.fr/faits-divers/a-pantin-apres-le-drame-des-jumelles-defenestrees-les-habitants-du-quartier-n-imaginent-pas-feter-noel_8342888.html#xtor=RSS-3-%5Bfaits-divers%5D"
+  },
+  "score": 99.99929399472222,
+  "personne": null,
+  "sig": [
+   "bebes",
+   "decede",
+   "defene",
+   "etage",
+   "jetes",
+   "jumell",
+   "pantin",
+   "suspec"
+  ],
+  "youtube": "9hBbWxr_60Q",
+  "yt_attente": null
  }
 ]
