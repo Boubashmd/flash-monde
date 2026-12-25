@@ -1,146 +1,6 @@
 [
  {
   "sig": [
-   "2027",
-   "avance",
-   "avril",
-   "dates",
-   "electi",
-   "melenc",
-   "presid",
-   "semain"
-  ],
-  "date": "2026-12-23T16:51:41.729653+00:00",
-  "titre": "L'Élysée avance la présidentielle au 11 et 25 avril 2027"
- },
- {
-  "sig": [
-   "acteur",
-   "avait",
-   "cinema",
-   "clint",
-   "eastwo",
-   "hollyw",
-   "legend",
-   "mort"
-  ],
-  "date": "2026-12-23T16:51:41.729669+00:00",
-  "titre": "Clint Eastwood est mort à l'âge de 96 ans"
- },
- {
-  "sig": [
-   "frappe",
-   "guerre",
-   "heures",
-   "kiev",
-   "noel",
-   "russie",
-   "treve",
-   "ukrain"
-  ],
-  "date": "2026-12-23T16:51:41.729672+00:00",
-  "titre": "La Russie frappe Kiev avant la trêve de Noël"
- },
- {
-  "sig": [
-   "abattu",
-   "drone",
-   "engin",
-   "finlan",
-   "objet",
-   "proven",
-   "russie",
-   "volant"
-  ],
-  "date": "2026-12-23T16:51:41.729675+00:00",
-  "titre": "La Finlande abat un engin volant venu de Russie"
- },
- {
-  "sig": [
-   "donald",
-   "eisenk",
-   "gadi",
-   "guerre",
-   "iran",
-   "israel",
-   "moyen",
-   "trump"
-  ],
-  "date": "2026-12-23T16:51:41.729677+00:00",
-  "titre": "Trump reçoit Gadi Eisenkot en Floride"
- },
- {
-  "sig": [
-   "2027",
-   "avance",
-   "avril",
-   "dates",
-   "electi",
-   "melenc",
-   "presid",
-   "semain"
-  ],
-  "date": "2026-12-23T16:56:17.637993+00:00",
-  "titre": "L'Élysée avance la présidentielle au 11 et 25 avril 2027"
- },
- {
-  "sig": [
-   "acteur",
-   "avait",
-   "cinema",
-   "clint",
-   "eastwo",
-   "hollyw",
-   "legend",
-   "mort"
-  ],
-  "date": "2026-12-23T16:56:17.638006+00:00",
-  "titre": "Clint Eastwood est mort à l'âge de 96 ans"
- },
- {
-  "sig": [
-   "frappe",
-   "guerre",
-   "heures",
-   "kiev",
-   "noel",
-   "russie",
-   "treve",
-   "ukrain"
-  ],
-  "date": "2026-12-23T16:56:17.638009+00:00",
-  "titre": "La Russie frappe Kiev avant la trêve de Noël"
- },
- {
-  "sig": [
-   "abattu",
-   "drone",
-   "engin",
-   "finlan",
-   "objet",
-   "proven",
-   "russie",
-   "volant"
-  ],
-  "date": "2026-12-23T16:56:17.638011+00:00",
-  "titre": "La Finlande abat un engin volant venu de Russie"
- },
- {
-  "sig": [
-   "donald",
-   "eisenk",
-   "gadi",
-   "guerre",
-   "iran",
-   "israel",
-   "moyen",
-   "trump"
-  ],
-  "date": "2026-12-23T16:56:17.638014+00:00",
-  "titre": "Trump reçoit Gadi Eisenkot en Floride"
- },
- {
-  "sig": [
    "action",
    "cancer",
    "cesser",
@@ -278,5 +138,75 @@
   ],
   "date": "2026-12-24T16:59:05.199132+00:00",
   "titre": "Pantin : un homme défenestre les jumelles de son ex-compagne"
+ },
+ {
+  "sig": [
+   "americ",
+   "donald",
+   "etats",
+   "neige",
+   "noel",
+   "pluies",
+   "trump",
+   "unis"
+  ],
+  "date": "2026-12-25T16:51:45.997946+00:00",
+  "titre": "Tempête aux États-Unis : des centaines de vols annulés à Noël"
+ },
+ {
+  "sig": [
+   "abattu",
+   "engin",
+   "explos",
+   "finlan",
+   "missil",
+   "probab",
+   "russe",
+   "volant"
+  ],
+  "date": "2026-12-25T16:51:45.997962+00:00",
+  "titre": "Finlande : un missile russe probablement abattu mercredi"
+ },
+ {
+  "sig": [
+   "blesse",
+   "fusill",
+   "marne",
+   "mort",
+   "pleine",
+   "rue",
+   "val",
+   "villej"
+  ],
+  "date": "2026-12-25T16:51:45.997965+00:00",
+  "titre": "Villejuif : un mort et un blessé par balle en pleine rue"
+ },
+ {
+  "sig": [
+   "benedi",
+   "gaza",
+   "noel",
+   "pape",
+   "prie",
+   "soudan",
+   "tenebr",
+   "ukrain"
+  ],
+  "date": "2026-12-25T16:51:45.997968+00:00",
+  "titre": "Léon XIV appelle à la paix à Gaza, au Soudan et en Ukraine"
+ },
+ {
+  "sig": [
+   "appell",
+   "cuba",
+   "etats",
+   "famill",
+   "noel",
+   "ukrain",
+   "unis",
+   "veille"
+  ],
+  "date": "2026-12-25T16:51:45.997971+00:00",
+  "titre": "Ukraine et Russie s'accusent de violer la trêve de Noël"
  }
 ]

@@ -1,1 +1,1165 @@
-[]
+[
+ {
+  "type": "edition",
+  "jeton": "144645",
+  "messages": {
+   "0": 1625,
+   "1": 1626,
+   "2": 1627,
+   "3": 1628,
+   "4": 1629
+  },
+  "id_fin": 1630,
+  "etat": {
+   "0": true,
+   "1": true,
+   "2": true,
+   "3": true,
+   "4": true
+  },
+  "sujets": [
+   {
+    "articles": [
+     {
+      "source": "Euronews",
+      "titre": "Tempête hivernale aux États-Unis : des centaines de vols annulés en pleine période de Noël",
+      "resume": "Plus de 7 400 vols ont été retardés et 749 annulés jeudi aux États-Unis, après qu'un avion de Delta a glissé hors d'une piste enneigée à Minneapolis. Les prévisionnistes alertent sur la persistance de fortes chutes de neige, de pluies abondantes et de risques d'inondation.",
+      "lien": "https://fr.euronews.com/2026/12/25/tempete-hivernale-aux-etats-unis-des-centaines-de-vols-annules-en-pleine-periode-de-noel",
+      "date": "2026-12-25T08:28:39+00:00",
+      "groupe": "Euronews",
+      "image": ""
+     },
+     {
+      "source": "France 24",
+      "titre": "Blizzard et fortes pluies : une tempête gâche les fêtes de Noël aux États-Unis",
+      "resume": "Dans le nord-ouest des États-Unis, une tempête de neige est en train de gâcher les fêtes. Plusieurs centaines de vols ont été annulés, des millions d’Américains ne pourront pas rejoindre leurs familles.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-blizzard-et-fortes-pluies-une-temp%C3%AAte-g%C3%A2che-les-f%C3%AAtes-de-no%C3%ABl-aux-%C3%A9tats-unis",
+      "date": "2026-12-25T11:01:03+00:00",
+      "groupe": "France 24",
+      "image": "https://s.france24.com/media/display/3cbe29b0-0050-11f2-8714-dda51d11c6f2/w:1024/p:16x9/FR-20261225-091000-091135-CS.jpg"
+     },
+     {
+      "source": "Le Monde",
+      "titre": "Aux Etats-Unis, neige, vent et pluies torrentielles perturbent les transports et les fêtes de fin d’année",
+      "resume": "Selon le ministre des transports, le ciel américain devait connaître sa saison des fêtes la plus dense depuis vingt ans, avec plus de 305 000 vols programmés entre les 21 et 27 décembre. Vendredi, à l’aube, près de 600 annulations étaient déjà enregistrées.",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/25/aux-etats-unis-neige-vent-et-pluies-torrentielles-perturbent-les-transports-et-les-fetes-de-fin-d-annee_6825270_3210.html",
+      "date": "2026-12-25T13:44:01+00:00",
+      "groupe": "Le Monde",
+      "image": "https://img.lemde.fr/2026/12/24/407/0/5620/2810/644/322/60/0/1fa4c7b_ftp-1-07igiak6l2fz-afp-e3db3qy.jpg"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "EN IMAGES. Tempêtes de neige, fortes pluies et vents violents... Le Noël très perturbé des Américains",
+      "resume": "Les Etats-Unis connaissent depuis quelques jours des intempéries qui viennent bouleverser les fêtes de fin d'année en entraînant des interruptions de trafic dans les transports et des coupures d'électricité.",
+      "lien": "https://www.franceinfo.fr/monde/usa/en-images-tempetes-de-neige-fortes-pluies-et-vents-violents-le-noel-tres-perturbe-des-americains_8344073.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-25T14:37:43+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/PwG3UU7-GQjOITOteXSuQFM78cU/0x882:8462x5642/432x243/filters:format(jpg)/2026/12/25/6b2e4f53ad918126784165.jpg"
+     },
+     {
+      "source": "Le Figaro",
+      "titre": "Du Chili à l’Indonésie en passant par les États-Unis, les célébrations de Noël à travers le monde",
+      "resume": "EN IMAGES - Sapins géants, messes, illuminations… Le monde entier fête Noël avec des festivités.",
+      "lien": "https://www.lefigaro.fr/international/du-chili-a-l-indonesie-en-passant-par-les-etats-unis-les-celebrations-de-noel-a-travers-le-monde-20261225",
+      "date": "2026-12-25T08:56:44+00:00",
+      "groupe": "Le Figaro",
+      "image": ""
+     },
+     {
+      "source": "RTS",
+      "titre": "Neige, vent et pluies torrentielles: le ciel se déchaîne sur les Américains avant Noël",
+      "resume": "Les intempéries accompagnées de vents violents continuaient de perturber les transports jeudi aux États-Unis. Le pays est coupé en deux avec de fortes chutes de neige dans le nord-ouest et les grandes plaines du Midwest tandis que l'est recevait des pluies intenses.",
+      "lien": "https://www.rts.ch/info/monde/2026/article/etats-unis-une-tempete-hivernale-paralyse-les-transports-29458368.html?rts_source=rss_t",
+      "date": "2026-12-24T18:32:00+00:00",
+      "groupe": "RTS",
+      "image": "https://img.rts.ch/articles/2026/image/cedfc159-29458841.image?w=320&h=180"
+     },
+     {
+      "source": "20 Minutes",
+      "titre": "Etats-Unis : Neige, vent et pluies torrentielles… Un Noël infernal pour les Américains",
+      "resume": "Les Etats-Unis sont confrontés à d’importantes intempéries à la veille de Noël. Entre fortes chutes de neige, pluies intenses et vents violents, les déplacements restent difficiles dans plusieurs régions du pays",
+      "lien": "https://www.20minutes.fr/monde/etats-unis/4272075-20261225-etats-unis-neige-vent-pluies-torrentielles-noel-infernal-americains?at_medium=display&at_campaign=149",
+      "date": "2026-12-25T01:00:54+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/1Nay855LTjaNOxGrdYQMqyk/1200x768_la-pluie-et-le-vent-de-la-veille-de-noel-n-ont-pas-dissuade-les-gens-de-visiter-midtown-manhattan-pour-admirer-le-sapin-de-noel-de-times-square-et-du-rockefeller-center-a-new-york-dans-l-etat-de-new-york-le-24-decembre-2026-photo-de-lev-radin-sipa-etats-unis-76189135-2612242159"
+     },
+     {
+      "source": "Le Figaro France",
+      "titre": "Face aux États-Unis accusés de «voler» la France aux «mille fromages», un appel à «surtaxer» les produits américains",
+      "resume": "Avec sa «Farm Bill» tout juste promulguée, Donald Trump cherche à laisser des producteurs américains utiliser des dénominations alimentaires avec un statut d’Appellation d’origine protégée. Le ministère de l’Agriculture est en cours d’analyse du texte et de ses implications.",
+      "lien": "https://www.lefigaro.fr/conso/face-aux-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-un-appel-a-surtaxer-les-produits-americains-20261225",
+      "date": "2026-12-25T11:39:11+00:00",
+      "groupe": "Le Figaro",
+      "image": "https://i.f1g.fr/media/cms/3000x1899_crop/2026/12/25/ea37d83efa0d110a169a5b454e66cec1820316f2384c5b0f3be27931c3bcfccd.JPG"
+     },
+     {
+      "source": "20 Minutes France",
+      "titre": "Trump contre « la France aux mille fromages »… Face aux AOP menacées, un appel à surtaxer les produits américains",
+      "resume": "Ce vendredi sur RMC, le président de la Fédération française des producteurs de lait s’est alarmé de la « Farm Bill » promulguée par Donald Trump et qui autorise les agriculteurs américains à utiliser des dénominations telles que camembert ou brie",
+      "lien": "https://www.20minutes.fr/economie/4272090-20261225-trump-contre-france-mille-fromages-face-aop-menacees-appel-surtaxer-produits-americains?at_medium=display&at_campaign=149",
+      "date": "2026-12-25T10:59:31+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/f6UjBzF6Qm2Y5ekojFrZrCk/1200x768_le-president-donald-trump-prend-la-parole-lors-d-un-appel-avec-des-militaires-au-domaine-de-mar-a-lago-a-palm-beach-en-floride-le-jeudi-24-decembre-2026-ap-photo-jacquelyn-martin-flpu573-26358831691062-2612250007"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "De Kiev à Nairobi en passant par le Japon: tour du monde en images des célébrations de Noël",
+      "resume": "À travers le globe, des millions de personnes célèbrent Noël, sous différentes cultures, conditions météorologiques ou contextes politiques.",
+      "lien": "https://www.bfmtv.com/international/de-kiev-a-nairobi-en-passant-par-le-japon-tour-du-monde-en-images-des-celebrations-de-noel_AN-202612250217.html",
+      "date": "2026-12-25T14:06:32+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/vzhsMYd24fSF95nlsBnxVyeazv8=/0x106:2048x1258/800x0/images/Noel-Kiev-2407225.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "\"Ils sont en train d'essayer de nous voler notre gastronomie\": les producteurs français réclament des surtaxes contre les États-Unis après la loi de Donald Trump sur les appellations protégées",
+      "resume": "La nouvelle loi agricole américaine, qui défend l'utilisation de 53 dénominations alimentaires par les producteurs américains, suscite la colère de la filière laitière française. Son président, Yohann Barbe, accuse Washington de menacer le patrimoine gastronomique français et appelle Bruxelles à riposter en surtaxant les produits américains.",
+      "lien": "https://www.bfmtv.com/economie/entreprises/agriculture/ils-sont-en-train-d-essayer-de-nous-voler-notre-gastronomie-les-producteurs-francais-reclament-des-surtaxes-contre-les-etats-unis-apres-la-loi-de-donald-trump-sur-les-appellations-protegees_AD-202612250195.html",
+      "date": "2026-12-25T12:46:45+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/h3_SRDwZ9_VOl3rIzIG9XbWyhR4=/0x105:2048x1257/800x0/images/Des-fromages-d-Abondance-a-Chatel-en-Haute-Savoie-le-20-aout-2013-2119095.jpg"
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "Camembert, brie, feta... pourquoi la nouvelle loi agricole américaine provoque la colère des producteurs de lait français",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/economie/camembert-brie-feta-pourquoi-la-nouvelle-loi-agricole-americaine-provoque-la-colere-des-producteurs-de-lait-francais-25-12-2026-PHGUGNB7LJDE3OFQGS4QJLXFHM.php",
+      "date": "2026-12-25T16:51:23.989965+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "« Ils ne feront pas long feu » : la lourde menace de Donald Trump adressée à l’Iran lors de son discours de Noël",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/etats-unis/ils-ne-feront-pas-long-feu-la-lourde-menace-de-donald-trump-adressee-a-liran-lors-de-son-discours-de-noel-25-12-2026-3JLHLPCCFFFUZIWNVNFKWKZ63Q.php",
+      "date": "2026-12-25T16:51:23.990097+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "Restreindre les exportations de puces américaines ? Trump ne s’y opposera pas, même si cette loi « peut provoquer beaucoup de problèmes » selon lui",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/high-tech/restreindre-les-exportations-de-puces-americaines-trump-ne-sy-opposera-pas-meme-si-cette-loi-peut-provoquer-beaucoup-de-problemes-selon-lui-25-12-2026-2RRLWBL3Q5GTZBP5Z5IVRYUZ2E.php",
+      "date": "2026-12-25T16:51:23.990449+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "« Nous saurons probablement tout là-dessus » : Donald Trump veut trouver les causes des explosions dans une usine d’armement en Serbie",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/nous-saurons-probablement-tout-la-dessus-donald-trump-veut-trouver-les-causes-des-explosions-dans-une-usine-darmement-en-serbie-25-12-2026-Z5MO6IR3IZABBFEVFVXCYAB3YU.php",
+      "date": "2026-12-25T16:51:23.990565+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "Plus de 30 cm de neige, des inondations et des milliers de vols retardés : le Noël de millions d’Américains perturbé par de violentes intempéries",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/etats-unis/plus-de-30-cm-de-neige-des-inondations-et-des-milliers-de-vols-retardes-le-noel-de-millions-damericains-perturbe-par-de-violentes-intemperies-25-12-2026-HOKFYAW6DFDIBGTGC4GECFFLFY.php",
+      "date": "2026-12-25T16:51:23.990783+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Ouest-France",
+      "titre": "Restrictions américaines sur les puces : après la décision de Donald Trump, la Chine prédit un « chaos » et promet de riposter",
+      "resume": "La Chine promet ce vendredi 25 décembre une riposte aux nouvelles restrictions américaines sur les exportations de puces que Donald Trump s’apprête à promulguer, prévenant que leur mise en application provoquerait le « chaos » dans les chaînes mondiales d’approvisionnement.",
+      "lien": "https://www.ouest-france.fr/monde/chine/restrictions-americaines-sur-les-puces-apres-la-decision-de-donald-trump-la-chine-predit-un-chaos-et-promet-de-riposter-cf9e8454-0074-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "date": "2026-12-25T16:07:02+00:00",
+      "groupe": "Ouest-France",
+      "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMDUzMGZkMDJiNjgyZTRjYTJkMDYzNmMwMGM3ZGI0NTk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=f40e62aaff87df23495cfd4df6f33f56531d9d3e5581cdd8d7e13c45f57f4b2a"
+     },
+     {
+      "source": "Nice-Matin",
+      "titre": "Camembert, brie, parmesan… Une loi américaine accusée de « voler » la France aux « mille fromages », un appel à la riposte",
+      "resume": "Une nouvelle loi agricole promulguée par Donald Trump menace des appellations européennes protégées. Ce vendredi 25 décembre 2026, le président de la Fédération française des producteurs de lait a réclamé une surtaxe des produits américains.",
+      "lien": "https://www.nicematin.com/economie/camembert-brie-parmesan-une-loi-americaine-accusee-de-voler-la-france-aux-mille-fromages-un-appel-a-la-riposte-10780860",
+      "date": "2026-12-25T10:34:03+00:00",
+      "groupe": "Nice-Matin",
+      "image": "https://assets.nicematin.com/articles/10/78/08/60/OG-10780860-1200-800-3c7e9ee_ftp-1-qtalbwpr5dst-afp-e37w3nt.jpg"
+     },
+     {
+      "source": "Sud Ouest",
+      "titre": "Restrictions américaines sur les puces : la Chine prédit un « chaos » et promet de riposter",
+      "resume": "Ces restrictions pourraient raviver les tensions entre les deux premières économies mondiales, qui viennent pourtant de convenir de prolonger de six mois supplémentaires leur trêve sur les droits de douane,",
+      "lien": "https://www.sudouest.fr/international/etats-unis/restrictions-americaines-sur-les-puces-la-chine-predit-un-chaos-et-promet-de-riposter-32031362.php",
+      "date": "2026-12-25T14:50:03+00:00",
+      "groupe": "Sud Ouest",
+      "image": "https://media.sudouest.fr/32031362/1200x-1/20261220010104-6599312.jpg"
+     },
+     {
+      "source": "Le Dauphiné",
+      "titre": "En images. Des sculptures de neige sous la super lune : le spectacle magique du Mézenc la veille de Noël",
+      "resume": "Le Mézenc ne pouvait pas offrir meilleur cadeau la veille de Noël. Revêtu d’un manteau blanc et rougi par le lever de soleil, le mont qui domine à la fois l’Ardèche et la Haute-Loire a aussi été éclairé par la super lune. Sans compter sur les sculptures de neige, ciselées par le vent violent, qui ajoutent une touche de féerie à ce spectacle magique.",
+      "lien": "https://www.ledauphine.com/environnement/2026/12/25/la-neige-la-super-lune-et-le-soleil-revelent-la-legende-du-mezenc",
+      "date": "2026-12-25T09:03:00+00:00",
+      "groupe": "EBRA",
+      "image": "https://cdn-s-www.ledauphine.com/images/6A2E7043-7CBF-4E17-A607-066E7352FBCA/NW_listB/des-sculptures-de-neige-sous-la-super-lune-le-spectacle-magique-du-mezenc-la-veille-de-noel-1798186828.jpg"
+     }
+    ],
+    "sources": [
+     "20 Minutes",
+     "20 Minutes France",
+     "BFMTV",
+     "Euronews",
+     "France 24",
+     "Le Dauphiné",
+     "Le Figaro",
+     "Le Figaro France",
+     "Le Monde",
+     "Le Parisien",
+     "Nice-Matin",
+     "Ouest-France",
+     "RTS",
+     "Sud Ouest",
+     "franceinfo"
+    ],
+    "sig": [
+     "americ",
+     "donald",
+     "etats",
+     "neige",
+     "noel",
+     "pluies",
+     "trump",
+     "unis"
+    ],
+    "score": 152.99926402416668,
+    "suite": null,
+    "pays": "États-Unis",
+    "requete": "United States city skyline",
+    "prioritaire": true,
+    "titre": "Tempête aux États-Unis : des centaines de vols annulés à Noël",
+    "texte": "Aux États-Unis, une tempête de neige, de pluie et de vent perturbe les transports à l'approche de Noël. Plus de 700 vols ont été annulés jeudi, et plus de 7 400 retardés, selon les sources.",
+    "texte_long": "Aux États-Unis, une tempête de neige, de pluie et de vent perturbe les transports à l'approche de Noël. Plus de 700 vols ont été annulés jeudi, et plus de 7 400 retardés, selon les sources.",
+    "flash": "Aux États-Unis, la tempête de neige et de pluie perturbe les fêtes : plus de 700 vols annulés jeudi.",
+    "politique": false,
+    "_chiffre_brut": {
+     "nombre": "749",
+     "legende": "vols annulés jeudi"
+    },
+    "iso": [
+     "USA"
+    ],
+    "personne": null,
+    "avec": null,
+    "chiffre": null,
+    "lien": null,
+    "hashtags": [
+     "#Meteo",
+     "#Transports"
+    ],
+    "liens": {
+     "20 Minutes": "https://www.20minutes.fr/monde/etats-unis/4272075-20261225-etats-unis-neige-vent-pluies-torrentielles-noel-infernal-americains?at_medium=display&at_campaign=149",
+     "20 Minutes France": "https://www.20minutes.fr/economie/4272090-20261225-trump-contre-france-mille-fromages-face-aop-menacees-appel-surtaxer-produits-americains?at_medium=display&at_campaign=149",
+     "BFMTV": "https://www.bfmtv.com/international/de-kiev-a-nairobi-en-passant-par-le-japon-tour-du-monde-en-images-des-celebrations-de-noel_AN-202612250217.html",
+     "Euronews": "https://fr.euronews.com/2026/12/25/tempete-hivernale-aux-etats-unis-des-centaines-de-vols-annules-en-pleine-periode-de-noel",
+     "France 24": "https://www.france24.com/fr/vid%C3%A9o/20261225-blizzard-et-fortes-pluies-une-temp%C3%AAte-g%C3%A2che-les-f%C3%AAtes-de-no%C3%ABl-aux-%C3%A9tats-unis",
+     "Le Dauphiné": "https://www.ledauphine.com/environnement/2026/12/25/la-neige-la-super-lune-et-le-soleil-revelent-la-legende-du-mezenc",
+     "Le Figaro": "https://www.lefigaro.fr/international/du-chili-a-l-indonesie-en-passant-par-les-etats-unis-les-celebrations-de-noel-a-travers-le-monde-20261225",
+     "Le Figaro France": "https://www.lefigaro.fr/conso/face-aux-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-un-appel-a-surtaxer-les-produits-americains-20261225",
+     "Le Monde": "https://www.lemonde.fr/international/article/2026/12/25/aux-etats-unis-neige-vent-et-pluies-torrentielles-perturbent-les-transports-et-les-fetes-de-fin-d-annee_6825270_3210.html",
+     "Le Parisien": "https://www.leparisien.fr/economie/camembert-brie-feta-pourquoi-la-nouvelle-loi-agricole-americaine-provoque-la-colere-des-producteurs-de-lait-francais-25-12-2026-PHGUGNB7LJDE3OFQGS4QJLXFHM.php",
+     "Nice-Matin": "https://www.nicematin.com/economie/camembert-brie-parmesan-une-loi-americaine-accusee-de-voler-la-france-aux-mille-fromages-un-appel-a-la-riposte-10780860",
+     "Ouest-France": "https://www.ouest-france.fr/monde/chine/restrictions-americaines-sur-les-puces-apres-la-decision-de-donald-trump-la-chine-predit-un-chaos-et-promet-de-riposter-cf9e8454-0074-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "RTS": "https://www.rts.ch/info/monde/2026/article/etats-unis-une-tempete-hivernale-paralyse-les-transports-29458368.html?rts_source=rss_t",
+     "Sud Ouest": "https://www.sudouest.fr/international/etats-unis/restrictions-americaines-sur-les-puces-la-chine-predit-un-chaos-et-promet-de-riposter-32031362.php",
+     "franceinfo": "https://www.franceinfo.fr/monde/usa/en-images-tempetes-de-neige-fortes-pluies-et-vents-violents-le-noel-tres-perturbe-des-americains_8344073.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    "date_affichee": "25 décembre 2026"
+   },
+   {
+    "articles": [
+     {
+      "source": "France 24",
+      "titre": "Finlande : l'engin volant abattu \"probablement\" un missile russe chargé d'explosifs",
+      "resume": "L'engin volant abattu mercredi dans le centre de la Finlande était \"probablement\" un missile de croisière russe transportant des explosifs, a déclaré vendredi le président finlandais, ajoutant que rien ne laissait penser à ce stade qu'il s'agissait d'un acte délibéré visant le pays nordique. Récit de David Gilberg.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-finlande-l-engin-volant-abattu-probablement-un-missile-russe-charg%C3%A9-d-explosifs",
+      "date": "2026-12-25T14:32:24+00:00",
+      "groupe": "France 24",
+      "image": "https://s.france24.com/media/display/214f8b78-006f-11f2-b040-b345180e84f4/w:1024/p:16x9/FR-20261225-150259-150443-CS.jpg"
+     },
+     {
+      "source": "RFI",
+      "titre": "Finlande: l'engin abattu mercredi était «probablement» un missile russe transportant des explosifs",
+      "resume": "L'engin volant abattu mercredi 23 décembre dans le centre de la Finlande était « très probablement » un missile de croisière russe transportant des explosifs, a annoncé vendredi le président finlandais Alexander Stubb. Helsinki a convoqué l'ambassadeur russe pour obtenir des explications.",
+      "lien": "https://www.rfi.fr/fr/europe/20261225-finlande-l-engin-abattu-mercredi-%C3%A9tait-tr%C3%A8s-probablement-un-missile-russe-transportant-des-explosifs",
+      "date": "2026-12-25T12:50:23+00:00",
+      "groupe": "RFI",
+      "image": "https://s.rfi.fr/media/display/9dc80508-0061-11f2-973d-dda51d11c6f2/w:1024/p:16x9/AFP-20261225-E3E62Y4-v1-HighRes-FinlandRussiaPoliticsDefence.jpg"
+     },
+     {
+      "source": "Le Monde",
+      "titre": "Finlande : l’engin volant abattu mercredi était « probablement » un missile russe transportant des explosifs",
+      "resume": "« Rien ne nous permet de penser qu’il s’agissait d’un acte délibéré visant spécifiquement la Finlande », a affirmé le président finlandais, Alexander Stubb, vendredi. L’ambassadeur de Russie en Finlande a été convoqué par la ministre des affaires étrangères.",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
+      "date": "2026-12-25T12:04:39+00:00",
+      "groupe": "Le Monde",
+      "image": "https://img.lemde.fr/2026/12/25/173/0/5120/2560/644/322/60/0/734ef6c_ftp-1-kkt5q6zu9jij-afp-e3e62x2.jpg"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "Ce que l'on sait de l'engin volant abattu en Finlande, décrit comme étant \"très probablement un missile de croisière russe\" transportant des explosifs",
+      "resume": "La ministre des Affaires étrangères finlandaise a déclaré sur X avoir convoqué l'ambassadeur russe vendredi \"et a réitéré sa demande auprès des autorités russes de fournir des explications sur la grave et exceptionnelle violation de l'espace aérien\".",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-25T16:07:59+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/wUvP1smuHqdQ0tvMxI0WuBJIwew/0x223:2599x1685/432x243/filters:format(jpg)/2026/12/25/6b2e86685707e607674515.jpg"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "La Finlande convoque l'ambassadeur de la Russie après la \"grave et exceptionnelle violation\" de son espace aérien avec \"très probablement un missile de croisière russe\"",
+      "resume": "Le chef de l'Otan a dénoncé de son côté un \"nouvel incident dangereux\", tandis que la cheffe de la diplomatie européenne a fustigé une \"nouvelle provocation irresponsable\" de Moscou.",
+      "lien": "https://www.franceinfo.fr/monde/russie/l-engin-volant-abattu-mercredi-en-finlande-etait-probablement-un-missile-russe-avec-des-explosifs-selon-le-president-du-pays_8344289.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-25T14:28:09+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/IqPsYbwh3P57ZjfA06i-7GBQgtw/0x0:6144x3456/432x243/filters:format(jpg)/2026/12/25/6b2e7091f3255390166793.jpg"
+     },
+     {
+      "source": "RTS",
+      "titre": "L'engin volant abattu mercredi en Finlande était \"probablement\" un missile russe",
+      "resume": "L'engin volant abattu mercredi dans le centre de la Finlande était \"probablement\" un missile de croisière russe transportant des explosifs, a déclaré vendredi le président finlandais, ajoutant que rien ne laissait penser à ce stade qu'il s'agissait d'un acte délibéré visant le pays nordique.",
+      "lien": "https://www.rts.ch/info/monde/2026/article/finlande-le-missile-abattu-etait-probablement-russe-29459112.html?rts_source=rss_t",
+      "date": "2026-12-25T16:43:54+00:00",
+      "groupe": "RTS",
+      "image": "https://img.rts.ch/articles/2026/image/113d4432-29459113.image?w=320&h=180"
+     },
+     {
+      "source": "20 Minutes",
+      "titre": "L’engin volant abattu en Finlande serait « probablement » un missile russe chargé d’explosifs selon Helsinki",
+      "resume": "Mercredi, un engin volant a été abattu au centre de la Finlande. « C’était très probablement un missile de croisière russe qui contenait des explosifs », annonce le président finlandais Alexander Stubb ce vendredi",
+      "lien": "https://www.20minutes.fr/monde/4272099-20261225-engin-volant-abattu-finlande-probablement-missile-russe-charge-explosifs-selon-helsinki?at_medium=display&at_campaign=149",
+      "date": "2026-12-25T13:19:09+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/q1L65FI4TbWqbaEzTg7Q7ik/1200x768_sur-cette-photo-prise-par-le-pilote-de-l-avion-de-chasse-l-endroit-ou-l-armee-de-l-air-finlandaise-a-intercepte-un-drone-presume-est-visible-dans-la-region-de-havukkamaeki-a-environ-20-kilometres-au-nord-est-de-pihtipudas-dans-le-centre-de-la-finlande-le-mercredi-23-decembre-2026-appel-via-ap-dsob103-26357548312890-2612231624"
+     },
+     {
+      "source": "Le Monde France",
+      "titre": "Finlande : l’engin volant abattu mercredi était « probablement » un missile russe transportant des explosifs",
+      "resume": "« Rien ne nous permet de penser qu’il s’agissait d’un acte délibéré visant spécifiquement la Finlande », a affirmé le président finlandais, Alexander Stubb, vendredi. L’ambassadeur de Russie en Finlande a été convoqué par la ministre des affaires étrangères.",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
+      "date": "2026-12-25T12:04:39+00:00",
+      "groupe": "Le Monde",
+      "image": "https://img.lemde.fr/2026/12/25/173/0/5120/2560/644/322/60/0/734ef6c_ftp-1-kkt5q6zu9jij-afp-e3e62x2.jpg"
+     },
+     {
+      "source": "Le Figaro France",
+      "titre": "Finlande : Helsinki convoque l’ambassadeur russe après qu’un engin volant, «probablement» un missile tiré par Moscou, a été abattu",
+      "resume": "«Rien ne nous permet de penser qu’il s’agissait d’un acte délibéré visant spécifiquement la Finlande», a déclaré le président finlandais ce vendredi.",
+      "lien": "https://www.lefigaro.fr/international/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs-20261225",
+      "date": "2026-12-25T13:29:58+00:00",
+      "groupe": "Le Figaro",
+      "image": "https://i.f1g.fr/media/cms/1698x955_crop/2026/12/25/673bb8ce64c56671388a51600287089281e1881d0c55a97b84c2242395699173.JPG"
+     },
+     {
+      "source": "20 Minutes France",
+      "titre": "L’engin volant abattu en Finlande serait « probablement » un missile russe chargé d’explosifs selon Helsinki",
+      "resume": "Mercredi, un engin volant a été abattu au centre de la Finlande. « C’était très probablement un missile de croisière russe qui contenait des explosifs », annonce le président finlandais Alexander Stubb ce vendredi",
+      "lien": "https://www.20minutes.fr/monde/4272099-20261225-engin-volant-abattu-finlande-probablement-missile-russe-charge-explosifs-selon-helsinki?at_medium=display&at_campaign=149",
+      "date": "2026-12-25T13:19:09+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/q1L65FI4TbWqbaEzTg7Q7ik/1200x768_sur-cette-photo-prise-par-le-pilote-de-l-avion-de-chasse-l-endroit-ou-l-armee-de-l-air-finlandaise-a-intercepte-un-drone-presume-est-visible-dans-la-region-de-havukkamaeki-a-environ-20-kilometres-au-nord-est-de-pihtipudas-dans-le-centre-de-la-finlande-le-mercredi-23-decembre-2026-appel-via-ap-dsob103-26357548312890-2612231624"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Finlande: l'engin volant abattu \"probablement\" un missile russe chargé d'explosifs, l'ambassadeur russe convoqué par Helsinki",
+      "resume": "Le président finlandais a déclaré ce vendredi 25 décembre que l'engin volant abattu mercredi dans le centre de la Finlande était \"probablement\" un missile de croisière russe transportant des explosifs. Helsinki a convoqué l'ambassadeur russe.",
+      "lien": "https://www.bfmtv.com/international/europe/finlande-l-engin-volant-abattu-probablement-un-missile-russe-charge-d-explosifs-l-ambassadeur-russe-convoque-par-helsinki_AD-202612250207.html",
+      "date": "2026-12-25T13:16:09+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3devC6OeNQYJa4Hipj7Y5A9-sSM=/0x107:2048x1259/800x0/images/L-armee-de-l-air-finlandaise-a-intercepte-un-aeronef-sans-pilote-dans-la-region-de-Havukkamaki-a-environ-20-kilometres-au-nord-est-de-Pihtipudas-en-Finlande-centrale-le-23-decembre-2026-2407265.jpg"
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "Finlande : l’engin volant abattu mercredi était « probablement » un missile russe KH-101 transportant des explosifs, selon le président",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/finlande-lengin-volant-abattu-mercredi-etait-probablement-un-missile-russe-kh-101-transportant-des-explosifs-selon-le-president-25-12-2026-AQYCND2D5NDH3JNLQQEYGIFQWY.php",
+      "date": "2026-12-25T16:51:23.989944+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Sud Ouest",
+      "titre": "L’engin volant abattu mercredi en Finlande était « probablement » un missile russe transportant des explosifs",
+      "resume": "Le président finlandais Alexander Stubb a annoncé que l’objet abattu dans l’espace aérien du pays était très probablement un missile de croisière russe, tout en écartant un acte délibéré",
+      "lien": "https://www.sudouest.fr/international/l-engin-volant-abattu-mercredi-en-finlande-etait-probablement-un-missile-russe-transportant-des-explosifs-32030240.php",
+      "date": "2026-12-25T11:30:22+00:00",
+      "groupe": "Sud Ouest",
+      "image": "https://media.sudouest.fr/32030240/1200x-1/20261223160105-67437512.jpg"
+     },
+     {
+      "source": "La Dépêche",
+      "titre": "DIRECT. Guerre en Ukraine : l'engin volant abattu mercredi en Finlande était \"probablement\" un missile russe transportant des explosifs",
+      "resume": "Suivez les derniers échos de la guerre en Ukraine, ce vendredi 25 décembre 2026, en direct toute la journée sur ladepeche.fr",
+      "lien": "https://www.ladepeche.fr/2026/12/25/direct-guerre-en-ukraine-la-treve-se-poursuit-entre-les-russes-et-les-ukrainiens-elle-doit-prendre-fin-a-22h01-ce-vendredi-soir-13719628.php",
+      "date": "2026-12-25T16:11:00+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.ladepeche.fr/api/v1/images/view/6b2e3393db5682b21709998e/standard/image.jpg?v=1"
+     },
+     {
+      "source": "Midi Libre",
+      "titre": "Un \"probable missile russe\" chargé d’explosifs abattu en Finlande : Helsinki convoque l’ambassadeur et réclame des explications",
+      "resume": "L’engin abattu mercredi dans le centre de la Finlande était très probablement un missile russe Kh-101 chargé d’explosifs, selon le président finlandais Alexander Stubb. Rien n’indique à ce stade un acte délibéré...",
+      "lien": "https://www.midilibre.fr/2026/12/25/un-probable-missile-russe-charge-dexplosifs-abattu-en-finlande-helsinki-convoque-lambassadeur-et-reclame-des-explications-13719824.php",
+      "date": "2026-12-25T14:39:48+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.midilibre.fr/api/v1/images/view/6b2e7d6ae223e91bb304912e/standard/image.jpg?v=1"
+     },
+     {
+      "source": "Le Progrès",
+      "titre": "Finlande. Le missile qui a violé l'espace aérien finlandais était « probablement » russe, selon le président",
+      "resume": "L'engin abattu mercredi dans le centre du pays était vraisemblablement un missile de croisière russe transportant des explosifs. Helsinki ne privilégie toutefois pas la piste d'une intrusion délibérée.",
+      "lien": "https://www.leprogres.fr/defense-guerre-conflit/2026/12/25/le-missile-qui-a-viole-l-espace-aerien-finlandai-etait-probablement-russe-selon-le-president",
+      "date": "2026-12-25T11:51:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     },
+     {
+      "source": "Le Dauphiné",
+      "titre": "Finlande. Le missile qui a violé l'espace aérien finlandais était « probablement » russe, selon le président",
+      "resume": "L'engin abattu mercredi dans le centre du pays était vraisemblablement un missile de croisière russe transportant des explosifs. Helsinki ne privilégie toutefois pas la piste d'une intrusion délibérée.",
+      "lien": "https://www.ledauphine.com/defense-guerre-conflit/2026/12/25/le-missile-qui-a-viole-l-espace-aerien-finlandai-etait-probablement-russe-selon-le-president",
+      "date": "2026-12-25T11:51:00+00:00",
+      "groupe": "EBRA",
+      "image": "https://cdn-s-www.ledauphine.com/images/3DB08E82-8B64-428C-AF6D-10798CDEB251/NW_listB/le-missile-qui-a-viole-l-espace-aerien-finlandais-etait-probablement-russe-selon-le-president-1798199509.jpg"
+     },
+     {
+      "source": "L'Est Républicain",
+      "titre": "Finlande. Le missile qui a violé l'espace aérien finlandais était « probablement » russe, selon le président",
+      "resume": "L'engin abattu mercredi dans le centre du pays était vraisemblablement un missile de croisière russe transportant des explosifs. Helsinki ne privilégie toutefois pas la piste d'une intrusion délibérée.",
+      "lien": "https://www.estrepublicain.fr/defense-guerre-conflit/2026/12/25/le-missile-qui-a-viole-l-espace-aerien-finlandai-etait-probablement-russe-selon-le-president",
+      "date": "2026-12-25T11:51:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     }
+    ],
+    "sources": [
+     "20 Minutes",
+     "20 Minutes France",
+     "BFMTV",
+     "France 24",
+     "L'Est Républicain",
+     "La Dépêche",
+     "Le Dauphiné",
+     "Le Figaro France",
+     "Le Monde",
+     "Le Monde France",
+     "Le Parisien",
+     "Le Progrès",
+     "Midi Libre",
+     "RFI",
+     "RTS",
+     "Sud Ouest",
+     "franceinfo"
+    ],
+    "sig": [
+     "abattu",
+     "engin",
+     "explos",
+     "finlan",
+     "missil",
+     "probab",
+     "russe",
+     "volant"
+    ],
+    "score": 152.9992637911111,
+    "suite": null,
+    "pays": "Russie",
+    "requete": "Moscow Russia",
+    "prioritaire": true,
+    "titre": "Finlande : un missile russe probablement abattu mercredi",
+    "texte": "En Finlande, l'engin volant abattu mercredi dans le centre du pays serait très probablement un missile de croisière russe transportant des explosifs, selon le président Alexander Stubb. Helsinki a convoqué l'ambassadeur de Russie.",
+    "texte_long": "En Finlande, l'engin volant abattu mercredi dans le centre du pays serait très probablement un missile de croisière russe transportant des explosifs, selon le président Alexander Stubb. Helsinki a convoqué l'ambassadeur de Russie.",
+    "flash": "En Finlande, l'engin abattu mercredi serait probablement un missile de croisière russe chargé d'explosifs, selon le président.",
+    "politique": true,
+    "_chiffre_brut": null,
+    "iso": [
+     "FIN",
+     "RUS"
+    ],
+    "personne": "Alexander Stubb",
+    "avec": null,
+    "chiffre": null,
+    "lien": {
+     "de": "RUS",
+     "vers": "FIN",
+     "type": "action"
+    },
+    "hashtags": [
+     "#Defense",
+     "#Diplomatie"
+    ],
+    "liens": {
+     "20 Minutes": "https://www.20minutes.fr/monde/4272099-20261225-engin-volant-abattu-finlande-probablement-missile-russe-charge-explosifs-selon-helsinki?at_medium=display&at_campaign=149",
+     "20 Minutes France": "https://www.20minutes.fr/monde/4272099-20261225-engin-volant-abattu-finlande-probablement-missile-russe-charge-explosifs-selon-helsinki?at_medium=display&at_campaign=149",
+     "BFMTV": "https://www.bfmtv.com/international/europe/finlande-l-engin-volant-abattu-probablement-un-missile-russe-charge-d-explosifs-l-ambassadeur-russe-convoque-par-helsinki_AD-202612250207.html",
+     "France 24": "https://www.france24.com/fr/vid%C3%A9o/20261225-finlande-l-engin-volant-abattu-probablement-un-missile-russe-charg%C3%A9-d-explosifs",
+     "L'Est Républicain": "https://www.estrepublicain.fr/defense-guerre-conflit/2026/12/25/le-missile-qui-a-viole-l-espace-aerien-finlandai-etait-probablement-russe-selon-le-president",
+     "La Dépêche": "https://www.ladepeche.fr/2026/12/25/direct-guerre-en-ukraine-la-treve-se-poursuit-entre-les-russes-et-les-ukrainiens-elle-doit-prendre-fin-a-22h01-ce-vendredi-soir-13719628.php",
+     "Le Dauphiné": "https://www.ledauphine.com/defense-guerre-conflit/2026/12/25/le-missile-qui-a-viole-l-espace-aerien-finlandai-etait-probablement-russe-selon-le-president",
+     "Le Figaro France": "https://www.lefigaro.fr/international/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs-20261225",
+     "Le Monde": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
+     "Le Monde France": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
+     "Le Parisien": "https://www.leparisien.fr/international/finlande-lengin-volant-abattu-mercredi-etait-probablement-un-missile-russe-kh-101-transportant-des-explosifs-selon-le-president-25-12-2026-AQYCND2D5NDH3JNLQQEYGIFQWY.php",
+     "Le Progrès": "https://www.leprogres.fr/defense-guerre-conflit/2026/12/25/le-missile-qui-a-viole-l-espace-aerien-finlandai-etait-probablement-russe-selon-le-president",
+     "Midi Libre": "https://www.midilibre.fr/2026/12/25/un-probable-missile-russe-charge-dexplosifs-abattu-en-finlande-helsinki-convoque-lambassadeur-et-reclame-des-explications-13719824.php",
+     "RFI": "https://www.rfi.fr/fr/europe/20261225-finlande-l-engin-abattu-mercredi-%C3%A9tait-tr%C3%A8s-probablement-un-missile-russe-transportant-des-explosifs",
+     "RTS": "https://www.rts.ch/info/monde/2026/article/finlande-le-missile-abattu-etait-probablement-russe-29459112.html?rts_source=rss_t",
+     "Sud Ouest": "https://www.sudouest.fr/international/l-engin-volant-abattu-mercredi-en-finlande-etait-probablement-un-missile-russe-transportant-des-explosifs-32030240.php",
+     "franceinfo": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    "date_affichee": "25 décembre 2026"
+   },
+   {
+    "articles": [
+     {
+      "source": "franceinfo France",
+      "titre": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris",
+      "resume": "Selon une source proche du dossier, la piste du règlement de comptes sur fond de narcotrafic est privilégiée. Trois personnes étaient activement recherchées, vendredi après-midi.",
+      "lien": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-%5Bfrance%5D",
+      "date": "2026-12-25T15:03:04+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/4yjKtyhjHH9YLRDI49lMGC3-CQE/0x352:6000x3727/432x243/filters:format(jpg)/2026/12/25/6b2e7e4119897557534009.jpg"
+     },
+     {
+      "source": "franceinfo faits divers",
+      "titre": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris",
+      "resume": "Selon une source proche du dossier, la piste du règlement de comptes sur fond de narcotrafic est privilégiée. Trois personnes étaient activement recherchées, vendredi après-midi.",
+      "lien": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-%5Bfaits-divers%5D",
+      "date": "2026-12-25T15:03:04+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/4yjKtyhjHH9YLRDI49lMGC3-CQE/0x352:6000x3727/432x243/filters:format(jpg)/2026/12/25/6b2e7e4119897557534009.jpg"
+     },
+     {
+      "source": "Le Figaro France",
+      "titre": "Val-de-Marne : une fusillade éclate en pleine rue à Villejuif, un mort et un blessé",
+      "resume": "Trois suspects vêtus de noir et connus pour occuper un point de deal à proximité du lieu des faits sont actuellement en fuite.",
+      "lien": "https://www.lefigaro.fr/faits-divers/val-de-marne-une-fusillade-eclate-en-pleine-rue-a-villejuif-un-mort-et-un-blesse-20261225",
+      "date": "2026-12-25T14:51:31+00:00",
+      "groupe": "Le Figaro",
+      "image": "https://i.f1g.fr/media/cms/3000x2050_crop/2026/12/25/aacffb2cb2d55da787365b56cd3688e162bb1406c742be86d4b07e6c8e9168fc.JPG"
+     },
+     {
+      "source": "20 Minutes France",
+      "titre": "Val-de-Marne : Un mort et un blessé par balle en pleine rue à Villejuif",
+      "resume": "Les faits sont survenus ce vendredi, à la mi-journée. Trois personnes ont pris la fuite, selon la police",
+      "lien": "https://www.20minutes.fr/faits_divers/4272100-20261225-val-marne-mort-blesse-balle-pleine-rue-villejuif?at_medium=display&at_campaign=149",
+      "date": "2026-12-25T14:30:11+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/KxDCMJclRNCMWWX88g24Xyk/1200x768_agents-de-police-dans-la-station-de-villejuif-gustave-roussy-de-la-ligne-14-villejuif-francia-le-18-01-2025-photographie-de-chang-martin-sipa-press-des-policiers-au-poste-de-villejuif-gustave-roussy-sur-la-ligne-14-villejuif-francia-18-01-2025-photographie-de-chang-martin-sipa-press-chang-martin-2025-01-18-chang-martin-img-6452-credit-chang-martin-sipa-2501181751"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Val-de-Marne : une fusillade fait un mort et un blessé grave à Villejuif, le jour de Noël",
+      "resume": "Une fusillade a éclaté ce vendredi 25 décembre, jour de Noël, à Villejuif, dans le Val-de-Marne, touchant deux hommes. Une personne est morte, tandis que l'autre a été transportée à l'hôpital. Son pronostic vital est engagé.",
+      "lien": "https://www.bfmtv.com/police-justice/video-val-de-marne-une-fusillade-fait-un-mort-et-un-blesse-grave-a-villejuif-le-jour-de-noel_VN-202612250218.html",
+      "date": "2026-12-25T14:13:28+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/LRceimZkGUTMYmon0USJWn3ZxHo=/0x0:1280x720/800x0/images/Val-de-Marne-une-fusillade-fait-un-mort-et-un-blesse-grave-a-Villejuif-le-jour-de-Noel-2407279.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Une fusillade fait un mort et un blessé grave à Villejuif, le jour de Noël",
+      "resume": "Une fusillade a éclaté ce vendredi 25 décembre, jour de Noël, à Villejuif, dans le Val-de-Marne, touchant deux hommes. Une personne est morte, tandis que l'autre a été transportée à l'hôpital. Son pronostic vital est engagé.",
+      "lien": "https://www.bfmtv.com/police-justice/video-une-fusillade-fait-un-mort-et-un-blesse-grave-a-villejuif-le-jour-de-noel_VN-202612250205.html",
+      "date": "2026-12-25T13:06:45+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/T0owYm2zsjGrhy5Tvz42CBr_uog=/0x0:1280x720/800x0/images/Une-fusillade-fait-un-mort-et-un-blesse-grave-a-Villejuif-le-jour-de-Noel-2407268.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Val-de-Marne: une fusillade en pleine rue fait un mort à Villejuif",
+      "resume": "Une fusillade en pleine rue, près d'un point de deal, a fait un mort ce vendredi 25 décembre à Villejuif (Val-de-Marne). Une autre personne a son pronostic vital engagé. Le tireur reste recherché.",
+      "lien": "https://www.bfmtv.com/police-justice/val-de-marne-une-fusillade-en-pleine-rue-fait-un-mort-a-villejuif_AN-202612250194.html",
+      "date": "2026-12-25T12:37:11+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/sEPopn_WdFp8Blv78g0EN1BDdbs=/0x106:2048x1258/800x0/images/Police-2386071.jpg"
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "Val-de-Marne : un mort et un blessé à Villejuif après une fusillade en pleine rue",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/val-de-marne-94/val-de-marne-un-mort-et-un-blesse-a-villejuif-apres-une-fusillade-en-pleine-rue-25-12-2026-DUBQCMYFIRA2FKP53NZXXVQNJ4.php",
+      "date": "2026-12-25T16:51:23.989513+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Sud Ouest",
+      "titre": "Fusillade en pleine rue à Villejuif le jour de Noël, un mort et un blessé grave",
+      "resume": "Une fusillade a éclaté ce vendredi à la mi-journée dans une rue de Villejuif, faisant un mort et un blessé dont le pronostic vital est engagé",
+      "lien": "https://www.sudouest.fr/faits-divers/un-mort-et-un-blesse-grave-par-balle-en-pleine-rue-a-villejuif-le-jour-de-noel-32031519.php",
+      "date": "2026-12-25T14:59:45+00:00",
+      "groupe": "Sud Ouest",
+      "image": "https://media.sudouest.fr/32031519/1200x-1/10052016-10052016-xl3-6785.jpg"
+     },
+     {
+      "source": "La Dépêche",
+      "titre": "Une personne tuée dans une fusillade survenue en pleine rue à Villejuif, une deuxième victime entre la vie et la mort",
+      "resume": "Ce vendredi 25 décembre, une fusillade a fait au moins un mort à Villejuif, dans le Val-de-Marne. Le pronostic vital d'une personne ést également engagé. Les forces de l'ordre recherchent toujours le tireur.",
+      "lien": "https://www.ladepeche.fr/2026/12/25/une-personne-tuee-dans-une-fusillade-survenue-en-pleine-rue-a-villejuif-une-deuxieme-victime-entre-la-vie-et-la-mort-13719769.php",
+      "date": "2026-12-25T15:30:12+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.ladepeche.fr/api/v1/images/view/6b2e690b7384bb514e02f37e/standard/image.jpg?v=1"
+     },
+     {
+      "source": "Midi Libre",
+      "titre": "Noël meurtrier près de Paris : un homme tué en pleine rue, un autre entre la vie et la mort",
+      "resume": "Ce vendredi 25 décembre en fin de matinée, un homme a été tué par balle sur la commune de Villejuif (Val-de-Marne). Un second homme a été très grièvement blessé et son pronostic vital est engagé. La piste d’un...",
+      "lien": "https://www.midilibre.fr/2026/12/25/noel-meurtrier-pres-de-paris-un-homme-tue-en-pleine-rue-un-autre-entre-la-vie-et-la-mort-13719781.php",
+      "date": "2026-12-25T13:40:20+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.midilibre.fr/api/v1/images/view/6b2e70b0f617fb778e03dc42/standard/image.png?v=1"
+     },
+     {
+      "source": "Le Progrès",
+      "titre": "Val-de-Marne. Un homme tué par balle et un autre grièvement blessé en pleine rue à Villejuif",
+      "resume": "Deux hommes ont été touchés par balle vendredi à la mi-journée, en pleine rue à Villejuif. L'un a succombé à ses blessures, tandis que le pronostic vital du second est engagé.",
+      "lien": "https://www.leprogres.fr/faits-divers-justice/2026/12/25/un-homme-tue-par-balle-et-un-autre-grievement-blesse-en-pleine-rue-a-villejuif",
+      "date": "2026-12-25T14:35:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     },
+     {
+      "source": "Le Dauphiné",
+      "titre": "Val-de-Marne. Un homme tué par balle et un autre grièvement blessé en pleine rue à Villejuif",
+      "resume": "Deux hommes ont été touchés par balle vendredi à la mi-journée, en pleine rue à Villejuif. L'un a succombé à ses blessures, tandis que le pronostic vital du second est engagé.",
+      "lien": "https://www.ledauphine.com/faits-divers-justice/2026/12/25/un-homme-tue-par-balle-et-un-autre-grievement-blesse-en-pleine-rue-a-villejuif",
+      "date": "2026-12-25T14:35:00+00:00",
+      "groupe": "EBRA",
+      "image": "https://cdn-s-www.ledauphine.com/images/A1F1EBED-2644-43D7-9372-5F5D077F76B1/NW_listB/un-homme-tue-par-balle-et-un-autre-grievement-blesse-en-pleine-rue-a-villejuif-1798209030.jpg"
+     },
+     {
+      "source": "L'Est Républicain",
+      "titre": "Val-de-Marne. Un homme tué par balle et un autre grièvement blessé en pleine rue à Villejuif",
+      "resume": "Deux hommes ont été touchés par balle vendredi à la mi-journée, en pleine rue à Villejuif. L'un a succombé à ses blessures, tandis que le pronostic vital du second est engagé.",
+      "lien": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/25/un-homme-tue-par-balle-et-un-autre-grievement-blesse-en-pleine-rue-a-villejuif",
+      "date": "2026-12-25T14:35:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     }
+    ],
+    "sources": [
+     "20 Minutes France",
+     "BFMTV",
+     "L'Est Républicain",
+     "La Dépêche",
+     "Le Dauphiné",
+     "Le Figaro France",
+     "Le Parisien",
+     "Le Progrès",
+     "Midi Libre",
+     "Sud Ouest",
+     "franceinfo France",
+     "franceinfo faits divers"
+    ],
+    "sig": [
+     "blesse",
+     "fusill",
+     "marne",
+     "mort",
+     "pleine",
+     "rue",
+     "val",
+     "villej"
+    ],
+    "score": 127.99926367138889,
+    "suite": null,
+    "pays": "France",
+    "requete": "Paris France",
+    "prioritaire": true,
+    "titre": "Villejuif : un mort et un blessé par balle en pleine rue",
+    "texte": "À Villejuif, dans le Val-de-Marne, une fusillade a fait un mort et un blessé grave ce vendredi, jour de Noël. Selon une source proche du dossier, la piste d'un règlement de comptes lié au narcotrafic est privilégiée.",
+    "texte_long": "À Villejuif, dans le Val-de-Marne, une fusillade a fait un mort et un blessé grave ce vendredi, jour de Noël. Selon une source proche du dossier, la piste d'un règlement de comptes lié au narcotrafic est privilégiée.",
+    "flash": "À Villejuif, dans le Val-de-Marne, une fusillade fait un mort et un blessé grave le jour de Noël.",
+    "politique": true,
+    "_chiffre_brut": {
+     "nombre": "1",
+     "legende": "mort par balle"
+    },
+    "iso": [
+     "FRA"
+    ],
+    "personne": null,
+    "avec": null,
+    "chiffre": null,
+    "lien": null,
+    "hashtags": [
+     "#FaitsDivers",
+     "#Securite"
+    ],
+    "liens": {
+     "20 Minutes France": "https://www.20minutes.fr/faits_divers/4272100-20261225-val-marne-mort-blesse-balle-pleine-rue-villejuif?at_medium=display&at_campaign=149",
+     "BFMTV": "https://www.bfmtv.com/police-justice/video-val-de-marne-une-fusillade-fait-un-mort-et-un-blesse-grave-a-villejuif-le-jour-de-noel_VN-202612250218.html",
+     "L'Est Républicain": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/25/un-homme-tue-par-balle-et-un-autre-grievement-blesse-en-pleine-rue-a-villejuif",
+     "La Dépêche": "https://www.ladepeche.fr/2026/12/25/une-personne-tuee-dans-une-fusillade-survenue-en-pleine-rue-a-villejuif-une-deuxieme-victime-entre-la-vie-et-la-mort-13719769.php",
+     "Le Dauphiné": "https://www.ledauphine.com/faits-divers-justice/2026/12/25/un-homme-tue-par-balle-et-un-autre-grievement-blesse-en-pleine-rue-a-villejuif",
+     "Le Figaro France": "https://www.lefigaro.fr/faits-divers/val-de-marne-une-fusillade-eclate-en-pleine-rue-a-villejuif-un-mort-et-un-blesse-20261225",
+     "Le Parisien": "https://www.leparisien.fr/val-de-marne-94/val-de-marne-un-mort-et-un-blesse-a-villejuif-apres-une-fusillade-en-pleine-rue-25-12-2026-DUBQCMYFIRA2FKP53NZXXVQNJ4.php",
+     "Le Progrès": "https://www.leprogres.fr/faits-divers-justice/2026/12/25/un-homme-tue-par-balle-et-un-autre-grievement-blesse-en-pleine-rue-a-villejuif",
+     "Midi Libre": "https://www.midilibre.fr/2026/12/25/noel-meurtrier-pres-de-paris-un-homme-tue-en-pleine-rue-un-autre-entre-la-vie-et-la-mort-13719781.php",
+     "Sud Ouest": "https://www.sudouest.fr/faits-divers/un-mort-et-un-blesse-grave-par-balle-en-pleine-rue-a-villejuif-le-jour-de-noel-32031519.php",
+     "franceinfo France": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-%5Bfrance%5D",
+     "franceinfo faits divers": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-%5Bfaits-divers%5D"
+    },
+    "date_affichee": "25 décembre 2026"
+   },
+   {
+    "articles": [
+     {
+      "source": "Euronews",
+      "titre": "Le pape Léon XIV célèbre la messe de Noël au Vatican et appelle à la paix mondiale",
+      "resume": "Le pape Léon XIV célèbre la messe de la nuit de Noël à la basilique Saint-Pierre, appelant à l'espérance, à la solidarité, à la compassion et à la paix de Noël dans le monde entier.",
+      "lien": "https://fr.euronews.com/video/2026/12/25/le-pape-leon-xiv-celebre-la-messe-de-noel-au-vatican-et-appelle-a-la-paix-mondiale",
+      "date": "2026-12-25T15:02:00+00:00",
+      "groupe": "Euronews",
+      "image": ""
+     },
+     {
+      "source": "France 24",
+      "titre": "Le Pape Léon XIV appelle à la \"fin des ténèbres\" à Gaza, au Soudan et en Ukraine",
+      "resume": "Chaque année à Noël, le Pape est attendu au balcon de Saint-Pierre pour sa bénédiction \"Urbi et Orbi\". Cette année, Léon XIV a lancé un ​appel à \"se réveiller\" face aux guerres dans le monde et aux risques représentés par l'intelligence artificielle. Précisions du correspondant de France 24 à Romme, Olivier Tosseri.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-pape-l%C3%A9on-xiv-appelle-%C3%A0-la-fin-des-t%C3%A9n%C3%A8bres-%C3%A0-gaza-au-soudan-et-en-ukraine",
+      "date": "2026-12-25T13:30:12+00:00",
+      "groupe": "France 24",
+      "image": "https://s.france24.com/media/display/2c5c2d46-0065-11f2-90f8-93f4f5b28d02/w:1024/p:16x9/FR-20261225-130325-130701-CS.jpg"
+     },
+     {
+      "source": "RFI",
+      "titre": "Le pape Léon XIV prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël",
+      "resume": "Le pape Léon XIV a prié pour les victimes civiles à Gaza, au Soudan, en Ukraine et dans les conflits à travers le monde lors de sa traditionnelle bénédiction de Noël vendredi 25 décembre, appelant à mettre fin aux «ténèbres de l'humanité».",
+      "lien": "https://www.rfi.fr/fr/monde/20261225-le-pape-l%C3%A9on-xiv-prie-pour-gaza-l-ukraine-et-le-soudan-lors-de-sa-b%C3%A9n%C3%A9diction-de-no%C3%ABl",
+      "date": "2026-12-25T13:34:42+00:00",
+      "groupe": "RFI",
+      "image": "https://s.rfi.fr/media/display/91f95774-0064-11f2-92d7-c96e65c7c051/w:1024/p:16x9/2026-12-25T113420Z-1283503884-RC2ZEPAH9254-RTRMADP-3-CHRISTMAS-SEASON-POPE.jpg"
+     },
+     {
+      "source": "Le Monde",
+      "titre": "En images : le pape prie pour la fin des « ténèbres » à Gaza, au Soudan et en Ukraine dans sa bénédiction de Noël",
+      "resume": "Cette prise de parole survient alors que Noël est marqué par une trêve temporaire et fragile entre Moscou et Kiev. Les deux pays s’accusent de « violations » lors de la première des trois trêves de quarante-huit heures prévues, les deux suivantes devant avoir lieu lors des deux prochaines semaines.",
+      "lien": "https://www.lemonde.fr/international/video/2026/12/25/en-images-le-pape-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine-dans-sa-benediction-de-noel_6825274_3210.html",
+      "date": "2026-12-25T14:28:25+00:00",
+      "groupe": "Le Monde",
+      "image": "https://img.lemde.fr/2026/12/25/448/0/5392/2696/644/322/60/0/13a7659_ftp-1-tx2hszhpqwup-afp-e3e73gp.jpg"
+     },
+     {
+      "source": "Le Monde",
+      "titre": "Le pape prie pour « les victimes civiles de plus en plus nombreuses » en Ukraine et pour les enfants au Soudan et à Gaza",
+      "resume": "Du balcon de la basilique Saint-Pierre, au Vatican, le souverain pontife a appelé vendredi, lors de sa traditionnelle bénédiction de Noël, à un « réveil des consciences » face aux tragédies qui frappent le monde",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html",
+      "date": "2026-12-25T11:20:55+00:00",
+      "groupe": "Le Monde",
+      "image": "https://img.lemde.fr/2026/12/25/87/0/2108/1054/644/322/60/0/0005f57_ftp-1-3fot9y6uc4hg-2026-12-25t110547z-1223960850-rc2zepa90ezr-rtrmadp-3-christmas-season-pope.JPG"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "\"C'est l'obscurité et le froid que subissent les enfants de Gaza\" : le pape appelle à la paix pour Noël",
+      "resume": "Des millions de fidèles, dans le monde entier, l'attendaient : le pape Léon XIV a adressé un message de paix aux 1,4 milliard de catholiques dans le monde, vendredi 25 décembre, depuis le balcon de la basilique Saint-Pierre de Rome.",
+      "lien": "https://www.franceinfo.fr/monde/vatican/pape-francois/c-est-l-obscurite-et-le-froid-que-subissent-les-enfants-de-gaza-le-pape-appelle-a-la-paix-pour-noel_8344361.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-25T15:22:36+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/nhYEQorFw_USJjt3_a0yxPrYK5Q/0x128:1340x881/432x243/filters:format(jpg)/2026/12/25/6b2e78daa8e70019088212.png"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "Dans sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
+      "resume": "Le pape Léon XIV a prié pour les victimes civiles des conflits à Gaza, au Soudan et en Ukraine, en ce jour de Noël, lors de sa bénédiction sur la place Saint-Pierre à Rome.",
+      "lien": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/dans-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344298.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-25T12:18:00+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/74sbNWWDzoqr3LU7UBTXK4bkvqw/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/25/6b2e5ee79dc38929164288.png"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "Lors de sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
+      "resume": "Sur la place Saint-Pierre au Vatican, le pape a adressé un message de paix et eu une pensée pour les victimes de plusieurs conflits dans le monde.",
+      "lien": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/lors-de-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344247.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-25T12:14:03+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/05e4OVUHKJSscWEQStFHlDvKG_4/0x279:5392x3312/432x243/filters:format(jpg)/2026/12/25/6b2e6e6e89b81142086706.jpg"
+     },
+     {
+      "source": "RTS",
+      "titre": "Le pape prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
+      "resume": "Vendredi, depuis le balcon de la basilique Saint-Pierre et devant la foule, le pape Léon XIV a prié pour les victimes civiles des conflits à Gaza, au Soudan et en Ukraine lors de sa traditionnelle bénédiction de Noël \"Urbi et Orbi\". Il a appelé à mettre fin aux \"ténèbres de l'humanité\".",
+      "lien": "https://www.rts.ch/info/monde/2026/article/pape-leon-xiv-que-la-paix-de-noel-se-repande-dans-le-monde-29458907.html?rts_source=rss_t",
+      "date": "2026-12-25T11:20:00+00:00",
+      "groupe": "RTS",
+      "image": "https://img.rts.ch/articles/2026/image/f3e11b21-29459019.image?w=320&h=180"
+     },
+     {
+      "source": "20 Minutes",
+      "titre": "« Comme ces ténèbres résistent »… Le pape prie pour Gaza, l’Ukraine et le Soudan lors de sa bénédiction de Noël",
+      "resume": "Ce vendredi, lors de la traditionnelle prise de parole papale le jour de Noël, Léon XIV a appelé à mettre fin aux « ténèbres de l’humanité »",
+      "lien": "https://www.20minutes.fr/monde/4272096-20261225-comme-tenebres-resistent-pape-prie-gaza-ukraine-soudan-lors-benediction-noel?at_medium=display&at_campaign=149",
+      "date": "2026-12-25T12:10:55+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/JROTfZ2nQJWA51ZxhEN3GSk/1200x768_ipa92740046-cite-du-vatican-italie-25-decembre-2026-le-pontife-donne-la-benediction-urbi-et-orbi-depuis-le-balcon-central-de-la-basilique-le-pape-leon-xiv-preside-sa-premiere-messe-de-noel-sur-l-autel-central-de-la-basilique-saint-pierre-au-vatican-lors-de-la-celebration-solennelle-qui-marque-le-debut-de-noel-pour-l-eglise-catholique-appelant-les-fideles-a-embrasser-le-message-de-paix-d-espoir-et-de-naissance-de-jesus-ipa-agency-net-ip-apressitaly-ipa92740046-credit-marco-iacobucci-ipa-agency-net-sipa-sipa-ipa-ipa-agency-net-sipa-ipa-ipa-ipa-agency-net-sipa-ipa-ipa-ipa-2612251250"
+     },
+     {
+      "source": "20 Minutes France",
+      "titre": "« Comme ces ténèbres résistent »… Le pape prie pour Gaza, l’Ukraine et le Soudan lors de sa bénédiction de Noël",
+      "resume": "Ce vendredi, lors de la traditionnelle prise de parole papale le jour de Noël, Léon XIV a appelé à mettre fin aux « ténèbres de l’humanité »",
+      "lien": "https://www.20minutes.fr/monde/4272096-20261225-comme-tenebres-resistent-pape-prie-gaza-ukraine-soudan-lors-benediction-noel?at_medium=display&at_campaign=149",
+      "date": "2026-12-25T12:10:55+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/JROTfZ2nQJWA51ZxhEN3GSk/1200x768_ipa92740046-cite-du-vatican-italie-25-decembre-2026-le-pontife-donne-la-benediction-urbi-et-orbi-depuis-le-balcon-central-de-la-basilique-le-pape-leon-xiv-preside-sa-premiere-messe-de-noel-sur-l-autel-central-de-la-basilique-saint-pierre-au-vatican-lors-de-la-celebration-solennelle-qui-marque-le-debut-de-noel-pour-l-eglise-catholique-appelant-les-fideles-a-embrasser-le-message-de-paix-d-espoir-et-de-naissance-de-jesus-ipa-agency-net-ip-apressitaly-ipa92740046-credit-marco-iacobucci-ipa-agency-net-sipa-sipa-ipa-ipa-agency-net-sipa-ipa-ipa-ipa-agency-net-sipa-ipa-ipa-ipa-2612251250"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "L’Ukraine et la Russie s’accusent mutuellement de violations à l’approche de la fin de la trêve de Noël",
+      "resume": "Le ministère russe de la Défense a accusé ce vendredi 25 décembre l'Ukraine d'avoir violé à plus de 3.000 reprises la trêve de Noël de 48 heures, qui doit prendre fin ce vendredi à 23h. L'Ukraine a également dénoncé des \"violations\" de Moscou, et ce vendredi, les autorités de la région orientale de Donetsk ont fait état de deux morts et de plusieurs blessés dans des frappes russes.",
+      "lien": "https://www.bfmtv.com/international/europe/ukraine/l-ukraine-et-la-russie-s-accusent-mutuellement-de-violations-a-l-approche-de-la-fin-de-la-treve-de-noel_AD-202612250219.html",
+      "date": "2026-12-25T14:16:13+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/pPjsf67rz_AqwdyICDJ0jQ4j7yE=/0x90:2048x1242/800x0/images/Un-homme-passe-devant-un-batiment-detruit-pendant-le-cessez-le-feu-de-Noel-entre-la-Russie-et-l-Ukraine-a-Donetsk-ville-ukrainienne-sous-controle-russe-le-24-decembre-2026-2407278.jpg"
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "Dans son homélie, le pape dit espérer que « la paix de Noël » se répande sur toute la terre",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/societe/religions/dans-son-homelie-le-pape-dit-esperer-que-la-paix-de-noel-se-repande-sur-toute-la-terre-24-12-2026-BTMQIMSPRRHTFKZOJ2BZGVWF5Q.php",
+      "date": "2026-12-25T16:51:23.991135+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     }
+    ],
+    "sources": [
+     "20 Minutes",
+     "20 Minutes France",
+     "BFMTV",
+     "Euronews",
+     "France 24",
+     "Le Monde",
+     "Le Parisien",
+     "RFI",
+     "RTS",
+     "franceinfo"
+    ],
+    "sig": [
+     "benedi",
+     "gaza",
+     "noel",
+     "pape",
+     "prie",
+     "soudan",
+     "tenebr",
+     "ukrain"
+    ],
+    "score": 122.99926412194445,
+    "suite": null,
+    "pays": "Ukraine",
+    "requete": "Kyiv Ukraine",
+    "prioritaire": true,
+    "titre": "Léon XIV appelle à la paix à Gaza, au Soudan et en Ukraine",
+    "texte": "À Rome, le pape Léon XIV a prié pour les victimes civiles à Gaza, au Soudan et en Ukraine lors de sa bénédiction de Noël. Il a appelé à mettre fin aux ténèbres de l'humanité.",
+    "texte_long": "À Rome, le pape Léon XIV a prié pour les victimes civiles à Gaza, au Soudan et en Ukraine lors de sa bénédiction de Noël. Il a appelé à mettre fin aux ténèbres de l'humanité.",
+    "flash": "À Rome, le pape Léon XIV appelle à la fin des ténèbres à Gaza, au Soudan et en Ukraine.",
+    "politique": true,
+    "_chiffre_brut": null,
+    "iso": [
+     "MONDE"
+    ],
+    "personne": "Léon XIV",
+    "avec": null,
+    "chiffre": null,
+    "lien": null,
+    "hashtags": [
+     "#Paix",
+     "#Religion"
+    ],
+    "liens": {
+     "20 Minutes": "https://www.20minutes.fr/monde/4272096-20261225-comme-tenebres-resistent-pape-prie-gaza-ukraine-soudan-lors-benediction-noel?at_medium=display&at_campaign=149",
+     "20 Minutes France": "https://www.20minutes.fr/monde/4272096-20261225-comme-tenebres-resistent-pape-prie-gaza-ukraine-soudan-lors-benediction-noel?at_medium=display&at_campaign=149",
+     "BFMTV": "https://www.bfmtv.com/international/europe/ukraine/l-ukraine-et-la-russie-s-accusent-mutuellement-de-violations-a-l-approche-de-la-fin-de-la-treve-de-noel_AD-202612250219.html",
+     "Euronews": "https://fr.euronews.com/video/2026/12/25/le-pape-leon-xiv-celebre-la-messe-de-noel-au-vatican-et-appelle-a-la-paix-mondiale",
+     "France 24": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-pape-l%C3%A9on-xiv-appelle-%C3%A0-la-fin-des-t%C3%A9n%C3%A8bres-%C3%A0-gaza-au-soudan-et-en-ukraine",
+     "Le Monde": "https://www.lemonde.fr/international/video/2026/12/25/en-images-le-pape-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine-dans-sa-benediction-de-noel_6825274_3210.html",
+     "Le Parisien": "https://www.leparisien.fr/societe/religions/dans-son-homelie-le-pape-dit-esperer-que-la-paix-de-noel-se-repande-sur-toute-la-terre-24-12-2026-BTMQIMSPRRHTFKZOJ2BZGVWF5Q.php",
+     "RFI": "https://www.rfi.fr/fr/monde/20261225-le-pape-l%C3%A9on-xiv-prie-pour-gaza-l-ukraine-et-le-soudan-lors-de-sa-b%C3%A9n%C3%A9diction-de-no%C3%ABl",
+     "RTS": "https://www.rts.ch/info/monde/2026/article/pape-leon-xiv-que-la-paix-de-noel-se-repande-dans-le-monde-29458907.html?rts_source=rss_t",
+     "franceinfo": "https://www.franceinfo.fr/monde/vatican/pape-francois/c-est-l-obscurite-et-le-froid-que-subissent-les-enfants-de-gaza-le-pape-appelle-a-la-paix-pour-noel_8344361.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    "date_affichee": "25 décembre 2026"
+   },
+   {
+    "articles": [
+     {
+      "source": "Euronews",
+      "titre": "Les familles ukrainiennes honorent les soldats tombés au cimetière de Lviv à la veille de Noël",
+      "resume": "Des proches de soldats ukrainiens tombés au combat se sont réunis, la veille de Noël, dans un cimetière de Lviv, malgré un fragile cessez-le-feu Ukraine-Russie.",
+      "lien": "https://fr.euronews.com/video/2026/12/25/les-familles-ukrainiennes-honorent-les-soldats-tombes-au-cimetiere-de-lviv-a-la-veille-de",
+      "date": "2026-12-25T15:00:23+00:00",
+      "groupe": "Euronews",
+      "image": ""
+     },
+     {
+      "source": "franceinfo",
+      "titre": "REPORTAGE. \"Il n'y a pas de repos pour un soldat\" : à Kherson, les militaires ukrainiens chassent les drones malgré la trêve de Noël",
+      "resume": "Alors qu'un cessez-le-feu a été conclu pour Noël entre la Russie et l'Ukraine, les soldats ukrainiens restent toujours à l'affût des attaques russes. franceinfo a suivi une patrouille de l’armée ukrainienne à Kherson.",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-il-n-y-a-pas-de-repos-pour-un-soldat-a-kherson-les-militaires-ukrainiens-chassent-les-drones-malgre-la-treve-de-noel_8344022.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-25T10:29:43+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/BBY3Y8gfEIFcfBuZNRNe0eC-phE/0x341:6872x4206/432x243/filters:format(jpg)/2026/12/25/6b2e1cbc51684389585648.jpg"
+     },
+     {
+      "source": "20 Minutes",
+      "titre": "Ukraine et Russie s’accusent mutuellement d’avoir enfreint la trêve de Noël",
+      "resume": "Le premier des trois cessez-le-feu prévus autour des fêtes de fin d’année prend fin ce vendredi soir. Mais Russie et Ukraine dénoncent des violations de la trêve",
+      "lien": "https://www.20minutes.fr/monde/ukraine/4272095-20261225-ukraine-russie-accusent-mutuellement-avoir-enfreint-treve-noel?at_medium=display&at_campaign=149",
+      "date": "2026-12-25T11:59:29+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/9roIT0icRMiz_c6OybmfOCk/1200x768_9384023-24-12-2026-un-militaire-russe-recoit-des-cadeaux-du-nouvel-an-lors-d-un-cessez-le-feu-dans-le-cadre-de-l-operation-militaire-russe-en-ukraine-le-ministere-russe-de-la-defense-a-annonce-un-cessez-le-feu-sur-toute-la-ligne-de-front-et-dans-toute-l-ukraine-pour-les-fetes-de-fin-d-annee-et-de-noel-serguei-bobylev-spoutnik-sputnik-spoutnik0217-credit-serguei-bobylev-spoutnik-sipa-2612251150"
+     },
+     {
+      "source": "Courrier international",
+      "titre": "La trêve de Noël “globalement respectée” par la Russie et l’Ukraine",
+      "resume": "La trêve entrée en vigueur mercredi soir en Ukraine a été “globalement respectée” jeudi par Kiev et Moscou, observe la presse internationale. Volodymyr Zelensky et les Européens appellent à une extension du cessez-le-feu mais Vladimir Poutine fait la sourde oreille.",
+      "lien": "https://www.courrierinternational.com/article/geopolitique-la-treve-de-noel-globalement-respectee-par-la-russie-et-l-ukraine_297894",
+      "date": "2026-12-25T04:31:25+00:00",
+      "groupe": "Courrier international",
+      "image": "https://focus.courrierinternational.com/2026/12/24/0/0/6772/4515/644/0/60/0/4b0e953_ftp-1-kmus6ijgeoev-afp-e3dn8t7.jpg"
+     },
+     {
+      "source": "20 Minutes France",
+      "titre": "Ukraine et Russie s’accusent mutuellement d’avoir enfreint la trêve de Noël",
+      "resume": "Le premier des trois cessez-le-feu prévus autour des fêtes de fin d’année prend fin ce vendredi soir. Mais Russie et Ukraine dénoncent des violations de la trêve",
+      "lien": "https://www.20minutes.fr/monde/ukraine/4272095-20261225-ukraine-russie-accusent-mutuellement-avoir-enfreint-treve-noel?at_medium=display&at_campaign=149",
+      "date": "2026-12-25T11:59:29+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/9roIT0icRMiz_c6OybmfOCk/1200x768_9384023-24-12-2026-un-militaire-russe-recoit-des-cadeaux-du-nouvel-an-lors-d-un-cessez-le-feu-dans-le-cadre-de-l-operation-militaire-russe-en-ukraine-le-ministere-russe-de-la-defense-a-annonce-un-cessez-le-feu-sur-toute-la-ligne-de-front-et-dans-toute-l-ukraine-pour-les-fetes-de-fin-d-annee-et-de-noel-serguei-bobylev-spoutnik-sputnik-spoutnik0217-credit-serguei-bobylev-spoutnik-sipa-2612251150"
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "« Une balade en famille qui dérape à la veille de Noël » : ce que l’on sait sur la mort de deux personnes emportées par une vague dans le Morbihan",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/morbihan-56/une-balade-en-famille-qui-derape-a-la-veille-de-noel-ce-que-lon-sait-sur-la-mort-de-deux-personnes-emportees-par-une-vague-dans-le-morbihan-25-12-2026-PLUPQ22UVRF3NAGCNWKIFNOQYU.php",
+      "date": "2026-12-25T16:51:23.990075+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "« Personne ne joue avec nous » : une famille l’appelle pour suivre le trajet du Père Noël, Trump lui assure que « tout le monde respecte » les États-Unis",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/etats-unis/personne-ne-joue-avec-nous-une-famille-lappelle-pour-suivre-le-trajet-du-pere-noel-trump-lui-assure-que-tout-le-monde-respecte-les-etats-unis-25-12-2026-2LNTNFPWVVFXFGYH7PIFQNVKRA.php",
+      "date": "2026-12-25T16:51:23.990272+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "La Chine promet de « soutenir fermement Cuba » et appelle les États-Unis à « cesser leurs menaces de recours à la force » contre l’île",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/la-chine-promet-de-soutenir-fermement-cuba-et-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-lile-25-12-2026-BOPTEV5RYBHU3CI3FWKAG7Q5ZQ.php",
+      "date": "2026-12-25T16:51:23.990522+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "Une première étape avant une intervention militaire des États-Unis ? Trinité-et-Tobago rompt ses relations diplomatiques avec Cuba",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/une-premiere-etape-avant-une-intervention-militaire-des-etats-unis-trinite-et-tobago-rompt-ses-relations-diplomatiques-avec-cuba-25-12-2026-CG3PZGWYKZGLDAJ3UVBFPVMVAA.php",
+      "date": "2026-12-25T16:51:23.990824+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Sud Ouest",
+      "titre": "« Terrible drame » la veille de Noël en Bretagne : une femme meurt happée par une vague, l’homme qui a tenté de la sauver est aussi décédé",
+      "resume": "Une femme a été happée par une vague alors qu’elle promenait son chien. Témoin de la scène, un jeune homme de 25 ans s’est jeté à l’eau, pour tenter de lui porter secours",
+      "lien": "https://www.sudouest.fr/faits-divers/terrible-drame-la-veille-de-noel-en-bretagne-une-femme-meurt-happee-par-une-vague-l-homme-qui-a-tente-de-la-sauver-est-aussi-decede-32029991.php",
+      "date": "2026-12-25T10:42:47+00:00",
+      "groupe": "Sud Ouest",
+      "image": "https://media.sudouest.fr/32029991/1200x-1/img-2900.jpg"
+     },
+     {
+      "source": "Sud Ouest",
+      "titre": "Appellations d’origine protégée : bientôt du camembert ou du brie américains ? Les États-Unis accusés de « voler » la France aux « mille fromages »",
+      "resume": "Le président de la Fédération française des producteurs de lait demande à la Commission européenne de surtaxer les produits américains après la promulgation du « Farm bill » par Donald Trump",
+      "lien": "https://www.sudouest.fr/economie/appellations-d-origine-protegee-bientot-du-camembert-ou-du-brie-americains-les-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-32029521.php",
+      "date": "2026-12-25T10:23:04+00:00",
+      "groupe": "Sud Ouest",
+      "image": "https://media.sudouest.fr/32029521/1200x-1/sudouest-photo-1-8354687.jpg"
+     },
+     {
+      "source": "Sud Ouest",
+      "titre": "États-Unis : la Chine appelle Washington à « cesser ses menaces de recours à la force » contre Cuba",
+      "resume": "Après les déclarations évasives de Donald Trump sur le sort de Cuba, la Chine appelle les États-Unis à cesser les menaces",
+      "lien": "https://www.sudouest.fr/international/etats-unis/etats-unis-la-chine-appelle-washington-a-cesser-ses-menaces-de-recours-a-la-force-contre-cuba-32029045.php",
+      "date": "2026-12-25T08:13:12+00:00",
+      "groupe": "Sud Ouest",
+      "image": "https://media.sudouest.fr/32029045/1200x-1/20261225011103-6784212.jpg"
+     },
+     {
+      "source": "La Dépêche",
+      "titre": "\"Un grand vide dans nos coeurs\" : le champion sud-africain du 200 m décède à l'âge de 28 ans la veille de Noël",
+      "resume": "Le sprinteur sud-africain Clarence Munyai est décédé jeudi 24 décembre, a annoncé sa famille. Âgé de 28 ans, il détenait le record national du 200 mètres avec un temps de 19''69 depuis 2018.",
+      "lien": "https://www.ladepeche.fr/2026/12/25/un-grand-vide-dans-nos-coeurs-le-champion-sud-africain-du-200-m-decede-a-lage-de-28-ans-la-veille-de-noel-13719820.php",
+      "date": "2026-12-25T14:18:13+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.ladepeche.fr/api/v1/images/view/6b2e7a94fc2aba591e06c58c/standard/image.jpg?v=1"
+     },
+     {
+      "source": "La Dépêche",
+      "titre": "Une vague emporte une femme qui promenait son chien sur une plage du Morbihan, un homme tente de la secourir et meurt à son tour sous les yeux de sa famille",
+      "resume": "Une femme et un homme sont morts noyés à la veille de Noël sur une plage du Morbihan. La femme a été happée par les vagues. Un homme, témoin de la scène, s'est jeté à l'eau pour la sauver sans y parvenir.",
+      "lien": "https://www.ladepeche.fr/2026/12/25/une-vague-emporte-une-femme-qui-promenait-son-chien-sur-une-plage-du-morbihan-un-homme-tente-de-la-secourir-et-meurt-a-son-tour-sous-les-yeux-de-sa-13719577.php",
+      "date": "2026-12-25T11:08:59+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.ladepeche.fr/api/v1/images/view/6b2e0ff1aca265e01109ef2c/standard/image.jpg?v=1"
+     },
+     {
+      "source": "La Dépêche",
+      "titre": "Du camembert américain bientôt vendu sur les étals du monde ? Cette nouvelle loi de Donald Trump qui menace les appellations protégées et les agriculteurs français",
+      "resume": "Camembert, brie, parmesan… Ces fromages emblématiques pourraient-ils perdre leur exclusivité au profit des producteurs américains ? Une nouvelle loi promulguée par Donald Trump entend remettre en cause les protections...",
+      "lien": "https://www.ladepeche.fr/2026/12/25/du-camembert-americain-bientot-vendu-sur-les-etals-du-monde-cette-nouvelle-loi-de-donald-trump-qui-menace-les-appellations-protegees-et-les-13719574.php",
+      "date": "2026-12-25T06:45:07+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.ladepeche.fr/api/v1/images/view/6b2e0f55575a828aeb044560/standard/image.jpg?v=1"
+     },
+     {
+      "source": "La Dépêche",
+      "titre": "Faut-il révéler à son enfant la vérité sur le Père Noël, à quel âge et comment lui dire : 5 questions-réponses pour aider les parents",
+      "resume": "Votre enfant grandit, croit toujours au Père Noël ou commence à avoir des doutes ? Comment les parents doivent-ils réagir ? Quand dire la vérité à son enfant et de quelle manière ?",
+      "lien": "https://www.ladepeche.fr/2026/12/25/faut-il-reveler-a-son-enfant-la-verite-sur-le-pere-noel-a-quel-age-et-comment-lui-dire-5-questions-reponses-pour-aider-les-parents-13718880.php",
+      "date": "2026-12-25T05:58:01+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.ladepeche.fr/api/v1/images/view/6b2da2dc0c299b828d0493aa/standard/image.jpg?v=1"
+     },
+     {
+      "source": "Midi Libre",
+      "titre": "Drame dans le Morbihan la veille de Noël : une femme et un homme meurent noyés, happés par les vagues",
+      "resume": "Une femme d’une quarantaine d’années et un homme de 25 ans sont morts noyés jeudi sur la plage des Kaolins, à Ploemeur, près de Lorient (Morbihan). Le jeune homme s’était jeté à l’eau pour secourir la promeneuse,...",
+      "lien": "https://www.midilibre.fr/2026/12/25/drame-dans-le-morbihan-la-veille-de-noel-une-femme-et-un-homme-meurent-noyes-happes-par-les-vagues-13719586.php",
+      "date": "2026-12-25T07:19:06+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.midilibre.fr/api/v1/images/view/6b2e184abc63a762cb05ca12/standard/image.jpg?v=1"
+     },
+     {
+      "source": "Midi Libre",
+      "titre": "\"Père Noël, merci pour ce merveilleux cadeau\" : Miss France 2021, Amandine Petit annonce l’arrivée de son premier enfant",
+      "resume": "Miss France 2021, Amandine Petit, et son compagnon Julien Georges ont annoncé jeudi sur Instagram l’arrivée de leur premier enfant. Une jolie nouvelle saluée par d’anciennes Miss.",
+      "lien": "https://www.midilibre.fr/2026/12/25/pere-noel-merci-pour-ce-merveilleux-cadeau-miss-france-2021-amandine-petit-annonce-larrivee-de-son-premier-enfant-13719660.php",
+      "date": "2026-12-25T15:03:07+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.midilibre.fr/api/v1/images/view/6b2e3dc781643d482607b8be/standard/image.jpg?v=1"
+     },
+     {
+      "source": "Midi Libre",
+      "titre": "Menaces de guerre contre Cuba : la Chine monte au créneau contre les États-Unis, Trinité-et-Tobago rompt les liens avec La Havane",
+      "resume": "La Chine a exigé ce 25 décembre que les États-Unis cessent leurs menaces militaires contre Cuba, après que Donald Trump a évoqué une décision \"au cours des prochaines semaines\". Cette tension s’ajoute à la rupture...",
+      "lien": "https://www.midilibre.fr/2026/12/25/menaces-de-guerre-contre-cuba-la-chine-monte-au-creneau-contre-les-etats-unis-trinite-et-tobago-rompt-les-liens-avec-la-havane-13719597.php",
+      "date": "2026-12-25T07:59:16+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.midilibre.fr/api/v1/images/view/6b2e216255c3a1769d0b5a8a/standard/image.jpg?v=1"
+     },
+     {
+      "source": "Midi Libre",
+      "titre": "Une guerre américaine contre Cuba ? Donald Trump annonce réfléchir à une intervention militaire contre l’île dans les \"prochaines semaines\"",
+      "resume": "Donald Trump a affirmé jeudi qu’il déciderait \"au cours des prochaines semaines\" d’une éventuelle intervention militaire américaine contre Cuba. Washington accentue sa pression sur l’île avec un quasi-blocus pétrolier...",
+      "lien": "https://www.midilibre.fr/2026/12/24/une-guerre-americaine-contre-cuba-donald-trump-annonce-reflechir-a-une-intervention-militaire-contre-lile-dans-les-prochaines-semaines-13719159.php",
+      "date": "2026-12-24T20:01:02+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.midilibre.fr/api/v1/images/view/6b2d77a48400feff600614a0/standard/image.jpg?v=1"
+     },
+     {
+      "source": "Midi Libre",
+      "titre": "\"C’est nul !\": comment réagir si votre enfant n’aime pas l’un de ses cadeaux de Noël ? Les conseils d’une psychologue toulousaine",
+      "resume": "Il déballe son paquet, découvre son cadeau… et fait la moue. Pire, il lâche un \"c’est nul !\" ou se met à pleurer. De quoi gâcher un peu la fête et embarrasser les parents. Pourtant, être déçu par un cadeau est une...",
+      "lien": "https://www.midilibre.fr/2026/12/24/cest-nul-comment-reagir-si-votre-enfant-naime-pas-lun-de-ses-cadeaux-de-noel-les-conseils-dune-psychologue-toulousaine-13717071.php",
+      "date": "2026-12-24T17:00:04+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.midilibre.fr/api/v1/images/view/6b2b89285539c890d2053240/standard/image.jpg?v=1"
+     },
+     {
+      "source": "Le Progrès",
+      "titre": "Économie. Camembert, parmesan, feta : les producteurs français pressent l'Europe de défendre ses appellations face aux États-Unis",
+      "resume": "Une nouvelle loi agricole américaine menace les appellations européennes protégées. Les producteurs de lait français appellent Bruxelles à réagir rapidement.",
+      "lien": "https://www.leprogres.fr/economie/2026/12/25/camembert-parmesan-feta-les-producteurs-francais-pressent-l-europe-de-defendre-ses-appellations-face-aux-etats-unis",
+      "date": "2026-12-25T10:26:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     },
+     {
+      "source": "Le Dauphiné",
+      "titre": "Insolite. « Un événement exceptionnel » : cette mairie assure la sécurité du Père Noël et de ses rennes pendant les fêtes",
+      "resume": "Ouf, cette année encore, et pour la seconde fois, le Père Noël a eu le droit, par arrêté municipal de passer à Sérignan.",
+      "lien": "https://www.ledauphine.com/culture-loisirs/2026/12/25/la-securite-du-pere-noel-et-de-ses-rennes-assuree-pendant-les-fetes",
+      "date": "2026-12-25T13:42:00+00:00",
+      "groupe": "EBRA",
+      "image": "https://cdn-s-www.ledauphine.com/images/B274592B-3009-430D-98AB-2996C40F01DD/NW_listB/un-evenement-exceptionnel-cette-mairie-assure-la-securite-du-pere-noel-et-de-ses-rennes-pendant-les-fetes-1798205028.jpg"
+     }
+    ],
+    "sources": [
+     "20 Minutes",
+     "20 Minutes France",
+     "Courrier international",
+     "Euronews",
+     "La Dépêche",
+     "Le Dauphiné",
+     "Le Parisien",
+     "Le Progrès",
+     "Midi Libre",
+     "Sud Ouest",
+     "franceinfo"
+    ],
+    "sig": [
+     "appell",
+     "cuba",
+     "etats",
+     "famill",
+     "noel",
+     "ukrain",
+     "unis",
+     "veille"
+    ],
+    "score": 112.99926403555556,
+    "suite": null,
+    "pays": "États-Unis",
+    "requete": "United States city skyline",
+    "prioritaire": true,
+    "titre": "Ukraine et Russie s'accusent de violer la trêve de Noël",
+    "texte": "En Ukraine, la trêve de Noël a été globalement respectée, mais Kiev et Moscou s'accusent mutuellement de violations. Le premier des trois cessez-le-feu prévus prend fin vendredi soir.",
+    "texte_long": "En Ukraine, la trêve de Noël a été globalement respectée, mais Kiev et Moscou s'accusent mutuellement de violations. Le premier des trois cessez-le-feu prévus prend fin vendredi soir.",
+    "flash": "En Ukraine, Kiev et Moscou s'accusent mutuellement de violer la trêve de Noël.",
+    "politique": true,
+    "_chiffre_brut": null,
+    "iso": [
+     "UKR",
+     "RUS"
+    ],
+    "personne": null,
+    "avec": null,
+    "chiffre": null,
+    "lien": null,
+    "hashtags": [
+     "#Guerre"
+    ],
+    "liens": {
+     "20 Minutes": "https://www.20minutes.fr/monde/ukraine/4272095-20261225-ukraine-russie-accusent-mutuellement-avoir-enfreint-treve-noel?at_medium=display&at_campaign=149",
+     "20 Minutes France": "https://www.20minutes.fr/monde/ukraine/4272095-20261225-ukraine-russie-accusent-mutuellement-avoir-enfreint-treve-noel?at_medium=display&at_campaign=149",
+     "Courrier international": "https://www.courrierinternational.com/article/geopolitique-la-treve-de-noel-globalement-respectee-par-la-russie-et-l-ukraine_297894",
+     "Euronews": "https://fr.euronews.com/video/2026/12/25/les-familles-ukrainiennes-honorent-les-soldats-tombes-au-cimetiere-de-lviv-a-la-veille-de",
+     "La Dépêche": "https://www.ladepeche.fr/2026/12/25/un-grand-vide-dans-nos-coeurs-le-champion-sud-africain-du-200-m-decede-a-lage-de-28-ans-la-veille-de-noel-13719820.php",
+     "Le Dauphiné": "https://www.ledauphine.com/culture-loisirs/2026/12/25/la-securite-du-pere-noel-et-de-ses-rennes-assuree-pendant-les-fetes",
+     "Le Parisien": "https://www.leparisien.fr/morbihan-56/une-balade-en-famille-qui-derape-a-la-veille-de-noel-ce-que-lon-sait-sur-la-mort-de-deux-personnes-emportees-par-une-vague-dans-le-morbihan-25-12-2026-PLUPQ22UVRF3NAGCNWKIFNOQYU.php",
+     "Le Progrès": "https://www.leprogres.fr/economie/2026/12/25/camembert-parmesan-feta-les-producteurs-francais-pressent-l-europe-de-defendre-ses-appellations-face-aux-etats-unis",
+     "Midi Libre": "https://www.midilibre.fr/2026/12/25/drame-dans-le-morbihan-la-veille-de-noel-une-femme-et-un-homme-meurent-noyes-happes-par-les-vagues-13719586.php",
+     "Sud Ouest": "https://www.sudouest.fr/faits-divers/terrible-drame-la-veille-de-noel-en-bretagne-une-femme-meurt-happee-par-une-vague-l-homme-qui-a-tente-de-la-sauver-est-aussi-decede-32029991.php",
+     "franceinfo": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-il-n-y-a-pas-de-repos-pour-un-soldat-a-kherson-les-militaires-ukrainiens-chassent-les-drones-malgre-la-treve-de-noel_8344022.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    "date_affichee": "25 décembre 2026"
+   }
+  ],
+  "mode": "anthropic",
+  "semaine": false,
+  "cree": "2026-12-25T16:51:45.995192+00:00",
+  "decision": null
+ }
+]
