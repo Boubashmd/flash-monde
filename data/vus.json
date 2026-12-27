@@ -1,76 +1,6 @@
 [
  {
   "sig": [
-   "americ",
-   "donald",
-   "etats",
-   "neige",
-   "noel",
-   "pluies",
-   "trump",
-   "unis"
-  ],
-  "date": "2026-12-25T16:51:45.997946+00:00",
-  "titre": "Tempête aux États-Unis : des centaines de vols annulés à Noël"
- },
- {
-  "sig": [
-   "abattu",
-   "engin",
-   "explos",
-   "finlan",
-   "missil",
-   "probab",
-   "russe",
-   "volant"
-  ],
-  "date": "2026-12-25T16:51:45.997962+00:00",
-  "titre": "Finlande : un missile russe probablement abattu mercredi"
- },
- {
-  "sig": [
-   "blesse",
-   "fusill",
-   "marne",
-   "mort",
-   "pleine",
-   "rue",
-   "val",
-   "villej"
-  ],
-  "date": "2026-12-25T16:51:45.997965+00:00",
-  "titre": "Villejuif : un mort et un blessé par balle en pleine rue"
- },
- {
-  "sig": [
-   "benedi",
-   "gaza",
-   "noel",
-   "pape",
-   "prie",
-   "soudan",
-   "tenebr",
-   "ukrain"
-  ],
-  "date": "2026-12-25T16:51:45.997968+00:00",
-  "titre": "Léon XIV appelle à la paix à Gaza, au Soudan et en Ukraine"
- },
- {
-  "sig": [
-   "appell",
-   "cuba",
-   "etats",
-   "famill",
-   "noel",
-   "ukrain",
-   "unis",
-   "veille"
-  ],
-  "date": "2026-12-25T16:51:45.997971+00:00",
-  "titre": "Ukraine et Russie s'accusent de violer la trêve de Noël"
- },
- {
-  "sig": [
    "fin",
    "guerre",
    "kiev",
@@ -208,5 +138,145 @@
   ],
   "date": "2026-12-26T16:57:23.868179+00:00",
   "titre": "La Finlande soupçonne un avion russe d'une nouvelle intrusion"
+ },
+ {
+  "sig": [
+   "beyrou",
+   "chef",
+   "frappe",
+   "hezbol",
+   "israel",
+   "liban",
+   "milita",
+   "mort"
+  ],
+  "date": "2026-12-27T16:51:38.828470+00:00",
+  "titre": "Le Hezbollah annonce la mort de son chef militaire au Liban"
+ },
+ {
+  "sig": [
+   "blesse",
+   "bouscu",
+   "camero",
+   "concer",
+   "franca",
+   "morts",
+   "rappeu",
+   "tiakol"
+  ],
+  "date": "2026-12-27T16:51:38.828479+00:00",
+  "titre": "Au Cameroun, une bousculade fait au moins 21 morts"
+ },
+ {
+  "sig": [
+   "170",
+   "bhv",
+   "defini",
+   "dernie",
+   "existe",
+   "grand",
+   "magasi",
+   "paris"
+  ],
+  "date": "2026-12-27T16:51:38.828483+00:00",
+  "titre": "Le BHV ferme définitivement ses portes à Paris"
+ },
+ {
+  "sig": [
+   "2027",
+   "candid",
+   "dois",
+   "guadel",
+   "meetin",
+   "presid",
+   "riner",
+   "teddy"
+  ],
+  "date": "2026-12-27T16:51:38.828485+00:00",
+  "titre": "Teddy Riner lance sa campagne présidentielle en Guadeloupe"
+ },
+ {
+  "sig": [
+   "antigo",
+   "aviv",
+   "gouver",
+   "heurts",
+   "israel",
+   "manife",
+   "millie",
+   "tel"
+  ],
+  "date": "2026-12-27T16:51:38.828488+00:00",
+  "titre": "Tel-Aviv : heurts lors d'une manifestation antigouvernementale"
+ },
+ {
+  "sig": [
+   "beyrou",
+   "chef",
+   "frappe",
+   "hezbol",
+   "israel",
+   "liban",
+   "milita",
+   "mort"
+  ],
+  "date": "2026-12-27T17:02:54.966356+00:00",
+  "titre": "Le Hezbollah annonce la mort de son chef militaire au Liban"
+ },
+ {
+  "sig": [
+   "blesse",
+   "bouscu",
+   "camero",
+   "concer",
+   "franca",
+   "morts",
+   "rappeu",
+   "tiakol"
+  ],
+  "date": "2026-12-27T17:02:54.966371+00:00",
+  "titre": "Au Cameroun, une bousculade fait au moins 21 morts"
+ },
+ {
+  "sig": [
+   "170",
+   "bhv",
+   "defini",
+   "dernie",
+   "existe",
+   "grand",
+   "magasi",
+   "paris"
+  ],
+  "date": "2026-12-27T17:02:54.966374+00:00",
+  "titre": "Le BHV ferme définitivement ses portes à Paris"
+ },
+ {
+  "sig": [
+   "2027",
+   "candid",
+   "dois",
+   "guadel",
+   "meetin",
+   "presid",
+   "riner",
+   "teddy"
+  ],
+  "date": "2026-12-27T17:02:54.966377+00:00",
+  "titre": "Teddy Riner lance sa campagne présidentielle en Guadeloupe"
+ },
+ {
+  "sig": [
+   "antigo",
+   "aviv",
+   "gouver",
+   "heurts",
+   "israel",
+   "manife",
+   "millie",
+   "tel"
+  ],
+  "date": "2026-12-27T17:02:54.966379+00:00",
+  "titre": "Tel-Aviv : heurts lors d'une manifestation antigouvernementale"
  }
 ]
