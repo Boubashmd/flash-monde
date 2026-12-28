@@ -1,146 +1,6 @@
 [
  {
   "sig": [
-   "fin",
-   "guerre",
-   "kiev",
-   "missil",
-   "noel",
-   "russes",
-   "treve",
-   "ukrain"
-  ],
-  "date": "2026-12-26T16:51:41.107355+00:00",
-  "titre": "Moscou frappe Kiev dès la fin de la trêve de Noël"
- },
- {
-  "sig": [
-   "armee",
-   "attaqu",
-   "blesse",
-   "boko",
-   "haram",
-   "morts",
-   "tchad",
-   "tues"
-  ],
-  "date": "2026-12-26T16:51:41.107365+00:00",
-  "titre": "Tchad : au moins 56 militaires tués par Boko Haram"
- },
- {
-  "sig": [
-   "bebes",
-   "defene",
-   "examen",
-   "meurtr",
-   "mis",
-   "pantin",
-   "suspec",
-   "tentat"
-  ],
-  "date": "2026-12-26T16:51:41.107369+00:00",
-  "titre": "Pantin : un homme mis en examen pour le meurtre d'un bébé"
- },
- {
-  "sig": [
-   "acces",
-   "aeropo",
-   "beyrou",
-   "bloque",
-   "hezbol",
-   "liban",
-   "noel",
-   "treve"
-  ],
-  "date": "2026-12-26T16:51:41.107371+00:00",
-  "titre": "Le Hezbollah bloque de nouveau l'aéroport de Beyrouth"
- },
- {
-  "sig": [
-   "aerien",
-   "avion",
-   "espace",
-   "finlan",
-   "milita",
-   "missil",
-   "russe",
-   "suspec"
-  ],
-  "date": "2026-12-26T16:51:41.107373+00:00",
-  "titre": "La Finlande soupçonne un avion russe d'une nouvelle intrusion"
- },
- {
-  "sig": [
-   "fin",
-   "guerre",
-   "kiev",
-   "missil",
-   "noel",
-   "russes",
-   "treve",
-   "ukrain"
-  ],
-  "date": "2026-12-26T16:57:23.868160+00:00",
-  "titre": "Moscou frappe Kiev dès la fin de la trêve de Noël"
- },
- {
-  "sig": [
-   "armee",
-   "attaqu",
-   "blesse",
-   "boko",
-   "haram",
-   "morts",
-   "tchad",
-   "tues"
-  ],
-  "date": "2026-12-26T16:57:23.868171+00:00",
-  "titre": "Tchad : au moins 56 militaires tués par Boko Haram"
- },
- {
-  "sig": [
-   "bebes",
-   "defene",
-   "examen",
-   "meurtr",
-   "mis",
-   "pantin",
-   "suspec",
-   "tentat"
-  ],
-  "date": "2026-12-26T16:57:23.868174+00:00",
-  "titre": "Pantin : un homme mis en examen pour le meurtre d'un bébé"
- },
- {
-  "sig": [
-   "acces",
-   "aeropo",
-   "beyrou",
-   "bloque",
-   "hezbol",
-   "liban",
-   "noel",
-   "treve"
-  ],
-  "date": "2026-12-26T16:57:23.868176+00:00",
-  "titre": "Le Hezbollah bloque de nouveau l'aéroport de Beyrouth"
- },
- {
-  "sig": [
-   "aerien",
-   "avion",
-   "espace",
-   "finlan",
-   "milita",
-   "missil",
-   "russe",
-   "suspec"
-  ],
-  "date": "2026-12-26T16:57:23.868179+00:00",
-  "titre": "La Finlande soupçonne un avion russe d'une nouvelle intrusion"
- },
- {
-  "sig": [
    "beyrou",
    "chef",
    "frappe",
@@ -278,5 +138,75 @@
   ],
   "date": "2026-12-27T17:02:54.966379+00:00",
   "titre": "Tel-Aviv : heurts lors d'une manifestation antigouvernementale"
+ },
+ {
+  "sig": [
+   "americ",
+   "attaqu",
+   "cuba",
+   "donald",
+   "etats",
+   "frappe",
+   "trump",
+   "unis"
+  ],
+  "date": "2026-12-28T16:51:51.668858+00:00",
+  "titre": "Trump menace Cuba après des frappes américaines à La Havane"
+ },
+ {
+  "sig": [
+   "abattu",
+   "defail",
+   "finlan",
+   "missil",
+   "poutin",
+   "russe",
+   "techni",
+   "vladim"
+  ],
+  "date": "2026-12-28T16:51:51.668867+00:00",
+  "titre": "Poutine reconnaît une défaillance après le missile en Finlande"
+ },
+ {
+  "sig": [
+   "2027",
+   "david",
+   "devoil",
+   "interd",
+   "janvie",
+   "lisnar",
+   "presid",
+   "septen"
+  ],
+  "date": "2026-12-28T16:51:51.668870+00:00",
+  "titre": "David Lisnard veut rétablir le septennat présidentiel"
+ },
+ {
+  "sig": [
+   "2027",
+   "arrive",
+   "boites",
+   "france",
+   "juille",
+   "made",
+   "medica",
+   "parace"
+  ],
+  "date": "2026-12-28T16:51:51.668873+00:00",
+  "titre": "Un paracétamol made in France en pharmacie dès juillet 2027"
+ },
+ {
+  "sig": [
+   "accide",
+   "armee",
+   "beyrou",
+   "explos",
+   "hezbol",
+   "incend",
+   "liban",
+   "puissa"
+  ],
+  "date": "2026-12-28T16:51:51.668875+00:00",
+  "titre": "Beyrouth : un incendie provoque des explosions dans la banlieue sud"
  }
 ]

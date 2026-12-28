@@ -1,1 +1,2008 @@
-[]
+[
+ {
+  "type": "edition",
+  "jeton": "bb44a6",
+  "messages": {
+   "0": 1664,
+   "1": 1665,
+   "2": 1666,
+   "3": 1667,
+   "4": 1668
+  },
+  "id_fin": 1669,
+  "etat": {
+   "0": true,
+   "1": true,
+   "2": true,
+   "3": true,
+   "4": true
+  },
+  "sujets": [
+   {
+    "articles": [
+     {
+      "source": "France 24",
+      "titre": "Cuba : \"toutes les options restent sur la table\" dit Donald Trump après les frappes",
+      "resume": "Donald Trump a pris la parole lors d'une conférence de presse après les frappes américaines contre Cuba. Que cherche réellement Washington avec cette offensive et jusqu'où le président américain est-il prêt à aller ? Décryptage avec James André, grand reporter à France 24, Matthieu Mabin, correspondant à Washington, et Axel Gylden, reporter à l'Express et auteur de \"La vie cachée de Fidel Castro\".",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-toutes-les-options-restent-sur-la-table-dit-donald-trump-apr%C3%A8s-les-frappes",
+      "date": "2026-12-28T16:33:36+00:00",
+      "groupe": "France 24",
+      "image": "https://s.france24.com/media/display/ca740e78-02d0-11f2-8f4d-216aed18483f/w:1024/p:16x9/Cuba-presser.jpg"
+     },
+     {
+      "source": "France 24",
+      "titre": "REPLAY - Prise de parole de Donald Trump après les frappes américaines sur Cuba",
+      "resume": "Revivez la prise de parole de Donald Trump, président des États-Unis, quelques heures après les frappes américaines sur le port de La Havane, Cuba, ce lundi 28 décembre 2026.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-replay-prise-de-parole-de-donald-trump-apr%C3%A8s-les-frappes-am%C3%A9ricaines-sur-cuba",
+      "date": "2026-12-28T15:44:26+00:00",
+      "groupe": "France 24",
+      "image": "https://s.france24.com/media/display/0fe588aa-02d2-11f2-a9c3-dda51d11c6f2/w:1024/p:16x9/FR-20261228-154942-160030-CS.jpg"
+     },
+     {
+      "source": "France 24",
+      "titre": "Avec les frappes à Cuba, Donald Trump cherche une victoire à tout prix ?",
+      "resume": "Les frappes contre Cuba s'inscrivent dans la stratégie de Donald Trump visant à affirmer la puissance américaine sur le continent. Pour Jean-Paul Palomeros, ancien chef d’état-major de l’armée de l’Air, le président américain cherche à redorer son image auprès de son électorat en obtenant une victoire politique à l'étranger. Après l'Iran, il pourrait miser sur Cuba pour tenter d'imposer un changement de régime.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-avec-les-frappes-%C3%A0-cuba-donald-trump-cherche-une-victoire-%C3%A0-tout-prix",
+      "date": "2026-12-28T14:50:41+00:00",
+      "groupe": "France 24",
+      "image": "https://s.france24.com/media/display/7cde474a-02cc-11f2-a096-216aed18483f/w:1024/p:16x9/FR-20261228-150418-151511-CS.jpg"
+     },
+     {
+      "source": "France 24",
+      "titre": "Cuba : Donald Trump poursuit sa stratégie de pression militaire et politique",
+      "resume": "Après plusieurs mois de pression sur La Havane, les États-Unis sont passés à l'offensive contre Cuba. Pour Maud Quessard, directrice du domaine Euratlantique à l'IRSEM, le calendrier de ces frappes constitue un pied de nez au pouvoir parlementaire, alors que les démocrates s'apprêtent à reprendre le contrôle du Congrès. Elle dénonce une série d'attaques qui bafouent le droit international et rappelle le précédent vénézuélien.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-donald-trump-poursuit-sa-strat%C3%A9gie-de-pression-militaire-et-politique",
+      "date": "2026-12-28T14:13:48+00:00",
+      "groupe": "France 24",
+      "image": "https://s.france24.com/media/display/7d6a2a12-02c7-11f2-a193-b345180e84f4/w:1024/p:16x9/FR-20261228-141125-141739-CS.jpg"
+     },
+     {
+      "source": "France 24",
+      "titre": "Cuba : un blessé dans les frappes \"de précision\" menées par les États-Unis dans le port de La Havane",
+      "resume": "Les frappes américaines menées ce 28 décembre dans le port de La Havane ont fait un blessé, selon le président cubain. Des avions F-35 auraient visé des entrepôts où seraient stockés des drones, que Washington aurait considérés comme une menace. Une justification avancée par Donald Trump, mais qui suscite déjà des critiques jusque dans les rangs républicains et démocrates. Analyse avec Sylvain Rousseau et James André, journalistes reporters à France 24.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-un-bless%C3%A9-dans-les-frappes-de-pr%C3%A9cision-men%C3%A9es-par-les-%C3%A9tats-unis-dans-le-port-de-la-havane",
+      "date": "2026-12-28T13:41:09+00:00",
+      "groupe": "France 24",
+      "image": "https://s.france24.com/media/display/b468e768-02bf-11f2-a1b9-dda51d11c6f2/w:1024/p:16x9/FR-20261228-130314-131236-CS.jpg"
+     },
+     {
+      "source": "France 24",
+      "titre": "Cuba et les États-Unis : de la révolution de 1959 à l'embargo, une histoire de tensions",
+      "resume": "Depuis la révolution communiste de 1959, Cuba a été la cible de pressions incessantes de la part des États-Unis : tentatives d'invasion ou de déstabilisation de ses alliés comme le Venezuela de Maduro, embargo économique. Seul intermède dans cette histoire conflictuelle : le dégel historique initié sous la présidence d'Obama. Retour sur une histoire mouvementée.",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261228-cuba-et-les-%C3%A9tats-unis-de-la-r%C3%A9volution-de-1959-%C3%A0-l-embargo-une-histoire-de-tensions",
+      "date": "2026-12-28T12:51:22+00:00",
+      "groupe": "France 24",
+      "image": "https://s.france24.com/media/display/356f434c-02b7-11f2-acff-b345180e84f4/w:1024/p:16x9/main-cuba-usa.png"
+     },
+     {
+      "source": "France 24",
+      "titre": "Cuba : les États-Unis frappent des cibles militaires à La Havane",
+      "resume": "Les États-Unis ont frappé des cibles militaires dans le port de La Havane à Cuba en pleine nuit visant à éliminer un \"important programme de drones\", a annoncé lundi Donald Trump, avant de mettre en garde le gouvernement communiste contre toute riposte.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-les-%C3%A9tats-unis-frappent-des-cibles-militaires-%C3%A0-la-havane-2",
+      "date": "2026-12-28T12:46:35+00:00",
+      "groupe": "France 24",
+      "image": "https://s.france24.com/media/display/5a67e00c-02b5-11f2-b00a-216aed18483f/w:1024/p:16x9/FR-CUBA-00-00-14-16-Still002.jpg"
+     },
+     {
+      "source": "France 24",
+      "titre": "L'ambassadrice de Cuba en France dénonce l'agression militaire des États-Unis",
+      "resume": "L’ambassadrice de Cuba en France, Yurielkys Sarduy-Martinez, était l’invitée de France 24 ce 28 décembre 2026, alors que les États-Unis viennent de frapper l’île. Elle dénonce une « agression militaire » illégale contre un État souverain, membre des Nations unies, qui ne représente aucune menace. Elle appelle la communauté internationale à réagir et à condamner cette attaque.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-l-ambassadrice-de-cuba-en-france-d%C3%A9nonce-l-agression-militaire-des-%C3%A9tats-unis",
+      "date": "2026-12-28T11:29:35+00:00",
+      "groupe": "France 24",
+      "image": "https://s.france24.com/media/display/41e992ea-02b1-11f2-88f0-93f4f5b28d02/w:1024/p:16x9/FR-20261228-120518-121421-CS.jpg"
+     },
+     {
+      "source": "France 24",
+      "titre": "Cuba–États-Unis : jusqu'où Donald Trump peut-il aller ?",
+      "resume": "Thomas Posado, maître de conférences en civilisation latino-américaine à l’Université de Rouen, estime que la marge de manœuvre de Cuba face aux États-Unis est très limitée. Des négociations sont engagées depuis plusieurs mois, mais elles achoppent sur une question centrale : Washington cherche un changement de régime, tandis que La Havane se dit prête à des concessions économiques, voire à des privatisations, mais refuse de remettre en cause le pouvoir du Parti communiste. Donald Trump dispose lui aussi d'une marge de manœuvre limitée, notamment à l'approche d'un possible basculement du Congr",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba%E2%80%93%C3%A9tats-unis-jusqu-o%C3%B9-donald-trump-peut-il-aller",
+      "date": "2026-12-28T11:26:19+00:00",
+      "groupe": "France 24",
+      "image": "https://s.france24.com/media/display/eeaad5f8-0274-11f2-85a4-93f4f5b28d02/w:1024/p:16x9/Trump-Diaz.jpeg"
+     },
+     {
+      "source": "RFI",
+      "titre": "DIRECT - Frappes américaines sur Cuba: Donald Trump se dit prêt à négocier avec La Havane «pendant une courte période»",
+      "resume": "Le président ⁠états-unien Donald Trump a annoncé lundi que l'armée ⁠américaine ​a mené ​une frappe « de précision » contre Cuba, détruisant toutes ​les ‌armes offensives ⁠de l'île. Alors que le chef de l'État américain a dit ne pas prévoir d'autres frappes, en cas d'absence de réponse de Cuba, le président cubain, Miguel Diaz-Canel, a dénoncé un « prétexte calomnieux et mensonger » utilisé par les États-Unis pour attaquer son pays et qu'il ferait tout pour éviter l'escalade militaire. Suivez notre direct.",
+      "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-les-%C3%A9tats-unis-ont-lanc%C3%A9-une-frappe-de-pr%C3%A9cision-contre-cuba-selon-le-pr%C3%A9sident-donald-trump",
+      "date": "2026-12-28T07:27:36+00:00",
+      "groupe": "RFI",
+      "image": "https://s.rfi.fr/media/display/ca1ceca2-02cf-11f2-8939-93f4f5b28d02/w:1024/p:16x9/2026-12-28T145430Z-195016645-RC22HPAXL94D-RTRMADP-3-USA-TRUMP.jpg"
+     },
+     {
+      "source": "RFI",
+      "titre": "Frappes américaines sur Cuba: ce que l'on sait du supposé «programme de drones» visé par les États-Unis",
+      "resume": "Les États-Unis disent avoir ciblé ce lundi 28 décembre 2026 le programme de drones de Cuba. Selon Donald Trump, les frappes ont visé des installations militaires où le régime cubain « construisait, assemblait et testait divers drones d'attaque ». Mais dans les faits, très peu d'informations publiques existent au sujet d'un éventuel « programme de drones » à Cuba, malgré des informations faisant état d'achats de drones auprès de l'Iran et la Russie. Alors que sait-on vraiment de la présence de drones à Cuba ? RFI fait le point.",
+      "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-uba-ce-lundi-28-dcembre-un",
+      "date": "2026-12-28T16:13:44+00:00",
+      "groupe": "RFI",
+      "image": "https://s.rfi.fr/media/display/4d9496fa-02d2-11f2-86ed-c96e65c7c051/w:1024/p:16x9/2026-12-28T115250Z-178005522-RC2ZGPAHTPKY-RTRMADP-3-CUBA-CRISIS-USA.jpg"
+     },
+     {
+      "source": "Le Monde",
+      "titre": "Trump se félicite des bombardements menés à La Havane, tandis que Cuba dément avoir développé des armes offensives visant les Etats-Unis",
+      "resume": "Lors d’une conférence de presse à Mar-a-Lago, en Floride, Donald Trump s’est exprimé au sujet des bombardements menés dans la nuit par les Etats-Unis contre Cuba. Le ministre des affaires étrangères cubain s’était exprimé quelques minutes avant.",
+      "lien": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/28/trump-se-felicite-des-bombardements-menes-a-la-havane-tandis-que-cuba-dement-avoir-developpe-des-armes-offensives-visant-les-etats-unis_6826072_6717263.html",
+      "date": "2026-12-28T16:41:19+00:00",
+      "groupe": "Le Monde",
+      "image": "https://img.lemde.fr/2026/12/28/492/0/4896/2448/644/322/60/0/42dcaf6_ftp-1-reyiuxao1row-53d8915992944b50ae6666d804abc865-0-993152e1a9854294bd9736d75fc817b9.jpg"
+     },
+     {
+      "source": "Le Monde",
+      "titre": "Ce que l’on sait des frappes américaines à Cuba",
+      "resume": "L’armée américaine a mené des raids aériens contre des cibles présentées comme des objectifs militaires dans le port de La Havane, la capitale de Cuba. Il s’agit de la première offensive américaine contre l’île communiste depuis 1961.",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/28/ce-que-l-on-sait-des-frappes-americaines-a-cuba_6826068_3210.html",
+      "date": "2026-12-28T15:39:13+00:00",
+      "groupe": "Le Monde",
+      "image": "https://img.lemde.fr/2026/12/28/896/0/5392/2696/644/322/60/0/541150c_ftp-1-yqglgg1vwrim-afp-e3hw7zq.jpg"
+     },
+     {
+      "source": "Le Monde",
+      "titre": "Bombardements des Etats-Unis à Cuba : les images vérifiées",
+      "resume": "Les Etats-Unis ont lancé une frappe « de précision » contre une installation militaire à Cuba, a annoncé lundi Donald Trump. « Le Monde » a authentifié plusieurs images de cette attaque.",
+      "lien": "https://www.lemonde.fr/international/video/2026/12/28/bombardements-des-etats-unis-a-cuba-les-images-verifiees_6826058_3210.html",
+      "date": "2026-12-28T13:20:18+00:00",
+      "groupe": "Le Monde",
+      "image": "https://img.lemde.fr/2026/12/28/624/0/3164/1582/644/322/60/0/8f77581_upload-1-v7rp67d1bgxm-8dc66f8-ftp-1-js5wkdnvxjqf-2026-12-28t084909z-1177661354-rc2wgpaftpvo-rtrmadp-3-cuba-crisis-usa-copie02.jpg"
+     },
+     {
+      "source": "Le Monde",
+      "titre": "Rafael Rojas, historien : « A l’égard de Cuba, c’est comme si les Etats-Unis réactivaient certains schémas de la guerre froide »",
+      "resume": "En juin 2026, dans un entretien au « Monde », l’historien cubain retraçait plus d’un siècle de relations tumultueuses entre Washington et La Havane, des interventions militaires du début du XXᵉ siècle à la révolution castriste, des tentatives avortées de normalisation sous Barack Obama à la ligne dure imposée par Donald Trump.",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/28/rafael-rojas-historien-a-l-egard-de-cuba-c-est-comme-si-les-etats-unis-reactivaient-certains-schemas-de-la-guerre-froide_6716369_3211.html",
+      "date": "2026-12-28T09:42:40+00:00",
+      "groupe": "Le Monde",
+      "image": "https://img.lemde.fr/2026/06/23/967/0/5100/2550/644/322/60/0/464e2e1_upload-1-sds2mjh7pqv2-bal-2911931.JPG"
+     },
+     {
+      "source": "Le Monde",
+      "titre": "Cuba : les Etats-Unis bombardent le port de La Havane, la première offensive américaine contre l’île depuis 1961",
+      "resume": "Donald Trump a lancé, lundi 28 décembre, des frappes contre des installations militaires, qu’il justifie par la menace de drones cubains. Cette attaque survient après des mois de pressions sur le régime.",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/28/cuba-les-etats-unis-bombardent-le-port-de-la-havane-la-premiere-offensive-americaine-depuis-1961_6826044_3210.html",
+      "date": "2026-12-28T09:18:23+00:00",
+      "groupe": "Le Monde",
+      "image": "https://img.lemde.fr/2026/12/28/647/0/7761/3880/644/322/60/0/e88cfee_ftp-1-slgkr29is5vi-afp-e3h88ke.jpg"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "EN IMAGES. Après les frappes américaines à Cuba, les habitants de La Havane découvrent les dégâts et ceux de Miami célèbrent Donald Trump",
+      "resume": "Donald Trump a annoncé lundi que les Etats-Unis avaient mené une attaque contre Cuba, détruisant des installations dans la capitale.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/en-images-apres-les-frappes-americaines-a-cuba-les-habitants-de-la-havane-decouvrent-les-degats-et-ceux-de-miami-celebrent-donald-trump_8347157.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-28T16:27:27+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/EXuMZmOaJ0S4sVc-JQalzX-quQA/0x0:7931x4461/432x243/filters:format(jpg)/2026/12/28/6b32666d29b63248562832.jpg"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "Qui est Miguel Diaz-Canel, le discret président cubain désormais en première ligne face à Donald Trump ?",
+      "resume": "Les Etats-Unis ont mené des frappes contre Cuba dans la nuit de dimanche à lundi pour \"éliminer son programme offensif de missiles et de drones\", selon le président américain.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/qui-est-miguel-diaz-canel-le-discret-president-cubain-desormais-en-premiere-ligne-face-a-donald-trump_8346854.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-28T16:16:29+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/zDug9lExxEERzzS_FqIYh6jsJkk/0x0:1200x675/432x243/filters:format(jpg)/2026/12/28/6b3272ef7877d989462514.jpg"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "\"Il ne s'agit pas d'un danger théorique\" : après les frappes américaines, Donald Trump évoque des négociations tout en menaçant l'île d'une nouvelle attaque \"dévastatrice\"",
+      "resume": "Quelques heures après l'attaque contre des installations militaires et navales à La Havane lundi, le président des Etats-Unis a défendu son attaque sur Cuba.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/les-etats-unis-veilleront-a-ce-que-l-amerique-ne-soit-jamais-menacee-dans-son-propre-hemisphere-donald-trump-defend-les-attaques-sur-cuba_8347289.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-28T16:01:12+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/LngFhpZZK7vQ2QDjlR_R9s_Ihdk/0x0:7852x4416/432x243/filters:format(jpg)/2026/12/28/6b3280d52b528648635960.jpg"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "Raisons de sécurité ou volonté de renverser le régime... Pourquoi les Etats-Unis ont-ils attaqué Cuba ?",
+      "resume": "Après des semaines de menaces et d'intimidations, Washington a mené une première frappe \"de précision\" contre son voisin, ennemi de longue date. Une installation militaire a notamment été détruite.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/raisons-de-securite-ou-volonte-de-renverser-le-regime-pourquoi-les-etats-unis-ont-ils-attaque-cuba_8347007.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-28T16:24:46+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/BK4pKzdkTbvAk-r-53UOHpl6U_0/0x209:8256x4853/432x243/filters:format(jpg)/2026/12/28/6b3286be73013686284358.jpg"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "Frappe sur Cuba : Donald Trump accélère sa croisade contre les \"régimes hostiles\"",
+      "resume": "Ce lundi, les États-Unis ont frappé le port de la Havane, à Cuba, pour la première fois depuis 1961. Les tensions entre les deux pays, ravivées par le retour de Donald Trump au pouvoir, n'ont cessé de croître au fil de l'année 2026 : blocus pétrolier, sanctions économiques, pressions politiques. Après le Venezuela et l'Iran, le président américain continue sa croisade contre les \"régimes hostiles\" aux États-Unis",
+      "lien": "https://www.franceinfo.fr/monde/cuba/frappe-sur-cuba-donald-trump-accelere-sa-croisade-contre-les-regimes-hostiles_8347259.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-28T14:59:49+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/fgmXk-c2MLaZpHuyWxPAo8YGdRQ/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/28/6b327937975ad917933377.jpg"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "Iran, Russie, Mexique, Brésil, France… Les réactions politiques se succèdent après l'attaque des Etats-Unis à Cuba",
+      "resume": "Lundi, Donald Trump a bombardé des installations militaires et navales à La Havane. Depuis, plusieurs pays ont dénoncé une violation du droit international.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/iran-russie-mexique-bresil-france-les-reactions-politiques-se-succedent-apres-l-attaque-des-etats-unis-a-cuba_8347154.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-28T14:51:23+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/okewcPEqY2lph4tGR1Tz5M6OVT0/0x125:1200x800/432x243/filters:format(jpg)/2026/12/28/6b328dc7eca59512792844.jpg"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "Les images de La Havane après les frappes américaines",
+      "resume": "Israel, guide touristique à La Havane nous montre des images de la ville après les frappes américaines.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/les-images-de-la-havane-apres-les-frappes-americaines_8347217.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-28T14:25:40+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/WiD-ptXjBVBuIqLGX6N2Qao_O5k/0x0:606x1077/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/28/6b32714f45f1f675801587.png"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "Cuba : les États-Unis frappent des installations militaires, Donald Trump menace le pays en cas de riposte",
+      "resume": "Les États-Unis ont mené une frappe contre des installations militaires à La Havane, a annoncé Donald Trump le 28 décembre. Washington affirme avoir visé un programme de drones, tandis que Cuba dénonce une agression. À Miami, des exilés cubains ont célébré l'opération.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/cuba-les-etats-unis-frappent-des-installations-militaires-donald-trump-menace-le-pays-en-cas-de-riposte_8347202.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-28T16:24:01+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/HSv7D8iFNs2VEkjVbAmFdntFozk/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/28/6b32714196ec5328532794.jpg"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "TEMOIGNAGES. \"J'en tremble encore\" : ces habitants de La Havane racontent les frappes américaines à Cuba",
+      "resume": "Les Etats-Unis ont annoncé lundi avoir frappé ciblé une installation militaire dans la capitale cubaine. Sur place, le calme est rapidement revenu après des signes de panique.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/temoignages-j-en-tremble-encore-ces-habitants-de-la-havane-racontent-les-frappes-americaines_8347124.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-28T15:03:27+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/Xar4Jryf9a-nyQ_uw8knSs7bh0A/0x425:8156x5012/432x243/filters:format(jpg)/2026/12/28/6b326ea2703d5142299137.jpg"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "Les Cubains de Miami célèbrent les frappes américaines à Cuba",
+      "resume": "Des centaines de personnes sont sorties dans les rues de Little Havana à Miami pour célébrer les frappes américaines à Cuba. Officiellement cette « frappe ciblée », selon la terminologie américaine avait pour objectif de neutraliser une fabrication de drones capables d’atteindre les Etats-Unis. Et non un changement de régime sur l'île.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/les-cubains-de-miami-celebrent-les-frappes-americaines-a-cuba_8347160.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-28T13:19:59+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/0SlIbfzxmnVhtPwyDSsuQLmOIl0/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/28/6b3261dee0cb9982822997.png"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "Le président cubain dénonce une attaque \"lâche\" des Etats-Unis et avertit que ses forces armées sont \"prêtes à repousser toute agression\"",
+      "resume": "Lundi matin, les Etats-Unis ont lancé une série de frappes sur la capitale cubaine et promettent \"une attaque beaucoup plus puissante et grave\" en cas de réplique. Une personne a été blessée.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/le-president-cubain-denonce-une-attaque-lache-des-etats-unis-et-avertit-que-ses-forces-armees-sont-pretes-a-repousser-toute-agression_8347118.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-28T14:51:47+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/mFemux7-d-j9zy0dW1DqVvhcmaM/0x0:4710x2649/432x243/filters:format(jpg)/2026/12/28/6b325d5719ec4083700387.jpg"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "L'Iran confirme avoir reçu un \"message\" du vice-président américain, J.D. Vance, pour instaurer des négociations directes",
+      "resume": "Téhéran a dénoncé une manœuvre relevant de \"la guerre cognitive et psychologique\" et a déploré une démarche \"suggérant que les Américains cherchent la diplomatie alors que l'Iran refuse\", provoquant \"une inversion de la réalité\".",
+      "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/apres-10-mois-de-guerre-l-iran-confirme-avoir-recu-un-message-du-vice-president-americain-j-d-vance-pour-des-negociations-directes_8347100.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-28T12:46:15+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/BteRtGeZ2JZOJbJ2Yj66SncoOP4/0x304:9504x5650/432x243/filters:format(jpg)/2026/12/28/6b3256370efb5639061304.jpg"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "\"Donald Trump tient là sa nouvelle bataille\", estime le général Paloméros après l'attaque des États-Unis contre Cuba",
+      "resume": "Les Etats-Unis ont lancé une série de frappes sur la capitale cubaine, lundi matin, visant une installation militaire d'après Donald Trump. \"Il va aller plus loin\", assure le général Jean-Paul Paloméros, ancien commandant à l'OTAN.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/donald-trump-tient-la-sa-nouvelle-bataille-estime-le-general-palomeros-apres-l-attaque-des-etats-unis-contre-cuba_8347037.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-28T12:42:58+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/gaQrXWpVP26LtW6HeO0nixEDxi4/0x312:6000x3687/432x243/filters:format(jpg)/2026/12/28/6b3251f4e300e201202008.jpg"
+     },
+     {
+      "source": "Le Figaro",
+      "titre": "300 appareils iraniens et russes, la base navale de Guantánamo pour cible : que sait-on du «programme de drones» cubain frappé par les États-Unis ?",
+      "resume": "Donald Trump a annoncé lundi que les États-Unis avaient lancé une frappe «de précision» contre une installation militaire à Cuba, où Washington fait pression pour que le gouvernement quitte le pouvoir.",
+      "lien": "https://www.lefigaro.fr/international/300-appareils-iraniens-et-russes-la-base-navale-de-guantanamo-pour-cible-que-sait-on-du-programme-de-drones-cubain-frappe-par-les-etats-unis-20261228",
+      "date": "2026-12-28T13:15:24+00:00",
+      "groupe": "Le Figaro",
+      "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/28/c8907d44ee692623213b335e5b183f3e64f539ef4ad968727cfe92bf3796a6b5.jpg"
+     },
+     {
+      "source": "RTS",
+      "titre": "Pour Donald Trump, Cuba sert de \"base\" aux activités \"menaçantes\" de puissances étrangères",
+      "resume": "",
+      "lien": "https://www.rts.ch/info/monde/2026/minute-par-minute/29460160.html?rts_source=rss_t",
+      "date": "2026-12-28T15:10:00+00:00",
+      "groupe": "RTS",
+      "image": "https://img.rts.ch/articles/2026/image/4fec35ec-29460712.image?w=320&h=180"
+     },
+     {
+      "source": "RTS",
+      "titre": "Les Etats-Unis ont mené une \"frappe de précision\" sur une structure militaire et un chantier naval de La Havane",
+      "resume": "Selon Donald Trump, les Etats-Unis ont mené une \"frappe de précision\" sur La Havane, la capitale de Cuba, en visant une structure militaire et un chantier naval. Le président américain menace l'île de représailles en cas de réplique cubaine.",
+      "lien": "https://www.rts.ch/info/monde/2026/article/cuba-les-etats-unis-frappent-un-chantier-naval-a-la-havane-29460141.html?rts_source=rss_t",
+      "date": "2026-12-28T07:24:24+00:00",
+      "groupe": "RTS",
+      "image": "https://img.rts.ch/articles/2026/image/02022251-29460195.image?w=320&h=180"
+     },
+     {
+      "source": "20 Minutes",
+      "titre": "Attaque contre Cuba : Entre soutien et condamnation, le point sur les réactions dans le monde",
+      "resume": "De nombreux représentants internationaux ont condamné les frappes au port de La Havane revendiquées lundi matin par les États-Unis. À ce stade, seule la Colombie a apporté son soutien à Donald Trump",
+      "lien": "https://www.20minutes.fr/monde/etats-unis/4272442-20261228-attaque-contre-cuba-entre-soutien-condamnation-point-reactions-monde?at_medium=display&at_campaign=149",
+      "date": "2026-12-28T15:54:10+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/s6oh6LY8ShCXOuhkzZ4E2ik/1200x768_des-personnes-manifestent-en-soutien-aux-frappes-militaires-americaines-a-cuba-dans-le-quartier-de-little-havana-a-miami-le-lundi-28-decembre-2026-ap-photo-rebecca-blackwell-nbb104-26362446171791-2612281325"
+     },
+     {
+      "source": "20 Minutes",
+      "titre": "Attaque contre Cuba : À Miami, les exilés cubains célèbrent les frappes américaines et scandent « Liberté »",
+      "resume": "Plusieurs dizaines de personnes se sont rassemblées lundi matin à Miami pour célébrer les frappes américaines au port de La Havane. De son côté, Cuba promet de « riposter »",
+      "lien": "https://www.20minutes.fr/monde/etats-unis/4272429-20261228-attaque-contre-cuba-miami-exiles-cubains-celebrent-frappes-americaines-scandent-liberte?at_medium=display&at_campaign=149",
+      "date": "2026-12-28T13:45:09+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/25CX-SlNQG-cjdeJgVNLfyk/1200x768_des-personnes-brandissent-des-drapeaux-lors-d-une-manifestation-en-soutien-aux-frappes-militaires-americaines-a-cuba-dans-le-quartier-de-little-havana-a-miami-le-lundi-28-decembre-2026-ap-photo-rebecca-blackwell-nbb110-26362457063506-2612281343"
+     },
+     {
+      "source": "20 Minutes",
+      "titre": "Attaque contre Cuba : Macron déplore une « violation du droit international » et appelle Trump à « la retenue »",
+      "resume": "Sur X, le président français a dénoncé l’action militaire des États-Unis, prétextant que « jamais l’ingérence militaire ne produit le changement que seuls les peuples mènent pour eux-mêmes »",
+      "lien": "https://www.20minutes.fr/monde/etats-unis/4272427-20261228-attaque-contre-cuba-macron-deplore-violation-droit-international-appelle-trump-retenue?at_medium=display&at_campaign=149",
+      "date": "2026-12-28T13:10:35+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/Y835VDZDRyedOyLwOTRFXCk/1200x768_le-president-francais-emmanuel-macron-s-adresse-a-la-presse-a-l-aeroport-de-beyrouth-au-liban-le-22-decembre-2026-a-la-fin-d-une-visite-de-deux-jours-au-liban-pour-celebrer-noel-avec-les-forces-francaises-et-apres-une-rencontre-avec-le-president-du-liban-sipa-sipa0205-credit-eliot-blondet-pool-sipa-2612221639"
+     },
+     {
+      "source": "20 Minutes",
+      "titre": "Qui est Miguel Díaz-Canel, le président méconnu de Cuba ?",
+      "resume": "Successeur de Raul et Fidel Castro, Miguel Díaz-Canel règne sur Cuba depuis neuf ans",
+      "lien": "https://www.20minutes.fr/monde/etats-unis/4272417-20261228-miguel-diaz-canel-president-meconnu-cuba?at_medium=display&at_campaign=149",
+      "date": "2026-12-28T11:30:29+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/s4mGi9t0ShC0noMsApo7Iyk/1200x768_le-president-cubain-miguel-diaz-canel-deuxieme-a-gauche-et-le-petit-fils-de-raul-castro-raul-guillermo-rodriguez-castro-defenseur-central-participent-a-un-rassemblement-en-soutien-a-l-ancien-president-raul-castro-devant-l-ambassade-des-etats-unis-a-la-havane-a-cuba-le-vendredi-22-mai-2026-apres-que-les-procureurs-americains-ont-depose-un-acte-d-accusation-l-accusant-d-avoir-ordonne-la-destruction-en-1996-d-avions-civils-pilotes-par-des-exiles-bases-a-miami-ap-photo-ramon-espinosa-xrm513-26142494495840-2605222024"
+     },
+     {
+      "source": "20 Minutes",
+      "titre": "Attaque contre Cuba : « Ce que je crains le plus, c’est une escalade », redoute Brayan, Cubain installé en France",
+      "resume": "Les États-Unis ont bombardé le port de la Havane ce lundi. Brayan Castillo, vice-président de l’association Somos Cubanos en Francia, a pu avoir des nouvelles de proches habitant dans la capitale",
+      "lien": "https://www.20minutes.fr/monde/etats-unis/4272415-20261228-attaque-contre-cuba-crains-plus-escalade-redoute-brayan-cubain-installe-france?at_medium=display&at_campaign=149",
+      "date": "2026-12-28T14:06:19+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/h8CrPDUETpWG_H1HX7rLIik/1200x768_261228-la-havane-28-decembre-2026-xinhua-cette-photo-prise-le-28-decembre-2026-montre-une-vue-pres-du-port-de-la-havane-a-cuba-le-president-americain-donald-trump-a-declare-tot-lundi-que-l-armee-americaine-avait-lance-une-frappe-de-precision-contre-cuba-affirmant-que-toutes-les-armes-offensives-de-cette-nation-insulaire-des-caraibes-avaient-ete-eliminees-le-vice-ministre-cubain-des-affaires-etrangeres-carlos-fernandez-de-cossio-a-promis-lundi-que-cuba-l-emporterait-apres-l-annonce-par-trump-de-frappes-militaires-contre-le-pays-photo-de-joaquin-hernandez-xinhua-joaquin-hernandez-chine-nouvelle-xxjp-bee000292-20261228-pepfn0a001-credit-chine-nouvelle-sipa-2612281403"
+     },
+     {
+      "source": "20 Minutes",
+      "titre": "Guerre au Moyen-Orient : L’Iran affirme que les États-Unis veulent entamer des négociations directes",
+      "resume": "« Des contacts directs doivent être établis dans les prochains jours si les deux parties veulent éviter une escalade et sortir du statu quo », ont écrit le vice-président américain J.D. Vance et le secrétaire au Trésor Scott Bessent",
+      "lien": "https://www.20minutes.fr/monde/etats-unis/4272385-20261228-guerre-moyen-orient-iran-affirme-etats-unis-veulent-entamer-negociations-directes?at_medium=display&at_campaign=149",
+      "date": "2026-12-28T09:10:26+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/qHb3GzitSB-TmFzZf4-HkSk/1200x768_le-vice-president-jd-vance-prononce-une-allocution-lors-de-la-session-generale-du-troisieme-jour-de-l-america-fest-2026-au-phoenix-convention-center-de-phoenix-en-arizona-aux-etats-unis-le-19-decembre-2026-vance-a-diffuse-des-messages-populistes-a-la-foule-s-en-est-pris-aux-entreprises-americaines-a-l-immigration-clandestine-et-a-suscite-quelques-railleries-mais-surtout-des-applaudissements-de-la-part-des-jeunes-conservateurs-presents-photo-alexandra-buxbaum-sipa-usa-76096585-2612200044"
+     },
+     {
+      "source": "20 Minutes",
+      "titre": "Cuba : Donald Trump annonce une frappe des États-Unis sur le port de La Havane",
+      "resume": "La pression continue de monter à Cuba, où le président des États-Unis affirme lundi matin avoir « détruit » une installation militaire au port de La Havane",
+      "lien": "https://www.20minutes.fr/monde/4272371-20261228-cuba-donald-trump-annonce-frappe-etats-unis-port-havane?at_medium=display&at_campaign=149",
+      "date": "2026-12-28T07:33:49+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/lZ3orvaNQ1OgWk9337_Xdyk/1200x768_le-president-donald-trump-ecoute-apres-avoir-participe-a-un-appel-avec-des-militaires-au-domaine-de-mar-a-lago-a-palm-beach-en-floride-le-jeudi-24-decembre-2026-ap-photo-jacquelyn-martin-fljm507-26358862978609-2612250100"
+     },
+     {
+      "source": "20 Minutes",
+      "titre": "Etats-Unis : Cuba souligne son « droit légitime » à se défendre en cas d’attaque",
+      "resume": "Alors que les Etats-Unis massent des armes et semblent préparer une attaque, Cuba a remis les points sur les « i »",
+      "lien": "https://www.20minutes.fr/monde/4272366-20261228-etats-unis-cuba-souligne-droit-legitime-defendre-cas-attaque?at_medium=display&at_campaign=149",
+      "date": "2026-12-28T06:55:52+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/gby_gJKtTyuEC9KV_VfRVSk/1200x768_261227-la-havane-27-decembre-2026-xinhua-un-chauffeur-de-pedicab-marche-devant-un-tableau-representant-le-drapeau-national-cubain-a-la-havane-a-cuba-le-27-decembre-2026-le-president-cubain-miguel-diaz-canel-a-declare-dimanche-que-cuba-ne-voulait-pas-la-guerre-mais-ne-la-craignait-pas-et-qu-elle-defendrait-sa-souverainete-jusqu-au-bout-dans-un-message-publie-sur-x-diaz-canel-a-exprime-sa-gratitude-pour-les-expressions-de-solidarite-recues-du-monde-entier-y-compris-des-etats-unis-face-aux-menaces-croissantes-d-agression-militaire-de-guerre-economique-et-de-chatiment-collectif-qu-ils-appliquent-au-peuple-cubain-photo-de-joaquin-hernandez-xinhua-joaquin-hernandez-chine-nouvelle-cmxztpe000066-20261228-pepfn0a001-credit-chine-nouvelle-sipa-2612280740"
+     },
+     {
+      "source": "BBC Afrique",
+      "titre": "Trump affirme que les États-Unis ont mené une « frappe de précision » contre Cuba, « détruisant » une installation militaire à La Havane",
+      "resume": "L'attaque américaine contre Cuba intervient après plusieurs semaines de tensions entre les deux pays et la mobilisation de matériel, de personnel et de navires militaires américains.",
+      "lien": "https://www.bbc.com/afrique/articles/cq4ggz82e4j2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T08:31:17+00:00",
+      "groupe": "BBC Afrique",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7254/live/72f9a950-028f-11f2-8618-17d6bf156cc2.jpg"
+     },
+     {
+      "source": "Courrier international",
+      "titre": "Venezuela, Cuba : deux interventions américaines qui portent le “même sceau”",
+      "resume": "En bombardant le port de La Havane, lundi 28 décembre, les États-Unis ravivent le souvenir du 3 janvier 2026, quand leurs forces spéciales avaient capturé le président Nicolás Maduro, incarcéré depuis à New York.",
+      "lien": "https://www.courrierinternational.com/article/vu-de-caracas-venezuela-cuba-deux-interventions-americaines-qui-portent-le-meme-sceau_298493",
+      "date": "2026-12-28T16:27:34+00:00",
+      "groupe": "Courrier international",
+      "image": "https://focus.courrierinternational.com/2026/12/28/0/0/7704/5366/644/0/60/0/a4b8fd0_ftp-1-fq7ar7ezmuyo-afp-e3jg68v.jpg"
+     },
+     {
+      "source": "Courrier international",
+      "titre": "Intervention américaine à Cuba : “On n’apporte pas la liberté et la prospérité avec des bombes”",
+      "resume": "La presse européenne voit d’un mauvais œil la “frappe de précision” menée par les États-Unis sur le port de La Havane. Pour nombre de journaux du Vieux Continent, cette action militaire confirme que Washington entend imposer sa domination en ne prenant en compte ni ses alliés ni le droit international.",
+      "lien": "https://www.courrierinternational.com/article/vu-d-europe-intervention-americaine-a-cuba-on-n-apporte-pas-la-liberte-et-la-prosperite-avec-des-bombes_298489",
+      "date": "2026-12-28T16:02:08+00:00",
+      "groupe": "Courrier international",
+      "image": "https://focus.courrierinternational.com/2026/12/28/0/0/7852/5235/644/0/60/0/6f67f2c_ftp-1-dk78pge7bfnf-afp-e3jd9md.jpg"
+     },
+     {
+      "source": "Courrier international",
+      "titre": "Frappes américaines à Cuba : à Miami, les Cubains de Floride exultent",
+      "resume": "Des centaines de personnes, majoritairement issues de la diaspora cubaine, se sont rassemblées à Miami pour célébrer l’attaque américaine sur La Havane. Retour en vidéo.",
+      "lien": "https://www.courrierinternational.com/video/video-frappe-americaine-les-cubains-de-miami-exultent-ceux-de-la-havane-sont-incredules_298490",
+      "date": "2026-12-28T15:39:38+00:00",
+      "groupe": "Courrier international",
+      "image": "https://focus.courrierinternational.com/2026/12/28/0/0/4903/3269/644/0/60/0/9ee22db_ftp-1-izyh7ewcfngo-2311996673.jpg"
+     },
+     {
+      "source": "Courrier international",
+      "titre": "Trump a bombardé Cuba sans l’aval du Congrès, les démocrates veulent le brider",
+      "resume": "Pour justifier l’attaque du lundi 28 décembre, la Maison-Blanche a invoqué un risque imminent pour la sécurité des États-Unis sans apporter de preuve, dénoncent des élus du Capitole. Les démocrates, qui seront en majorité dès janvier, ont annoncé leur volonté de s’opposer aux aventures étrangères de Trump.",
+      "lien": "https://www.courrierinternational.com/article/etats-unis-trump-a-bombarde-cuba-sans-l-aval-du-congres-les-democrates-veulent-le-brider_298394",
+      "date": "2026-12-28T14:01:02+00:00",
+      "groupe": "Courrier international",
+      "image": "https://focus.courrierinternational.com/2026/12/28/0/0/5551/3903/644/0/60/0/5912a53_ftp-1-jzalesa0zmj2-2311994973.jpg"
+     },
+     {
+      "source": "Courrier international",
+      "titre": "Cuba dénonce une attaque américaine “limitée, mais totalement injustifiée”",
+      "resume": "La Havane retient son souffle, après que le président américain a annoncé lundi 28 décembre qu’une frappe de précision avait été menée sur le port. Le ministre cubain des Affaires étrangères, Bruno Rodríguez, a annoncé que l’île rompait ses relations diplomatiques avec les États-Unis.",
+      "lien": "https://www.courrierinternational.com/article/vu-de-la-havane-a-cuba-silence-a-tous-les-etages-apres-la-frappe-americaine_298389",
+      "date": "2026-12-28T13:00:05+00:00",
+      "groupe": "Courrier international",
+      "image": "https://focus.courrierinternational.com/2026/12/28/0/0/3000/2000/644/0/60/0/52e4fb5_upload-1-f3tiisyogwbv-cube-explosion.jpg"
+     },
+     {
+      "source": "Courrier international",
+      "titre": "Frappes américaines sur Cuba : la gauche européenne s’indigne, Bruxelles reste silencieuse",
+      "resume": "L’opération militaire lancée par les États-Unis à Cuba est très suivie de ce côté de l’Atlantique. Mais dans de nombreux pays de l’UE, la prudence reste de mise face à un allié américain jugé imprévisible.",
+      "lien": "https://www.courrierinternational.com/article/reactions-frappes-americaines-a-cuba-la-gauche-europeenne-s-indigne-bruxelles-reste-silencieuse_298358",
+      "date": "2026-12-28T12:24:50+00:00",
+      "groupe": "Courrier international",
+      "image": "https://focus.courrierinternational.com/2026/12/28/0/0/6000/4000/644/0/60/0/0e6dba1_ftp-1-pdhkskrswziu-afp-e3h96g3.jpg"
+     },
+     {
+      "source": "Courrier international",
+      "titre": "Trump annonce une attaque ciblée contre Cuba, accusée de menacer les États-Unis",
+      "resume": "Très tôt lundi 28 décembre, le président des États-Unis et ses lieutenants ont annoncé qu’un site de production de drones à La Havane avait été bombardé dans la nuit. Donald Trump avait préparé le terrain à une telle attaque.",
+      "lien": "https://www.courrierinternational.com/article/geopolitique-trump-annonce-une-attaque-ciblee-contre-cuba-accuse-de-menacer-les-etats-unis_298323",
+      "date": "2026-12-28T09:12:26+00:00",
+      "groupe": "Courrier international",
+      "image": "https://focus.courrierinternational.com/2026/12/28/0/0/7761/5174/644/0/60/0/296171e_ftp-1-4ueow4fc1eyk-afp-e3h88ke.jpg"
+     },
+     {
+      "source": "Courrier international",
+      "titre": "Drame au Cameroun, président en Serbie, Donald Trump et exécutions au Japon",
+      "resume": "Les principales actualités de ces dernières heures vues par la presse internationale.",
+      "lien": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-drame-au-cameroun-president-en-serbie-donald-trump-et-executions-au-japon_298290",
+      "date": "2026-12-28T04:55:05+00:00",
+      "groupe": "Courrier international",
+      "image": "https://focus.courrierinternational.com/2026/12/27/0/0/3000/2000/644/0/60/0/56d6ba9_ftp-1-vinmbiizyduv-afp-e3fj7gh.jpg"
+     },
+     {
+      "source": "Jeune Afrique",
+      "titre": "Attaque américaine contre Cuba : l’Afrique du Sud dénonce « un acte d’agression »",
+      "resume": "Pretoria a réclamé une session extraordinaire de l’ONU après les frappes aériennes menées par Washington contre Cuba, réaffirmant son soutien à La Havane face à l’administration Trump.",
+      "lien": "https://www.jeuneafrique.com/1874231/politique/attaque-americaine-contre-cuba-lafrique-du-sud-denonce-un-acte-dagression/",
+      "date": "2026-12-28T15:50:44+00:00",
+      "groupe": "Jeune Afrique",
+      "image": ""
+     },
+     {
+      "source": "France 3 Régions",
+      "titre": "\"S’attaquer aux appellations, c'est s'attaquer à un savoir-faire\" : les producteurs de brie AOP de Meaux et de Melun défendent leur fromage face aux États-Unis",
+      "resume": "Des fromages européens produits aux USA bientôt sur les étals des malls américains ? C'est en tout cas le sens du Farm Bill, un texte de loi en matière de politique agricole, qui n'attend plus que la signature du président Donald Trump. Il prévoit notamment que les États-Unis puissent utiliser plusieurs dénominations alimentaires européennes et exporter leur propre version de fromages européens.",
+      "lien": "https://france3-regions.franceinfo.fr/paris-ile-de-france/seine-et-marne/s-attaquer-aux-appellations-c-est-s-attaquer-a-un-savoir-faire-les-producteurs-de-brie-aop-de-meaux-et-de-melun-defendent-leur-fromage-face-aux-etats-unis-3472439.html",
+      "date": "2026-12-28T15:33:18+00:00",
+      "groupe": "franceinfo",
+      "image": "https://france3-regions.franceinfo.fr/image/BGYtC2a3tgwO3C_wDtzEfnzYo8Y/930x620/filters:format(webp)/regions/2026/12/28/6b3265f8032a0257995067.jpg"
+     },
+     {
+      "source": "Le Figaro France",
+      "titre": "Attaques à Cuba : La Havane annonce la rupture de ses relations diplomatiques avec les États-Unis",
+      "resume": "En réaction aux frappes américaines visant des installations militaires et navales à La Havane, le chef de la diplomatie cubaine, Bruno Rodriguez, a annoncé lundi la rupture des liens diplomatiques entre les deux pays.",
+      "lien": "https://www.lefigaro.fr/international/attaques-a-cuba-la-havane-annonce-la-rupture-de-ses-relations-diplomatiques-avec-les-etats-unis-20261228",
+      "date": "2026-12-28T15:35:55+00:00",
+      "groupe": "Le Figaro",
+      "image": "https://i.f1g.fr/media/cms/2892x1928_crop/2026/12/28/512ff31e0bb3315fa519009b0dfb10d9fe812f37b8daa3b7dcb2b0749aced495.JPG"
+     },
+     {
+      "source": "Le Figaro France",
+      "titre": "300 appareils iraniens et russes, la base navale de Guantánamo pour cible : que sait-on du «programme de drones» cubain frappé par les États-Unis ?",
+      "resume": "Donald Trump a annoncé lundi que les États-Unis avaient lancé une frappe «de précision» contre une installation militaire à Cuba, où Washington fait pression pour que le gouvernement quitte le pouvoir.",
+      "lien": "https://www.lefigaro.fr/international/300-appareils-iraniens-et-russes-la-base-navale-de-guantanamo-pour-cible-que-sait-on-du-programme-de-drones-cubain-frappe-par-les-etats-unis-20261228",
+      "date": "2026-12-28T13:15:24+00:00",
+      "groupe": "Le Figaro",
+      "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/28/c8907d44ee692623213b335e5b183f3e64f539ef4ad968727cfe92bf3796a6b5.jpg"
+     },
+     {
+      "source": "Le Figaro France",
+      "titre": "«Une courte période» pour négocier, attaque «dévastatrice» en cas de riposte… Ce qu’il faut retenir de la conférence de presse de Donald Trump sur Cuba",
+      "resume": "Depuis sa résidence de Mar-a-Lago, le président américain a fait état de discussions engagées avec les dirigeants cubains dès dimanche soir, tout en menaçant l’île d’une attaque «dévastatrice» en cas de riposte. Il a également adressé un nouvel avertissement à l’Iran.",
+      "lien": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
+      "date": "2026-12-28T16:38:26+00:00",
+      "groupe": "Le Figaro",
+      "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/28/c99794bfbc59c26848bc247ea66332e69fd7ae165d14f5b2ac302b35ef9a8f3c.JPG"
+     },
+     {
+      "source": "Le Figaro France",
+      "titre": "Attaques américaines à Cuba : Emmanuel Macron déplore une «violation du droit international» et appelle Washington à la «retenue»",
+      "resume": "Le président de la République s’est exprimé quelques heures après les frappes américaines qui ont visé le port de La Havane, à Cuba. Il y voit une violation du droit international et déplore une «ingérence militaire».",
+      "lien": "https://www.lefigaro.fr/politique/attaques-americaines-a-cuba-emmanuel-macron-deplore-une-violation-du-droit-international-et-appelle-washington-a-la-retenue-20261228",
+      "date": "2026-12-28T12:28:58+00:00",
+      "groupe": "Le Figaro",
+      "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/28/a01212cfe64d5bb2adef12b1efddc0a989babd3388e0a251c9f0a53d95a32e74.JPG"
+     },
+     {
+      "source": "Le Figaro France",
+      "titre": "Frappe américaine à Cuba : que pèsent les échanges commerciaux entre la France et l’île communiste ?",
+      "resume": "INFOGRAPHIES - Si les liens entre Paris et La Havane se sont réduits ces dernières années, les deux pays gardaient un lien commercial.",
+      "lien": "https://www.lefigaro.fr/conjoncture/frappe-americaine-a-cuba-que-pesent-les-echanges-commerciaux-entre-la-france-et-l-ile-communiste-20261228",
+      "date": "2026-12-28T11:05:57+00:00",
+      "groupe": "Le Figaro",
+      "image": "https://i.f1g.fr/media/cms/3000x2005_crop/2026/12/28/351aed8c4059bec08e3a4a55878f973e6a8aeba922ea28273a5ac82498d61962.jpg"
+     },
+     {
+      "source": "Le Figaro France",
+      "titre": "«La patrie ou la mort, nous vaincrons!» : un haut responsable cubain affiche sa fermeté face aux attaques américaines",
+      "resume": "Alors que les tensions entre Cuba et les États-Unis s’intensifient, le vice-ministre cubain des Affaires étrangères, Carlos Fernández de Cossío, a affiché la détermination du régime à défendre sa souveraineté face aux menaces de Donald Trump.",
+      "lien": "https://www.lefigaro.fr/international/la-patrie-ou-la-mort-nous-vaincrons-un-haut-responsable-cubain-affiche-sa-fermete-face-aux-attaques-americaines-20261228",
+      "date": "2026-12-28T11:51:02+00:00",
+      "groupe": "Le Figaro",
+      "image": "https://i.f1g.fr/media/cms/3000x1988_crop/2026/12/28/e8757c87279edf31e7e49b5a976a73b19462217b0f688eb0e9218ce06172bba8.JPG"
+     },
+     {
+      "source": "Le Figaro France",
+      "titre": "Comprendre l’attaque contre Cuba grâce aux cartes",
+      "resume": "<strong>CARTES</strong> - Dans la nuit du 27 au 28 décembre, des F-35 américains ont frappé le port de La Havane, à Cuba. Donald Trump affirme avoir détruit un programme de drones et de missiles qui menaçait, selon lui, les États-Unis. Du chantier naval de La Havane aux bases de Floride, nos cartes décryptent l’attaque et le dispositif militaire américain autour de l’île.",
+      "lien": "https://www.lefigaro.fr/fig-data/comprendre-l-attaque-a-cuba-en-cartes-20261228/",
+      "date": "2026-12-28T16:02:35+00:00",
+      "groupe": "Le Figaro",
+      "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/28/552b735c900f213dc38c0da0660e33d5f1beea3de9c437fecc3658c6196523e6.jpg"
+     },
+     {
+      "source": "Le Figaro France",
+      "titre": "Approuvez-vous la frappe américaine contre le régime cubain ?",
+      "resume": "",
+      "lien": "https://www.lefigaro.fr/international/approuvez-vous-la-frappe-americaine-contre-le-regime-cubain-20261228",
+      "date": "2026-12-28T10:33:12+00:00",
+      "groupe": "Le Figaro",
+      "image": ""
+     },
+     {
+      "source": "Le Figaro France",
+      "titre": "Attaques américaines contre Cuba: ce que l’on sait du dispositif militaire déployé par les États-Unis autour de l’île",
+      "resume": "La semaine dernière, des exercices militaires ont eu lieu autour de la base américaine de Guantánamo. Mais des données de trafic montrent que le dispositif aérien, maritime et terrestre est plus important que prévu.",
+      "lien": "https://www.lefigaro.fr/international/attaques-americaines-contre-cuba-ce-que-l-on-sait-du-dispositif-militaire-deploye-par-les-etats-unis-autour-de-l-ile-20261228",
+      "date": "2026-12-28T10:28:38+00:00",
+      "groupe": "Le Figaro",
+      "image": "https://i.f1g.fr/media/cms/2000x1126_crop/2026/12/28/4c83b443a4fb9670f43e4facf248da86c9d6e0287387010236b64bce822aa906.JPG"
+     },
+     {
+      "source": "Le Figaro France",
+      "titre": "Frappes américaines à Cuba : l’Europe demande aux compagnies aériennes d’éviter l’île, Air Europa maintient ses vols",
+      "resume": "Après les frappes américaines sur La Havane ce lundi 28 décembre, l’Europe recommande aux transporteurs d’éviter l’espace aérien cubain jusqu’au 4 janvier. Washington en a, pour sa part, interdit temporairement l’accès à ses compagnies.",
+      "lien": "https://www.lefigaro.fr/voyages/conseils/frappes-americaines-a-cuba-l-europe-demande-aux-compagnies-aeriennes-d-eviter-l-ile-air-europa-maintient-ses-vols-20261228",
+      "date": "2026-12-28T12:00:27+00:00",
+      "groupe": "Le Figaro",
+      "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/28/7dadd71cb0a669d85865955c11904d6cbadd63ca2f040ba5ede086bae26090be.JPG"
+     },
+     {
+      "source": "Le Figaro France",
+      "titre": "Attaques américaines contre Cuba : LFI appelle à un «rassemblement de solidarité» ce lundi soir à Paris",
+      "resume": "Après les frappes américaines revendiquées contre La Havane, La France insoumise appelle à un rassemblement ce lundi 28 décembre à 18 heures, place de la République à Paris.",
+      "lien": "https://www.lefigaro.fr/international/attaques-americaines-contre-cuba-lfi-appelle-a-un-rassemblement-de-solidarite-ce-lundi-soir-a-paris-20261228",
+      "date": "2026-12-28T11:46:21+00:00",
+      "groupe": "Le Figaro",
+      "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/28/a6e345af6d315599a311ba3f47984f7ebd899c07faa4c9d3b0ad7379a289286c.JPG"
+     },
+     {
+      "source": "20 Minutes France",
+      "titre": "Attaque contre Cuba : Position clef, revanche historique, minerais rares… Mais que cherche vraiment Washington ?",
+      "resume": "Après les frappes américaines sur La Havane ordonnées par Donald Trump, retour sur les vrais intérêts de Washington à Cuba, de ses ressources rares à sa position géostratégique",
+      "lien": "https://www.20minutes.fr/monde/etats-unis/4272408-20261228-attaque-contre-cuba-position-clef-revanche-historique-minerais-rares-cherche-vraiment-washington?at_medium=display&at_campaign=149",
+      "date": "2026-12-28T15:56:45+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/S1LTjlssRVGfo5UD_ixhTyk/1200x768_des-militaires-inspectent-les-degats-causes-a-un-chantier-naval-touche-par-les-frappes-americaines-a-la-havane-a-cuba-le-lundi-28-decembre-2026-ap-photo-ramon-espinosa-xrm238-26362456620125-2612281342"
+     },
+     {
+      "source": "20 Minutes France",
+      "titre": "Attaque contre Cuba : « Ce que je crains le plus, c’est une escalade », redoute Brayan, Cubain installé en France",
+      "resume": "Les États-Unis ont bombardé le port de la Havane ce lundi. Brayan Castillo, vice-président de l’association Somos Cubanos en Francia, a pu avoir des nouvelles de proches habitant dans la capitale",
+      "lien": "https://www.20minutes.fr/monde/etats-unis/4272415-20261228-attaque-contre-cuba-crains-plus-escalade-redoute-brayan-cubain-installe-france?at_medium=display&at_campaign=149",
+      "date": "2026-12-28T14:06:19+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/h8CrPDUETpWG_H1HX7rLIik/1200x768_261228-la-havane-28-decembre-2026-xinhua-cette-photo-prise-le-28-decembre-2026-montre-une-vue-pres-du-port-de-la-havane-a-cuba-le-president-americain-donald-trump-a-declare-tot-lundi-que-l-armee-americaine-avait-lance-une-frappe-de-precision-contre-cuba-affirmant-que-toutes-les-armes-offensives-de-cette-nation-insulaire-des-caraibes-avaient-ete-eliminees-le-vice-ministre-cubain-des-affaires-etrangeres-carlos-fernandez-de-cossio-a-promis-lundi-que-cuba-l-emporterait-apres-l-annonce-par-trump-de-frappes-militaires-contre-le-pays-photo-de-joaquin-hernandez-xinhua-joaquin-hernandez-chine-nouvelle-xxjp-bee000292-20261228-pepfn0a001-credit-chine-nouvelle-sipa-2612281403"
+     },
+     {
+      "source": "20 Minutes France",
+      "titre": "Attaque contre Cuba : Macron déplore une « violation du droit international » et appelle Trump à « la retenue »",
+      "resume": "Sur X, le président français a dénoncé l’action militaire des États-Unis, prétextant que « jamais l’ingérence militaire ne produit le changement que seuls les peuples mènent pour eux-mêmes »",
+      "lien": "https://www.20minutes.fr/monde/etats-unis/4272427-20261228-attaque-contre-cuba-macron-deplore-violation-droit-international-appelle-trump-retenue?at_medium=display&at_campaign=149",
+      "date": "2026-12-28T13:10:35+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/Y835VDZDRyedOyLwOTRFXCk/1200x768_le-president-francais-emmanuel-macron-s-adresse-a-la-presse-a-l-aeroport-de-beyrouth-au-liban-le-22-decembre-2026-a-la-fin-d-une-visite-de-deux-jours-au-liban-pour-celebrer-noel-avec-les-forces-francaises-et-apres-une-rencontre-avec-le-president-du-liban-sipa-sipa0205-credit-eliot-blondet-pool-sipa-2612221639"
+     },
+     {
+      "source": "20 Minutes France",
+      "titre": "Guerre au Moyen-Orient : L’Iran affirme que les États-Unis veulent entamer des négociations directes",
+      "resume": "« Des contacts directs doivent être établis dans les prochains jours si les deux parties veulent éviter une escalade et sortir du statu quo », ont écrit le vice-président américain J.D. Vance et le secrétaire au Trésor Scott Bessent",
+      "lien": "https://www.20minutes.fr/monde/etats-unis/4272385-20261228-guerre-moyen-orient-iran-affirme-etats-unis-veulent-entamer-negociations-directes?at_medium=display&at_campaign=149",
+      "date": "2026-12-28T09:10:26+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/qHb3GzitSB-TmFzZf4-HkSk/1200x768_le-vice-president-jd-vance-prononce-une-allocution-lors-de-la-session-generale-du-troisieme-jour-de-l-america-fest-2026-au-phoenix-convention-center-de-phoenix-en-arizona-aux-etats-unis-le-19-decembre-2026-vance-a-diffuse-des-messages-populistes-a-la-foule-s-en-est-pris-aux-entreprises-americaines-a-l-immigration-clandestine-et-a-suscite-quelques-railleries-mais-surtout-des-applaudissements-de-la-part-des-jeunes-conservateurs-presents-photo-alexandra-buxbaum-sipa-usa-76096585-2612200044"
+     },
+     {
+      "source": "20 Minutes France",
+      "titre": "Pour Trump, le pire ennemi des Etats-Unis n’est ni la Russie, ni la Chine, mais sa propre banque centrale",
+      "resume": "Le président américain s’en prend régulièrement à la banque centrale de son pays, un organisme indépendant qui lui résiste",
+      "lien": "https://www.20minutes.fr/monde/etats-unis/4272364-20261228-trump-pire-ennemi-etats-unis-russie-chine-propre-banque-centrale?at_medium=display&at_campaign=149",
+      "date": "2026-12-28T06:39:11+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/qin-3w5hSQSf8c0hGhm5zik/1200x768_le-president-donald-trump-participe-a-un-appel-avec-des-militaires-au-domaine-de-mar-a-lago-a-palm-beach-en-floride-le-jeudi-24-decembre-2026-ap-photo-jacquelyn-martin-flpu592-26358833896783-2612250011"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Cuba: \"Jamais\" le pays \"n'a élaboré de plans pour attaquer les États-Unis\", affirme Ernesto Soberon Guzmá, l’ambassadeur de Cuba à l'ONU",
+      "resume": "Ernesto Soberon Guzmá, l’ambassadeur de Cuba à l'ONU, a pris la parole face aux journalistes depuis New York au siège des Nations unies, ce lundi 28 décembre.",
+      "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-cuba-jamais-le-pays-n-a-elabore-de-plans-pour-attaquer-les-etats-unis-affirme-ernesto-soberon-guzma-l-ambassadeur-de-cuba-a-l-onu_VN-202612280386.html",
+      "date": "2026-12-28T16:34:48+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/IakGjq0bDMcmamj03P332R32mwU=/0x0:1280x720/800x0/images/Cuba-Jamais-le-pays-n-a-elabore-de-plans-pour-attaquer-les-Etats-Unis-affirme-Ernesto-Soberon-Guzma-l-ambassadeur-de-Cuba-a-l-ONU-2408034.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "DIRECT. Frappes américaines sur Cuba: Donald Trump assure que \"le régime est sur le point de chuter\" et que les États-Unis sont prêts à aller \"jusqu’au bout\"",
+      "resume": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump s'est félicité lundi 28 décembre d'avoir mené \"des attaques de précision\" et atteint les objectifs américains, menaçant La Havane de représailles en cas de riposte et assurant qu'il ira \"jusqu'au bout\".",
+      "lien": "https://www.bfmtv.com/international/amerique-latine/direct-frappe-americaine-contre-cuba-donald-trump-menace-d-une-attaque-bien-plus-puissante-et-severe-en-cas-de-riposte_LN-202612280130.html",
+      "date": "2026-12-28T07:43:27+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KFckYL3C9uSogGoZxam8anx4f0s=/0x106:2048x1258/800x0/images/Le-president-americain-Donald-Trump-a-Mar-a-Lago-a-Palm-Beach-Floride-le-28-decembre-2026-2407998.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "L'armée cubaine pourrait-elle résister face aux États-Unis en cas d'affrontement?",
+      "resume": "Alors que les États-Unis ont mené une frappe \"de précision\" contre une installation militaire de Cuba, l'île apparaît militairement très vulnérable. Mais drones iraniens et stations d'écoute chinoises pourraient offrir à La Havane des capacités de nuisance susceptibles de compliquer les plans de Washington.",
+      "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-l-armee-cubaine-pourrait-elle-resister-face-aux-etats-unis-en-cas-d-affrontement_VN-202612280385.html",
+      "date": "2026-12-28T16:25:55+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Y5S_-GwWC6JdodpKuYOdqGW6u-8=/0x0:1280x720/800x0/images/L-armee-cubaine-pourrait-elle-resister-face-aux-Etats-Unis-en-cas-d-affrontement-2408032.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Frappes américaines sur Cuba: \"Je voudrais remercier notre armée, la meilleure armée au monde\", déclare Donald Trump",
+      "resume": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump s'est félicité lundi 28 décembre d'avoir mené \"des attaques de précision\" et atteint les objectifs américains, menaçant La Havane de représailles en cas de riposte et assurant qu'il ira \"jusqu'au bout\".",
+      "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-sur-cuba-je-voudrais-remercier-notre-armee-la-meilleure-armee-au-monde-declare-donald-trump_VN-202612280383.html",
+      "date": "2026-12-28T16:16:49+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-cGLKSaxPieL9VmH6H3RBtBVlUg=/0x0:1280x720/800x0/images/Frappes-americaines-sur-Cuba-Je-voudrais-remercier-notre-armee-la-meilleure-armee-au-monde-declare-Donald-Trump-2408030.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Les États-Unis, l'Union européenne et le Royaume-Uni interdisent à leurs compagnies aériennes de survoler Cuba après les frappes américaines",
+      "resume": "Plusieurs vols commerciaux, de compagnies latino-américaines surtout, sont passés au-dessus de Cuba ce lundi matin en ignorant les risques liés aux frappes américaines contre La Havane.",
+      "lien": "https://www.bfmtv.com/economie/entreprises/transports/les-etats-unis-l-union-europeenne-et-le-royaume-uni-interdissent-a-leurs-compagnies-aeriennes-de-survoler-cuba-apres-les-frappes-americaines_AD-202612280379.html",
+      "date": "2026-12-28T16:13:16+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9lDUgANIshBn9nZZTgayU1EjspI=/0x211:2048x1363/800x0/images/American-Airlines-Cuba-2408027.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "\"Une opération de communication de politique intérieure et extérieure\": pourquoi Donald Trump a décidé de déclencher des frappes américaines sur Cuba",
+      "resume": "INTERVIEW. Après les frappes américaines menées contre Cuba, les interrogations sont nombreuses sur les motivations de Donald Trump et les objectifs de son administration. Romuald Sciora, chercheur spécialiste des États-Unis et des relations internationales, décrypte les enjeux politiques, militaires et diplomatiques de cette attaque.",
+      "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/une-operation-de-communication-de-politique-interieure-et-exterieure-pourquoi-donald-trump-a-decide-de-declencher-des-frappes-americaines-sur-cuba_AV-202612280376.html",
+      "date": "2026-12-28T16:03:14+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/wFqXoalwhPTIY5bSSydaihUeODA=/0x106:2048x1258/800x0/images/Donald-Trump-Marco-Rubio-et-Pete-Hegseth-a-Mar-a-Lago-a-Palm-Beach-le-28-decembre-2026-2408015.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Frappes américaines sur Cuba: le chef de la diplomatie cubaine annonce la rupture des relations diplomatiques avec les États-Unis",
+      "resume": "Après les frappes américaines menées dans la nuit, le ministre des Affaires étrangères de Cuba annonce ce lundi rompre les relations diplomatiques avec les États-Unis.",
+      "lien": "https://www.bfmtv.com/international/amerique-latine/frappes-americaines-sur-cuba-le-chef-de-la-diplomatie-cubaine-annonce-la-rupture-des-relations-diplomatiques-avec-les-etats-unis_AD-202612280375.html",
+      "date": "2026-12-28T16:00:59+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/CE-QDqKRvuOLKBMeYpgeQUr-Jww=/0x0:1920x1080/800x0/images/Bruno-Rodriguez-Parilla-ministre-des-Affaires-erangeres-de-Cuba-le-28-decembre-2026-2407972.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Marco Rubio, chef de la diplomatie américaine, estime que \"le processus de changement doit commencer\" à Cuba",
+      "resume": "Marco Rubio, le chef de la diplomatie des États-Unis estime ce lundi que les frappes américaines menées contre Cuba constituent \"une opportunité pour un avenir meilleur pour le peuple cubain\", estimant que \"le processus de changement doit commencer.\"",
+      "lien": "https://www.bfmtv.com/international/amerique-latine/marco-rubio-chef-de-la-diplomatie-americaine-estime-que-le-processus-de-changement-doit-commencer-a-cuba_AV-202612280373.html",
+      "date": "2026-12-28T15:56:56+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/jvAUaYHBZbIU-MZ5560svQjD2-k=/0x0:2048x1152/800x0/images/Marco-Rubio-2292225.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Frappes américaines sur Cuba: Donald Trump salue \"un succès total\" lors de sa conférence de presse",
+      "resume": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump a annoncé ce lundi 28 décembre avoir ordonné \"une frappe de précision\" contre l'île. Le président américain a également promis \"une attaque bien plus puissante et sévère\" si La Havane venait à riposter.",
+      "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-sur-cuba-donald-trump-salue-un-succes-total-lors-de-sa-conference-de-presse_VN-202612280374.html",
+      "date": "2026-12-28T15:44:35+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-YlHYd9KIUkudSCrsKJ_RfjRGMI=/0x0:1280x720/800x0/images/Frappes-americaines-sur-Cuba-Donald-Trump-salue-un-succes-total-lors-de-sa-conference-de-presse-2408022.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Frappes américaines sur Cuba: Donald Trump menace d'une nouvelle attaque \"dévastatrice\" en cas de riposte",
+      "resume": "Dans le cas où les Cubains venaient à riposter après les frappes américaines menées dans la nuit de dimanche à lundi, \"ils se heurteront à une force comme ils n'en ont jamais vu\", a menacé le président des États-Unis lors d'une conférence de presse ce lundi.",
+      "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/donald-trump/frappes-americaines-sur-cuba-donald-trump-menace-d-une-nouvelle-attaque-devastatrice-en-cas-de-riposte_AV-202612280368.html",
+      "date": "2026-12-28T15:41:26+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/yVaVAODH4nPYy-NBOJoIS6ChaRg=/0x0:1920x1080/800x0/images/Donald-Trump-lors-d-une-conference-de-presse-a-Mar-a-Lago-en-Floride-ce-28-decembre-2026-2408003.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Donald Trump assure que \"le régime est sur le point de chuter\" et que les États-Unis iront \"jusqu'au bout\"",
+      "resume": "\"Le régime est sur le point de chuter. Nous sommes prêts à aller jusqu'au bout. Oui, Cuba sera libre\", martèle Donald Trump depuis Mar-a-Lago. Avec un seul but: \"protéger le peuple américain\", réaffirme-t-il. \"Ils feront comme nous leur dirons\", tranche le président américain.",
+      "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-donald-trump-assure-que-le-regime-est-sur-le-point-de-chuter-et-que-les-etats-unis-iront-jusqu-au-bout_VN-202612280369.html",
+      "date": "2026-12-28T15:40:45+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/_w8my6dB00BIwiZ2W3HNeu3hGIY=/0x0:1280x720/800x0/images/Donald-Trump-assure-que-le-regime-est-sur-le-point-de-chuter-et-que-les-Etats-Unis-iront-jusqu-au-bout-2408018.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "\"Une violation du droit international\": l'ONU condamne les frappes américaines sur Cuba",
+      "resume": "Le secrétaire général des Nations unies Antonio Guterres réagit aux frappes américaines contre des sites militaires de Cuba, lundi 28 décembre à New York. Antonio Guterres exhorte les deux pays à \"s'abstenir de toute nouvelle action militaire\".",
+      "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-une-violation-du-droit-international-l-onu-condamne-les-frappes-americaines-sur-cuba_VN-202612280366.html",
+      "date": "2026-12-28T15:36:31+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/CXreHut1Bn2RIAGClIOms4KL-xs=/0x0:1280x720/800x0/images/Une-violation-du-droit-international-l-ONU-condamne-les-frappes-americaines-sur-Cuba-2408017.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Donald Trump assure que \"des discussions sont en cours\" avec Cuba",
+      "resume": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump a annoncé ce lundi 28 décembre avoir ordonné \"une frappe de précision\" contre l'île. Le président américain a également promis \"une attaque bien plus puissante et sévère\" si La Havane venait à riposter.",
+      "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-donald-trump-assure-que-des-discussions-sont-en-cours-avec-cuba_VN-202612280361.html",
+      "date": "2026-12-28T15:28:55+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/bmewv3jvo703c_6jufHwC9U4ue4=/0x0:1280x720/800x0/images/Donald-Trump-assure-que-des-discussions-sont-en-cours-avec-Cuba-2408013.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Frappes américaines sur Cuba: \"Nous avons fait un très bon travail, Cuba sera libre et doit être libre\", assure Donald Trump",
+      "resume": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump a annoncé ce lundi 28 décembre avoir ordonné \"une frappe de précision\" contre l'île. Le président américain a également promis \"une attaque bien plus puissante et sévère\" si La Havane venait à riposter.",
+      "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-sur-cuba-nous-avons-fait-un-tres-bon-travail-cuba-sera-libre-et-doit-etre-libre-assure-donald-trump_VN-202612280362.html",
+      "date": "2026-12-28T15:28:46+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/F0TPpAEtdnkbjUPWadbj12w5pa0=/0x0:1280x720/800x0/images/Frappes-americaines-sur-Cuba-Nous-avons-fait-un-tres-bon-travail-Cuba-sera-libre-et-doit-etre-libre-assure-Donald-Trump-2408014.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Frappes américaines à Cuba: \"Nous sommes prêts à aller jusqu'au bout\", déclare Donald Trump",
+      "resume": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump a annoncé ce lundi 28 décembre avoir ordonné \"une frappe de précision\" contre l'île. Le président américain a également promis \"une attaque bien plus puissante et sévère\" si La Havane venait à riposter.",
+      "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-a-cuba-nous-sommes-prets-a-aller-jusqu-au-bout-declare-donald-trump_VN-202612280360.html",
+      "date": "2026-12-28T15:27:03+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/I3NzggmopeInpliMJf_x6u8RuFA=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-Nous-sommes-prets-a-aller-jusqu-au-bout-declare-Donald-Trump-2408012.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Frappes américaines à Cuba: la présidente du Mexique, qui a condamné les frappes, \"devrait se mêler de ses affaires\", affirme Donald Trump",
+      "resume": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump a annoncé ce lundi 28 décembre avoir ordonné \"une frappe de précision\" contre l'île. Le président américain a également promis \"une attaque bien plus puissante et sévère\" si La Havane venait à riposter.",
+      "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-a-cuba-la-presidente-du-mexique-qui-a-condamne-les-frappes-devrait-se-meler-de-ses-affaires-affirme-donald-trump_VN-202612280358.html",
+      "date": "2026-12-28T15:22:17+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/RXXR7nXEM4gV5ycqz6HZA1gU5nA=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-la-presidente-du-Mexique-qui-a-condamne-les-frappes-devrait-se-meler-de-ses-affaires-affirme-Donald-Trump-2408009.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Donald Trump déclare que Cuba est une \"base d'espionnage pour des puissances étrangères\" hostiles aux États-Unis",
+      "resume": "Le président américain qualifie Cuba de \"base d'espionnage\" après les frappes américaines contre une infrastructure miliaire de l'île.",
+      "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/donald-trump-declare-que-cuba-est-une-base-d-espionnage-pour-des-puissances-etrangeres-hostiles-aux-etats-unis_AN-202612280354.html",
+      "date": "2026-12-28T15:17:51+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-HSgVltdkELMFHIbppPzsESFgDk=/0x0:1920x1080/800x0/images/Donald-Trump-lors-d-une-conference-de-presse-a-Mar-a-Lago-le-28-decembre-2026-2407988.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "\"La menace avait évolué\": le président américain assure que Cuba possédait des \"armes très sophistiquées\"",
+      "resume": "Critiquant un \"régime corrompu et violent\" et une \"dictature totalitaire très proche des cotes de la Floride\", Donald Trump pendant sa conférence de presse assure que \"la menace avait évolué\" à Cuba. Il assure que Cuba était en train de \"tester un programme d'armement qui impliquait des drones, des systèmes menaçants et d'attaques sous-marines\", soit des \"armes très sophistiquées\" qui menaçaient les États-Unis.",
+      "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-la-menace-avait-evolue-le-president-americain-assure-que-cuba-possedait-des-armes-tres-sophistiquees_VN-202612280356.html",
+      "date": "2026-12-28T15:16:13+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Fk3UXbu478mVnnvbR5E-AgXgZXA=/0x0:1280x720/800x0/images/La-menace-avait-evolue-le-president-americain-assure-que-Cuba-possedait-des-armes-tres-sophistiquees-2408005.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Frappes américaines sur Cuba: \"Plusieurs types d'avions et d'équipements militaires sont prêts à agir si besoin\", assure l'armée américaine",
+      "resume": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump a annoncé ce lundi 28 décembre avoir ordonné \"une frappe de précision\" contre l'île. Le président américain a également promis \"une attaque bien plus puissante et sévère\" si La Havane venait à riposter.",
+      "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-sur-cuba-plusieurs-types-d-avions-et-d-equipements-militaires-sont-prets-a-agir-si-besoin-assure-l-armee-americaine_VN-202612280355.html",
+      "date": "2026-12-28T15:15:57+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/cJ1mY-OKJBy7fSmJJal4YgHy5bI=/0x0:1280x720/800x0/images/Frappes-americaines-sur-Cuba-Plusieurs-types-d-avions-et-d-equipements-militaires-sont-prets-a-agir-si-besoin-assure-l-armee-americaine-2408004.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Frappes américaines sur Cuba: \"Si des solutions ne sont pas trouvées, Donald Trump finira le travail\", affirme Pete Hegseth, secrétaire à la Défense des États-Unis",
+      "resume": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump a annoncé ce lundi 28 décembre avoir ordonné \"une frappe de précision\" contre l'île. Le président américain a également promis \"une attaque bien plus puissante et sévère\" si La Havane venait à riposter.",
+      "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-sur-cuba-si-des-solutions-ne-sont-pas-trouvees-donald-trump-finira-le-travail-affirme-pete-hegseth-secretaire-a-la-defense-des-etats-unis_VN-202612280353.html",
+      "date": "2026-12-28T15:14:15+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/RLwMyAR8QH9U2YeTUDTeYSpf9vQ=/0x0:1280x720/800x0/images/Frappes-americaines-sur-Cuba-Si-des-solutions-ne-sont-pas-trouvees-Donald-Trump-finira-le-travail-affirme-Pete-Hegseth-secretaire-a-la-Defense-des-Etats-Unis-2408002.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Frappes américaines sur Cuba: Donald Trump se félicite d'avoir mené \"des attaques de précision\"",
+      "resume": "Lors d'une conférence de presse donnée depuis sa résidence de Mar-a-Lago, à Palm Beach, en Floride, Donald Trump s'est félicité \"des attaques de précision contre le régime communiste de Cuba.\" \"Ces frappes ont été un succès total, une performance de haute voltige, notre armée est sans équivalent dans le monde\", ajoute le président américain.",
+      "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-sur-cuba-donald-trump-se-felicite-d-avoir-mene-des-attaques-de-precision_VN-202612280352.html",
+      "date": "2026-12-28T15:12:05+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/qHIZ2JERN274GoRMCZ-k7Y46XOs=/0x0:1280x720/800x0/images/Frappes-americaines-sur-Cuba-Donald-Trump-se-felicite-d-avoir-mene-des-attaques-de-precision-2408001.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Frappes américaines sur Cuba: Donald Trump affirme que Marco Rubio a \"parlé aux dirigeants cubains hier soir\"",
+      "resume": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump a annoncé ce lundi 28 décembre avoir ordonné \"une frappe de précision\" contre l'île. Le président américain a également promis \"une attaque bien plus puissante et sévère\" si La Havane venait à riposter.",
+      "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-sur-cuba-donald-trump-affirme-que-marco-rubio-a-parle-aux-dirigeants-cubains-hier-soir_VN-202612280350.html",
+      "date": "2026-12-28T15:07:16+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/hBdaHUfrs4gshGh3_O83Fd8f938=/0x0:1280x720/800x0/images/Frappes-americaines-sur-Cuba-Donald-Trump-affirme-que-Marco-Rubio-a-parle-aux-dirigeants-cubains-hier-soir-2407999.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Frappes américaines sur Cuba: Marco Rubio, secrétaire d'État des États-Unis, assure \"qu'il fallait répondre à la menace\"",
+      "resume": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump a annoncé ce lundi 28 décembre avoir ordonné \"une frappe de précision\" contre l'île. Le président américain a également promis \"une attaque bien plus puissante et sévère\" si La Havane venait à riposter.",
+      "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-sur-cuba-marco-rubio-secretaire-d-etat-des-etats-unis-assure-qu-il-fallait-repondre-a-la-menace_VN-202612280351.html",
+      "date": "2026-12-28T15:07:16+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/AYNGufatVRlpSKFbBkKDlfnlKOM=/0x0:1280x720/800x0/images/Frappes-americaines-sur-Cuba-Marco-Rubio-secretaire-d-Etat-des-Etats-Unis-assure-qu-il-fallait-repondre-a-la-menace-2408000.jpg"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Frappes américaines sur Cuba: \"Cette opération a détruit toutes nos cibles\", affirme Donald Trump",
+      "resume": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump a annoncé ce lundi 28 décembre avoir ordonné \"une frappe de précision\" contre l'île. Le président américain a également promis \"une attaque bien plus puissante et sévère\" si La Havane venait à riposter.",
+      "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-sur-cuba-cette-operation-a-detruit-toutes-nos-cibles-affirme-donald-trump_VN-202612280349.html",
+      "date": "2026-12-28T15:01:34+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/i1kY-r2E6xySkhGTIj9K9-GrHpY=/0x0:1280x720/800x0/images/Frappes-americaines-sur-Cuba-Cette-operation-a-detruit-toutes-nos-cibles-affirme-Donald-Trump-2407997.jpg"
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "« Ces armes pouvaient nous atteindre » : pour justifier les frappes américaines à Cuba, Donald Trump assure que l’île menaçait les États-Unis",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/etats-unis/ces-armes-pouvaient-nous-atteindre-pour-justifier-les-frappes-americaines-a-cuba-donald-trump-assure-que-lile-menacait-les-etats-unis-28-12-2026-HBLS6JT7FNGSBFJ33C7J6OCCSY.php",
+      "date": "2026-12-28T16:51:28.465508+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "Frappes américaines à Cuba : Donald Trump a-t-il le droit de lancer des guerres tout seul ?",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/cuba/frappes-americaines-a-cuba-donald-trump-a-t-il-le-droit-de-lancer-des-guerres-tout-seul-28-12-2026-F26VE5ISEVBWLOWKUF3MIK2NXY.php",
+      "date": "2026-12-28T16:51:28.465532+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "Après les frappes contre Cuba, la gauche appelle à des rassemblements de soutien ce lundi soir, notamment à Paris",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/politique/apres-les-frappes-contre-cuba-lfi-appelle-a-des-rassemblements-de-soutien-ce-lundi-soir-notamment-a-paris-28-12-2026-DYNM7QBZQ5BIJDXWDGXPBWSELI.php",
+      "date": "2026-12-28T16:51:28.465713+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "Cuba : Emmanuel Macron déplore une action américaine « menée en violation du droit international », les condamnations internationales se multiplient",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/cuba-emmanuel-macron-deplore-une-action-americaine-menee-en-violation-du-droit-international-les-condamnations-internationales-se-multiplient-28-12-2026-PEKX7GUFIVEUVLKWGRXV2XSA5I.php",
+      "date": "2026-12-28T16:51:28.466213+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "« C’est sa dernière fenêtre d’opportunité » : que cherche vraiment Donald Trump en bombardant Cuba ?",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/cuba/cest-sa-derniere-fenetre-dopportunite-que-cherche-vraiment-donald-trump-en-bombardant-cuba-28-12-2026-VKIT42IOQZCNLPCHYZQKFYVNMY.php",
+      "date": "2026-12-28T16:51:28.466280+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "« Une certaine alchimie entre nous » : Vladimir Poutine fait l’éloge de Donald Trump et affirme avoir confiance en lui",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/ukraine/une-certaine-alchimie-entre-nous-vladimir-poutine-fait-leloge-de-donald-trump-et-affirme-avoir-confiance-en-lui-28-12-2026-U3GTOSFFJNFYFAGWEHHD7GK7TI.php",
+      "date": "2026-12-28T16:51:28.466339+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "Frappes américaines sur Cuba : quelle est cette base navale de La Havane visée par les États-Unis ?",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/cuba/frappes-americaines-sur-cuba-quelle-est-cette-base-navale-de-la-havane-visee-par-les-etats-unis-28-12-2026-I64PXO5N75FX7KHCKODOFRH7BA.php",
+      "date": "2026-12-28T16:51:28.466482+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "Frappes américaines sur Cuba : baie des cochons, crise des missiles… entre Washington et La Havane, 70 ans de relations sous tension",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/cuba/frappes-americaines-sur-cuba-baie-des-cochons-crise-des-missiles-entre-washington-et-la-havane-70-ans-de-relations-sous-tension-28-12-2026-WUPYGOQTWVBT7F2FMKCJQ7VPG4.php",
+      "date": "2026-12-28T16:51:28.466720+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "Frappes américaines à Cuba, recherches après la disparition de Joy, paracétamol français : les infos à retenir ce midi",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/societe/frappes-americaines-a-cuba-recherches-apres-la-disparition-de-joy-paracetamol-francais-les-infos-a-retenir-ce-midi-28-12-2026-CD5HEJZOVVBUDDJG442HZXNYG4.php",
+      "date": "2026-12-28T16:51:28.466744+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "Frappes sur le port de La Havane, 32 missiles, riposte… Ce que l’on sait des frappes américaines sur Cuba ce lundi",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/cuba/frappes-sur-le-port-de-la-havane-32-missiles-riposte-ce-que-lon-sait-des-frappes-americaines-sur-cuba-ce-lundi-28-12-2026-PCA5BEA4RNCHBFNCPCSNE7J5PQ.php",
+      "date": "2026-12-28T16:51:28.466887+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "Expulsée des États-Unis en Centrafrique, une femme trans contrainte de détransitionner « pour une question de sécurité »",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/expulsee-des-etats-unis-en-centrafrique-une-femme-trans-contrainte-de-detransitionner-pour-une-question-de-securite-28-12-2026-NBFJGYRJGFCBXJC7WOZOB3L5UE.php",
+      "date": "2026-12-28T16:51:28.467128+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "DIRECT. Cuba frappé par les États-Unis : Trump dit que Rubio va mener des discussions avec des dirigeants cubains « aujourd’hui et demain »",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/direct-frappe-americaine-a-cuba-trump-menace-lile-dune-attaque-bien-plus-puissante-en-cas-de-riposte-28-12-2026-3DTHKD52JZGETL3S57VM3NYMQY.php",
+      "date": "2026-12-28T16:51:28.467294+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "Cuba : Donald Trump annonce que les États-Unis « ont lancé une frappe de précision » et détruit une installation militaire à La Havane",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/etats-unis/cuba-donald-trump-annonce-que-les-etats-unis-ont-lance-une-frappe-de-precision-et-detruit-une-installation-militaire-a-la-havane-28-12-2026-OQXKPEIW65F4FLKQEUET2NPKAI.php",
+      "date": "2026-12-28T16:51:28.467344+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "Vers une incursion américaine à Cuba ? La Havane souligne son « droit légitime » à se défendre et dément menacer Washington",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/etats-unis/vers-une-incursion-americaine-a-cuba-la-havane-souligne-son-droit-legitime-a-se-defendre-et-dement-menacer-washington-28-12-2026-23JHIGOYHZHPBDXA63WDGLLNCQ.php",
+      "date": "2026-12-28T16:51:28.467529+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "« Pourquoi se préparent-ils à une apocalypse ? » : la construction d’un abri sous la maison de Sam Altman crée le trouble aux États-Unis",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/etats-unis/pourquoi-se-preparent-ils-a-une-apocalypse-la-construction-dun-abri-sous-la-maison-de-sam-altman-cree-le-trouble-aux-etats-unis-28-12-2026-NMF2MDY6DVCOZNAZOTYORDMC5U.php",
+      "date": "2026-12-28T16:51:28.467678+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Ouest-France",
+      "titre": "Les États-Unis autorisent des essais cliniques pour déterminer si l’eau de javel peut guérir des malades du cancer",
+      "resume": "Un essai clinique polémique a été approuvé en novembre dernier par les autorités sanitaires américaines. Une centaine de patients atteints d’un cancer vont recevoir des injections de dioxyde de chlore alors que les bienfaits thérapeutiques de ce produit chimique n’ont jamais été prouvés.",
+      "lien": "https://www.ouest-france.fr/sante/les-etats-unis-autorisent-des-essais-cliniques-pour-determiner-si-leau-de-javel-peut-guerir-des-malades-du-cancer-55e44030-02d7-11f2-b7d9-eb0434d0b818?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "date": "2026-12-28T16:42:42+00:00",
+      "groupe": "Ouest-France",
+      "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOWQ0OTQ0ZDlmOWFmZGQ4NDdiZTBjN2RlNWM5NmZjNmY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=60b5f233ddf14ef6c97d8510c47f7fa92012b0b42fc7346e04e56db823c4d10b"
+     },
+     {
+      "source": "actu.fr",
+      "titre": "Le \"changement\" politique \"doit commencer\" à Cuba : Donald Trump menace La Havane d'aller \"jusqu'au bout\"",
+      "resume": "Donald Trump a donné une conférence de presse lundi 28 décembre 2026 à Mar-a-Lago en Floride après les frappes qui ont touché La Havane.",
+      "lien": "https://actu.fr/monde/le-changement-politique-doit-commencer-a-cuba-donald-trump-menace-la-havane-d-aller-jusqu-au-bout_65226975.html",
+      "date": "2026-12-28T16:36:28+00:00",
+      "groupe": "Ouest-France",
+      "image": "https://static.actu.fr/uploads/2026/12/newsmlafp-com-20261228t152900zdoc-e3jd9mu-1024x557.jpg"
+     },
+     {
+      "source": "Nice-Matin",
+      "titre": "Les frappes de Trump sur Cuba largement condamnées à travers le monde",
+      "resume": "La communauté internationale a largement condamné lundi les frappes menées par l’armée américaine contre La Havane.",
+      "lien": "https://www.nicematin.com/societe/politique/les-frappes-de-trump-sur-cuba-largement-condamnees-a-travers-le-monde-10783236",
+      "date": "2026-12-28T16:13:09+00:00",
+      "groupe": "Nice-Matin",
+      "image": "https://assets.nicematin.com/articles/10/78/32/36/OG-10783236-1200-800-1b0b723_ftp-1-gb9u0ihrgjgp-afp-e3jg67l.jpg"
+     },
+     {
+      "source": "Nice-Matin",
+      "titre": "Cuba rompt ses relations diplomatiques avec les États-Unis après les frappes américaines sur La Havane",
+      "resume": "Le ministre cubain des Affaires étrangères, Bruno Rodriguez, a annoncé cette rupture ce lundi 28 décembre 2026 lors d’une conférence de presse à La Havane.",
+      "lien": "https://www.nicematin.com/societe/cuba-rompt-ses-relations-diplomatiques-avec-les-etats-unis-apres-les-frappes-americaines-sur-la-havane-10783221",
+      "date": "2026-12-28T14:57:04+00:00",
+      "groupe": "Nice-Matin",
+      "image": "https://assets.nicematin.com/articles/10/78/32/21/OG-10783221-1200-800-089227b_ftp-1-krzxw936kk6a-afp-e3j64wj.jpg"
+     },
+     {
+      "source": "Nice-Matin",
+      "titre": "De l’Iran au Venezuela en passant par Cuba, les neuf théâtres d’interventions militaires de Donald Trump depuis janvier 2025",
+      "resume": "Après la frappe contre une installation militaire à Cuba, annoncée ce lundi 28 décembre 2026, retour sur les opérations ordonnées par le président américain depuis son retour à la Maison Blanche.",
+      "lien": "https://www.nicematin.com/societe/conflits/de-l-iran-au-venezuela-en-passant-par-cuba-les-neuf-theatres-d-interventions-militaires-de-donald-trump-depuis-janvier-2025-10783212",
+      "date": "2026-12-28T14:33:03+00:00",
+      "groupe": "Nice-Matin",
+      "image": "https://assets.nicematin.com/articles/10/78/32/12/OG-10783212-1200-800-67e926b_ftp-1-0s0sgf5wzvxj-2311580215.jpg"
+     },
+     {
+      "source": "Nice-Matin",
+      "titre": "« Une violation du droit international » : La Havane promet de répondre à toute nouvelle attaque, Emmanuel Macron appelle à la retenue... Le point sur la situation à Cuba après les bombardements américains",
+      "resume": "Un blessé selon La Havane, 32 bombes guidées larguées selon Donald Trump, un ciel fermé aux compagnies américaines et européennes : quelques heures après les frappes américaines sur le port de la capitale cubaine, le point sur la situation ce lundi 28 décembre à la mi-journée.",
+      "lien": "https://www.nicematin.com/societe/une-violation-du-droit-international-la-havane-promet-de-repondre-a-toute-nouvelle-attaque-emmanuel-macron-appelle-a-la-retenue-le-point-sur-la-situation-a-cuba-apres-les-bombardements-americains-10783205",
+      "date": "2026-12-28T13:49:52+00:00",
+      "groupe": "Nice-Matin",
+      "image": "https://assets.nicematin.com/articles/10/78/32/05/OG-10783205-1200-800-d17d851_ftp-1-ed8uniqtw9v2-afp-e3hz8zq.jpg"
+     },
+     {
+      "source": "Nice-Matin",
+      "titre": "Disparition de Joy Valentin, 15 ans en Meurthe-et-Moselle: un corps retrouvé ce lundi durant les recherches de la gendarmerie",
+      "resume": "Ce lundi 28 décembre, alors que les recherches pour retrouver Joy, 15 ans, se poursuivaient dans la matinée, un corps a été retrouvé.",
+      "lien": "https://www.nicematin.com/faits-divers/disparition-de-joy-valentin-15-ans-en-meurthe-et-moselle-un-corps-retrouve-ce-lundi-durant-les-recherches-de-la-gendarmerie-10783184",
+      "date": "2026-12-28T11:43:48+00:00",
+      "groupe": "Nice-Matin",
+      "image": "https://assets.nicematin.com/articles/10/78/31/84/OG-10783184-1200-800-58fb290_ftp-1-rm3atdwxwxew-afp-e3hg2r7.jpg"
+     },
+     {
+      "source": "Nice-Matin",
+      "titre": "Frappes américaines sur Cuba : les avions américains et européens interdits de survol de l’île, une compagnie espagnole maintient ses vols",
+      "resume": "L’armée américaine a frappé lundi matin des installations militaires et navales à La Havane, l’administration de Donald Trump accusant Cuba d’y assembler et tester « divers drones d’attaque ». Dans le monde, les compagnies aériennes doivent s’adapter.",
+      "lien": "https://www.nicematin.com/societe/conflits/frappes-americaines-sur-cuba-les-avions-americains-et-europeens-interdits-de-survol-de-l-ile-une-compagnie-espagnole-maintient-ses-vols-10783181",
+      "date": "2026-12-28T11:34:59+00:00",
+      "groupe": "Nice-Matin",
+      "image": "https://assets.nicematin.com/articles/10/78/31/81/OG-10783181-1200-800-e7d7455_upload-from-url-1-f66mvj6hqapv-000-1lz4no.jpg"
+     },
+     {
+      "source": "Nice-Matin",
+      "titre": "De Jean-Luc Mélenchon à Marine Le Pen, des candidats à la présidentielle condamnent la frappe américaine sur Cuba et appellent la France à réagir",
+      "resume": "De nombreux candidats à la présidentielle, de la gauche à l’extrême droite, ont appelé ce lundi 28 décembre le gouvernement à condamner l’attaque américaine à Cuba. Ils demandent aussi à la France d’agir au niveau européen ou à l’ONU.",
+      "lien": "https://www.nicematin.com/societe/politique/de-jean-luc-melenchon-a-marine-le-pen-des-candidats-a-la-presidentielle-condamnent-la-frappe-americaine-sur-cuba-et-appellent-la-france-a-reagir-10783170",
+      "date": "2026-12-28T11:10:00+00:00",
+      "groupe": "Nice-Matin",
+      "image": "https://assets.nicematin.com/articles/10/78/31/70/OG-10783170-1200-800-c4f51be_ftp-1-wsvswrtpalof-afp-e3hk4t8.jpg"
+     },
+     {
+      "source": "Nice-Matin",
+      "titre": "« Cuba doit vivre libre » : le PCF des Alpes-Maritimes appelle à un rassemblement de solidarité ce mardi 29 décembre à 18 heures, place Garibaldi à Nice",
+      "resume": "La fédération du Parti communiste français des Alpes-Maritimes appelle à un rassemblement de solidarité avec le peuple cubain, ce mardi 29 décembre à 18 heures, place Garibaldi à Nice. Elle demande au gouvernement français de condamner toute menace d’intervention militaire.",
+      "lien": "https://www.nicematin.com/societe/conflits/cuba-doit-vivre-libre-le-pcf-des-alpes-maritimes-appelle-a-un-rassemblement-de-solidarite-ce-mardi-29-decembre-a-18-heures-place-garibaldi-a-nice-10783168",
+      "date": "2026-12-28T10:44:03+00:00",
+      "groupe": "Nice-Matin",
+      "image": "https://assets.nicematin.com/articles/10/78/31/68/OG-10783168-1200-800-aab57ff_ftp-1-j8k1tac01jrp-afp-e3hg7wg.jpg"
+     },
+     {
+      "source": "Nice-Matin",
+      "titre": "« Nous vaincrons » : La Havane répond à Donald Trump après la frappe menée par des F-35 américains sur son port, le Kremlin dénonce une « agression flagrante »",
+      "resume": "Les États-Unis ont frappé lundi 28 décembre des installations militaires du port de La Havane, à Cuba. Donald Trump affirme avoir visé un programme de drones et menace l’île en cas de riposte, tout en assurant ne pas prévoir d’autres frappes. Le Kremlin condamne.",
+      "lien": "https://www.nicematin.com/societe/conflits/nous-vaincrons-la-havane-repond-a-donald-trump-apres-la-frappe-menee-par-des-f-35-americains-sur-son-port-le-kremlin-denonce-une-agression-flagrante-10783157",
+      "date": "2026-12-28T10:03:06+00:00",
+      "groupe": "Nice-Matin",
+      "image": "https://assets.nicematin.com/articles/10/78/31/57/OG-10783157-1200-800-d67d6a9_ftp-1-fl8vyrjuu3lp-afp-e3he8cq.jpg"
+     },
+     {
+      "source": "Nice-Matin",
+      "titre": "Disparition de Joy Valentin, 15 ans : les plongeurs de la gendarmerie de retour au canal de Bauzemont, où environ 4 kilomètres sont vidés entre deux écluses",
+      "resume": "Des plongeurs de la gendarmerie sont arrivés ce lundi matin au bord du canal de la Marne au Rhin, à Bauzemont, près de Nancy. Ils recherchent Joy Valentin, 15 ans, disparue dans la nuit du 23 au 24 décembre. L’opération pourrait durer plusieurs jours.",
+      "lien": "https://www.nicematin.com/faits-divers/disparition-de-joy-valentin-15-ans-les-plongeurs-de-la-gendarmerie-de-retour-au-canal-de-bauzemont-ou-environ-4-kilometres-sont-vides-entre-deux-ecluses-10783151",
+      "date": "2026-12-28T09:36:10+00:00",
+      "groupe": "Nice-Matin",
+      "image": "https://assets.nicematin.com/articles/10/78/31/51/OG-10783151-1200-800-14059c7_ftp-1-g4feez8exzkx-afp-e3h92fc.jpg"
+     },
+     {
+      "source": "Nice-Matin",
+      "titre": "Nouvel An : voici les feux d’artifice et spectacle de drones prévus dans les Alpes-Maritimes, le Var et à Monaco pour le réveillon du 31 décembre 2026",
+      "resume": "À l’occasion du passage à la nouvelle année, quelque 23 feux d’artifice et un spectacle de drones sont, à ce jour, prévus entre le 30 décembre 2026 et le 3 janvier 2027 dans les départements des Alpes-Maritimes, du Var et à Monaco.",
+      "lien": "https://www.nicematin.com/loisirs/nouvel-an-voici-les-feux-d-artifice-et-spectacle-de-drones-prevus-dans-les-alpes-maritimes-le-var-et-a-monaco-pour-le-reveillon-du-31-decembre-2026-10783137",
+      "date": "2026-12-28T09:28:32+00:00",
+      "groupe": "Nice-Matin",
+      "image": "https://assets.nicematin.com/articles/10/78/31/37/OG-10783137-1200-800-fad0b43_upload-1-xup8ebbjibgw-maxmatinnews495370-1.jpg"
+     },
+     {
+      "source": "Sud Ouest",
+      "titre": "Frappe américaine contre Cuba : de nombreux pays condamnent l’attaque de Donald Trump sur La Havane",
+      "resume": "De nombreuses capitales à travers le monde dénoncent une grave violation du droit international après les frappes de l’armée américaine sur La Havane. En revanche, la Colombie et l’Argentine soutiennent",
+      "lien": "https://www.sudouest.fr/international/frappe-americaine-contre-cuba-de-nombreux-pays-condamnent-l-attaque-de-donald-trump-sur-la-havane-32048653.php",
+      "date": "2026-12-28T14:46:09+00:00",
+      "groupe": "Sud Ouest",
+      "image": "https://media.sudouest.fr/32048653/1200x-1/20261228150105-68834412.jpg"
+     },
+     {
+      "source": "Sud Ouest",
+      "titre": "DECRYPTAGE. Frappes américaines sur Cuba : « Le régime cubain ne représente pas une menace au sens militaire »",
+      "resume": "Ces dernières heures, avec leurs avions furtifs F-35, les États-Unis ont bombardé un site militaire et le chantier naval du port de La Havane à Cuba. Décryptage de cette opération avec le général Jean-Marc",
+      "lien": "https://www.sudouest.fr/international/etats-unis/decryptage-frappes-americaines-sur-cuba-le-regime-cubain-ne-represente-pas-une-menace-au-sens-militaire-32048179.php",
+      "date": "2026-12-28T13:18:14+00:00",
+      "groupe": "Sud Ouest",
+      "image": "https://media.sudouest.fr/32048179/1200x-1/f2.jpg"
+     },
+     {
+      "source": "La Dépêche",
+      "titre": "DIRECT. Les États-Unis frappent Cuba : \"C'est un succès total\", se félicite Donald Trump, qui menace d'une nouvelle attaque \"dévastatrice\" en cas de riposte de La Havane",
+      "resume": "Retrouvez dans ce live du lundi 28 décembre 2026 les actualités concernant la situation de crise à Cuba.",
+      "lien": "https://www.ladepeche.fr/2026/12/28/direct-les-etats-unis-lancent-une-frappe-de-precision-contre-cuba-annonce-trump-13722386.php",
+      "date": "2026-12-28T16:23:49+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.ladepeche.fr/api/v1/images/view/6b3210d3f2bdea61710e6b83/standard/image.png?v=1"
+     },
+     {
+      "source": "La Dépêche",
+      "titre": "Disparition de Joy Valentin, 15 ans, en Meurthe-et-Moselle : le corps retrouvé ce lundi matin est \"à 99%\" celui de l'adolescente, la thèse de l'accident reste la \"plus vraisemblable\"",
+      "resume": "Le corps d'une adolescente a été découvert près du canal de la Marne au Rhin, dans le cadre des recherches pour retrouver Joy Valentin, 15 ans, disparue la veille de Noël à Bauzemont, près de Nancy. Des objets lui...",
+      "lien": "https://www.ladepeche.fr/2026/12/28/disparition-de-joy-valentin-15-ans-en-meurthe-et-moselle-un-corps-decouvert-dans-le-canal-dont-un-troncon-etait-en-train-detre-vide-13722609.php",
+      "date": "2026-12-28T14:14:45+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.ladepeche.fr/api/v1/images/view/6b324d7299c09a34a10e7440/standard/image.jpg?v=1"
+     },
+     {
+      "source": "La Dépêche",
+      "titre": "Frappes américaines sur Cuba : inflation record, prix alimentaires en hausse de 50 % et carburant introuvable... Comment les habitants de l'île doivent rogner sur tout",
+      "resume": "Alors que des frappes américaines ont touché le port de La Havane, le régime de Miguel Díaz-Canel subit en parallèle une crise sévère, marquée par une récession de 12 % en 2026, plus de 34 % d’inflation et 7 % de...",
+      "lien": "https://www.ladepeche.fr/2026/12/28/frappes-americaines-sur-cuba-inflation-record-prix-alimentaires-en-hausse-de-50-et-carburant-introuvable-comment-les-habitants-de-lile-doivent-rogner-13722547.php",
+      "date": "2026-12-28T14:48:44+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.ladepeche.fr/api/v1/images/view/6b326215163a5000e70c6c29/standard/image.jpg?v=1"
+     },
+     {
+      "source": "La Dépêche",
+      "titre": "Frappe américaines sur Cuba : \"Stop à la folie meurtrière de Trump\" Les candidats à la présidentielle dénoncent unanimement l'attaque",
+      "resume": "Après les frappes américaines à La Havane, plusieurs candidats à l'élection présidentielle ont appelé lundi la France à condamner l'opération militaire. Tous dénoncent une violation du droit international et demandent...",
+      "lien": "https://www.ladepeche.fr/2026/12/28/frappe-americaines-sur-cuba-stop-a-la-folie-meurtriere-de-trump-les-candidats-a-la-presidentielle-denoncent-unanimement-lattaque-13722595.php",
+      "date": "2026-12-28T12:57:35+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.ladepeche.fr/api/v1/images/view/6b325c6cf3e278f3120ceb4e/standard/image.jpg?v=1"
+     },
+     {
+      "source": "La Dépêche",
+      "titre": "Comment les enquêteurs ont pu démanteler un réseau international de vols de GPS entre la France, la Lituanie et les États-Unis",
+      "resume": "Démontables en quelques secondes et revendues plusieurs milliers d'euros, les antennes GPS des tracteurs sont devenues une cible de choix pour les voleurs. Dans le Sud-Ouest, une vague de cambriolages a conduit les...",
+      "lien": "https://www.ladepeche.fr/2026/12/28/comment-les-enqueteurs-ont-pu-demanteler-un-reseau-international-de-vols-de-gps-entre-la-france-la-lituanie-et-les-etats-unis-13684978.php",
+      "date": "2026-12-28T05:21:02+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.ladepeche.fr/api/v1/images/view/6b119cdd1639ffab81050792/standard/image.webp?v=1"
+     },
+     {
+      "source": "La Dépêche",
+      "titre": "Vers une intervention militaire des États-Unis à Cuba ? Après les propos de Donald Trump évoquant une \"occasion de libérer\" l'île, La Havane revendique son \"droit légitime\" à se défendre",
+      "resume": "Après les propos de Donald Trump sur une \"libération\" de Cuba, La Havane a revendiqué dimanche 27 décembre son \"droit légitime\" à se défendre face à une éventuelle intervention militaire américaine, jugeant n'avoir...",
+      "lien": "https://www.ladepeche.fr/2026/12/28/vers-une-intervention-militaire-des-etats-unis-a-cuba-apres-les-propos-de-donald-trump-evoquant-une-occasion-de-liberer-lile-la-havane-revendique-son-13722357.php",
+      "date": "2026-12-28T06:43:16+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.ladepeche.fr/api/v1/images/view/6b32022501dd1c2e8a0e1db0/standard/image.jpg?v=4"
+     },
+     {
+      "source": "La Dépêche",
+      "titre": "REPLAY. Présidentielle 2027 : Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Vladimir Poutine",
+      "resume": "Retrouvez les échos de la campagne de la présidentielle 2027, pour la journée du dimanche 27 décembre 2026 sur ladepeche.fr.",
+      "lien": "https://www.ladepeche.fr/2026/12/27/direct-presidentielle-2027-teddy-riner-defend-la-legitimite-de-sa-candidature-au-cours-dun-premier-meeting-de-campagne-en-guadeloupe-13720915.php",
+      "date": "2026-12-27T21:31:57+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.ladepeche.fr/api/v1/images/view/6b3160c20064fcb8df0d2303/standard/image.jpg?v=1"
+     },
+     {
+      "source": "Midi Libre",
+      "titre": "Frappes américaines à Cuba : \"Ça ne fait pas rêver\", \"270 euros sur un site chinois\"… les drones détruits représentaient-ils vraiment une menace ?",
+      "resume": "Les États-Unis ont frappé ce lundi le port militaire de La Havane, à Cuba. Donald Trump invoque la menace d’armes sophistiquées, mais Xavier Tytelman, spécialiste défense, estime que les drones montrés ne représentent...",
+      "lien": "https://www.midilibre.fr/2026/12/28/frappes-americaines-a-cuba-ca-ne-fait-pas-rever-270-euros-sur-un-site-chinois-les-drones-detruits-representaient-ils-vraiment-une-menace-13722891.php",
+      "date": "2026-12-28T16:34:21+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.midilibre.fr/api/v1/images/view/6b328daf315ab455cb07ae12/standard/image.jpg?v=1"
+     },
+     {
+      "source": "Midi Libre",
+      "titre": "Disparition de Joy, 15 ans : le corps retrouvé est \"à 99 %\" celui de l’adolescente, la piste accidentelle toujours privilégiée",
+      "resume": "Le corps retrouvé près du canal de la Marne au Rhin est \"à 99 %\" celui de Joy Valentin, 15 ans, disparue la veille de Noël à Bauzemont, près de Nancy, a annoncé le procureur adjoint ce lundi 28 décembre 2026. Les...",
+      "lien": "https://www.midilibre.fr/2026/12/28/disparition-de-joy-15-ans-un-corps-a-ete-retrouve-lors-des-recherches-pres-de-nancy-des-analyses-doivent-encore-etre-effectuees-13722601.php",
+      "date": "2026-12-28T14:12:22+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.midilibre.fr/api/v1/images/view/6b324c0ed50d779fab028c0d/standard/image.png?v=1"
+     },
+     {
+      "source": "Midi Libre",
+      "titre": "Le corps flottait à la surface d’un lac d’Occitanie : une femme retrouvée morte dans l’étendue d’eau, son identité reste inconnue",
+      "resume": "Les pompiers des Hautes-Pyrénées ont repêché, lundi 28 décembre 2026, le corps d’une femme au lac de Bours-Bazet, près de Tarbes. En arrêt cardio-respiratoire, elle n’a pu être réanimée. Son identité reste inconnue....",
+      "lien": "https://www.midilibre.fr/2026/12/28/le-corps-flottait-a-la-surface-dun-lac-doccitanie-une-femme-retrouvee-morte-dans-letendue-deau-son-identite-reste-inconnue-13722698.php",
+      "date": "2026-12-28T14:30:03+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.midilibre.fr/api/v1/images/view/6b326f03a08aa455170c802d/standard/image.png?v=1"
+     },
+     {
+      "source": "Midi Libre",
+      "titre": "APPEL A TÉMOIGNAGES Frappes américaines à Cuba : vous êtes originaire d’Occitanie et vivez sur l’île ? Contactez-nous",
+      "resume": "Les États-Unis ont frappé des installations militaires à La Havane ce lundi 28 décembre. Une nouvelle escalade dans les tensions entre Washington et Cuba. Vous êtes originaire d’Occitanie et vivez sur l’île ? Midi...",
+      "lien": "https://www.midilibre.fr/2026/12/28/appel-a-temoignages-frappes-americaines-a-cuba-vous-etes-originaire-doccitanie-et-vivez-sur-lile-contactez-nous-13722555.php",
+      "date": "2026-12-28T10:48:09+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.midilibre.fr/api/v1/images/view/6b323e35ae7c14611101dede/standard/image.jpg?v=1"
+     },
+     {
+      "source": "Midi Libre",
+      "titre": "Menaces de guerre contre Cuba : les États-Unis ont lancé une frappe \"de précision\" sur La Havane",
+      "resume": "Les États-Unis ont lancé une frappe \"de précision\" contre Cuba, a annoncé, ce lundi 28 décembre au matin, le président américain Donald Trump. L’attaque a été menée par des avions de chasse F-35.",
+      "lien": "https://www.midilibre.fr/2026/12/28/menaces-de-guerre-contre-cuba-les-etats-unis-ont-lance-une-frappe-de-precision-sur-la-havane-13722384.php",
+      "date": "2026-12-28T12:51:43+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.midilibre.fr/api/v1/images/view/6b320e441d508ec6110c319c/standard/image.jpg?v=1"
+     },
+     {
+      "source": "Midi Libre",
+      "titre": "Disparition de Joy, 15 ans : \"Quand elle sortait, on était toujours au courant\"… Pourquoi son père est persuadé que \"ce n’est pas une fugue\" ?",
+      "resume": "Le père de l’adolescente avoue son incompréhension face au départ en pleine nuit de sa fille, la veille de Noël. La trottinette et le téléphone de la jeune fille ont été découverts dans un canal.",
+      "lien": "https://www.midilibre.fr/2026/12/28/disparition-de-joy-15-ans-quand-elle-sortait-on-etait-toujours-au-courant-pourquoi-son-pere-est-persuade-que-ce-nest-pas-une-fugue-13721926.php",
+      "date": "2026-12-28T05:31:03+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.midilibre.fr/api/v1/images/view/6b3176c0444c271c3e0e0bc0/standard/image.png?v=1"
+     },
+     {
+      "source": "Midi Libre",
+      "titre": "Menaces de guerre contre Cuba : La Havane revendique son \"droit légitime\" à se défendre face aux États-Unis",
+      "resume": "Cuba a revendiqué dimanche son droit à se défendre face à une éventuelle intervention américaine, tout en niant menacer Washington. Au moins 22 avions ravitailleurs américains sont arrivés ces derniers jours en...",
+      "lien": "https://www.midilibre.fr/2026/12/28/menaces-de-guerre-contre-cuba-la-havane-revendique-son-droit-legitime-a-se-defendre-face-aux-etats-unis-13722364.php",
+      "date": "2026-12-28T06:48:08+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.midilibre.fr/api/v1/images/view/6b3204b15d45482da40367fa/standard/image.jpg?v=1"
+     },
+     {
+      "source": "Midi Libre",
+      "titre": "Frappes américaines à Cuba : Donald Trump avait juré \"d’arrêter les guerres\"… Retour sur cette promesse après deux ans de mandat",
+      "resume": "Depuis son retour à la Maison Blanche, Donald Trump a engagé les États-Unis dans neuf interventions militaires, dont des frappes récentes à Cuba le 28 décembre 2026. Des actions, allant de l’Iran au Venezuela, qui...",
+      "lien": "https://www.midilibre.fr/2026/12/28/frappes-americaines-a-cuba-donald-trump-avait-jure-darreter-les-guerres-retour-sur-cette-promesse-apres-deux-ans-de-mandat-13722841.php",
+      "date": "2026-12-28T15:20:00+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.midilibre.fr/api/v1/images/view/6b327cd925e18ba93804d784/standard/image.jpg?v=1"
+     },
+     {
+      "source": "Le Progrès",
+      "titre": "Cuba. « L’impression que le monde allait s’écrouler » : à La Havane, la sidération des habitants au lendemain des frappes",
+      "resume": "Les frappes américaines sur Cuba dans la nuit de dimanche à lundi ont conduit à la stupéfaction des Cubains vivant à La Havane. Témoignages.",
+      "lien": "https://www.leprogres.fr/defense-guerre-conflit/2026/12/28/l-impression-que-le-monde-allait-s-ecrouler-a-la-havane-la-sideration-des-habitants-au-lendemain-des-frappes",
+      "date": "2026-12-28T16:27:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     },
+     {
+      "source": "Le Progrès",
+      "titre": "Conflit. Frappes américaines sur Cuba : des discussions auront lieu avec les dirigeants cubains « aujourd'hui et demain », affirme Trump",
+      "resume": "Les États-Unis ont lancé une frappe « de précision » contre Cuba, a annoncé Donald Trump dans une publication sur son réseau social Truth Social, ce lundi. Suivez notre direct.",
+      "lien": "https://www.leprogres.fr/defense-guerre-conflit/2026/12/28/apres-plusieurs-jours-de-menaces-donald-trump-annonce-une-frappe-americaine-sur-le-port-de-la-havane",
+      "date": "2026-12-28T16:43:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     },
+     {
+      "source": "Le Progrès",
+      "titre": "Cuba. « Roue libre », « ambitions expansionnistes » : comment la classe politique française réagit aux frappes américaines",
+      "resume": "« Roue libre », « ambitions expansionnistes » : comment la classe politique française réagit aux frappes américaines",
+      "lien": "https://www.leprogres.fr/defense-guerre-conflit/2026/12/28/roue-libre-ambitions-expansionnistes-comment-la-classe-politique-francaise-reagit-aux-frappes-americaines",
+      "date": "2026-12-28T16:10:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     },
+     {
+      "source": "Le Progrès",
+      "titre": "Meurthe-et-Moselle. Le corps repêché est « à 99% » celui de Joy : ce qu'il faut retenir de la prise de parole du procureur",
+      "resume": "Joy Valentin, 15 ans, avait disparu depuis le 24 décembre. Un corps a été retrouvé ce lundi dans le canal de la Marne au Rhin. Il s'agit « très probablement » de celui de l'adolescente, selon le procureur adjoint de la République de Nancy.",
+      "lien": "https://www.leprogres.fr/faits-divers-justice/2026/12/28/disparition-de-joy-un-corps-retrouve-suivez-la-conference-de-presse-du-procureur",
+      "date": "2026-12-28T14:13:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     },
+     {
+      "source": "DNA",
+      "titre": "Conflit. Frappes américaines sur Cuba : des discussions auront lieu avec les dirigeants cubains « aujourd'hui et demain », affirme Trump",
+      "resume": "Les États-Unis ont lancé une frappe « de précision » contre Cuba, a annoncé Donald Trump dans une publication sur son réseau social Truth Social, ce lundi. Suivez notre direct.",
+      "lien": "https://www.dna.fr/defense-guerre-conflit/2026/12/28/apres-plusieurs-jours-de-menaces-donald-trump-annonce-une-frappe-americaine-sur-le-port-de-la-havane",
+      "date": "2026-12-28T16:43:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     },
+     {
+      "source": "DNA",
+      "titre": "Meurthe-et-Moselle. Le corps repêché est « très probalement » celui de Joy : ce qu'il faut retenir de la prise de parole du procureur",
+      "resume": "Joy Valentin, 15 ans, avait disparu depuis le 24 décembre. Un corps a été retrouvé ce lundi dans le canal de la Marne au Rhin. Il s'agit « très probablement » de celui de l'adolescente, selon le procureur adjoint de la République de Nancy.",
+      "lien": "https://www.dna.fr/faits-divers-justice/2026/12/28/disparition-de-joy-un-corps-retrouve-suivez-la-conference-de-presse-du-procureur",
+      "date": "2026-12-28T14:13:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     },
+     {
+      "source": "DNA",
+      "titre": "Alsace. Disparition inquiétante dans le secteur d’Obernai : la gendarmerie lance un avis de recherche pour retrouver un homme de 30 ans",
+      "resume": "La gendarmerie lance un avis de recherche dans le cadre d’une disparition inquiétante.",
+      "lien": "https://www.dna.fr/faits-divers-justice/2026/12/27/disparition-inquietante-dans-le-secteur-d-obernai-la-gendarmerie-lance-un-avis-de-recherche-pour-retrouver-benjamin-hubsch",
+      "date": "2026-12-27T18:05:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     },
+     {
+      "source": "L'Est Républicain",
+      "titre": "Meurthe-et-Moselle. Le corps de Joy retrouvé, la thèse de l'accident reste « privilégiée »",
+      "resume": "Un corps a été retrouvé dans le cadre des recherches de Joy Valentin, cette adolescente de 15 ans portée disparue depuis le jeudi 24 décembre à 2h50, à Bauzemont, en Meurthe-et-Moselle. « Le corps est très probablement celui de Joy Valentin », a indiqué ce lundi après-midi Amaury Lacôte, procureur adjoint au tribunal judiciaire de Nancy.",
+      "lien": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/28/disparition-de-joy-pres-de-luneville-un-corps-retrouve-le-procureur-va-s-exprimer",
+      "date": "2026-12-28T12:17:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     },
+     {
+      "source": "L'Est Républicain",
+      "titre": "Conflit. Frappes américaines sur Cuba : des discussions auront lieu avec les dirigeants cubains « aujourd'hui et demain », affirme Trump",
+      "resume": "Les États-Unis ont lancé une frappe « de précision » contre Cuba, a annoncé Donald Trump dans une publication sur son réseau social Truth Social, ce lundi. Suivez notre direct.",
+      "lien": "https://www.estrepublicain.fr/defense-guerre-conflit/2026/12/28/apres-plusieurs-jours-de-menaces-donald-trump-annonce-une-frappe-americaine-sur-le-port-de-la-havane",
+      "date": "2026-12-28T16:43:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     },
+     {
+      "source": "L'Est Républicain",
+      "titre": "Cuba. « L’impression que le monde allait s’écrouler » : à La Havane, la sidération des habitants au lendemain des frappes",
+      "resume": "Les frappes américaines sur Cuba dans la nuit de dimanche à lundi ont conduit à la stupéfaction des Cubains vivant à La Havane. Témoignages.",
+      "lien": "https://www.estrepublicain.fr/defense-guerre-conflit/2026/12/28/l-impression-que-le-monde-allait-s-ecrouler-a-la-havane-la-sideration-des-habitants-au-lendemain-des-frappes",
+      "date": "2026-12-28T16:27:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     },
+     {
+      "source": "L'Est Républicain",
+      "titre": "Cuba. « Roue libre », « ambitions expansionnistes » : comment la classe politique française réagit aux frappes américaines",
+      "resume": "« Roue libre », « ambitions expansionnistes » : comment la classe politique française réagit aux frappes américaines",
+      "lien": "https://www.estrepublicain.fr/defense-guerre-conflit/2026/12/28/roue-libre-ambitions-expansionnistes-comment-la-classe-politique-francaise-reagit-aux-frappes-americaines",
+      "date": "2026-12-28T16:10:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     }
+    ],
+    "sources": [
+     "20 Minutes",
+     "20 Minutes France",
+     "BBC Afrique",
+     "BFMTV",
+     "Courrier international",
+     "DNA",
+     "France 24",
+     "France 3 Régions",
+     "Jeune Afrique",
+     "L'Est Républicain",
+     "La Dépêche",
+     "Le Figaro",
+     "Le Figaro France",
+     "Le Monde",
+     "Le Parisien",
+     "Le Progrès",
+     "Midi Libre",
+     "Nice-Matin",
+     "Ouest-France",
+     "RFI",
+     "RTS",
+     "Sud Ouest",
+     "actu.fr",
+     "franceinfo"
+    ],
+    "sig": [
+     "americ",
+     "attaqu",
+     "cuba",
+     "donald",
+     "etats",
+     "frappe",
+     "trump",
+     "unis"
+    ],
+    "score": 177.9993383863889,
+    "suite": null,
+    "pays": "Cuba",
+    "requete": "Havana Cuba",
+    "prioritaire": false,
+    "titre": "Trump menace Cuba après des frappes américaines à La Havane",
+    "texte": "À La Havane, le port a été visé par des frappes américaines ce lundi. Selon le président cubain, un blessé est à déplorer. Donald Trump affirme que toutes les options restent sur la table.",
+    "texte_long": "À La Havane, le port a été visé par des frappes américaines ce lundi. Selon le président cubain, un blessé est à déplorer. Donald Trump affirme que toutes les options restent sur la table.",
+    "flash": "À La Havane, des frappes américaines ont visé le port, faisant au moins un blessé selon La Havane, Donald Trump évoquant toutes les options.",
+    "politique": true,
+    "_chiffre_brut": {
+     "nombre": "1",
+     "legende": "blessé selon La Havane"
+    },
+    "iso": [
+     "USA",
+     "CUB"
+    ],
+    "personne": "Donald Trump",
+    "avec": null,
+    "chiffre": null,
+    "lien": {
+     "de": "USA",
+     "vers": "CUB",
+     "type": "action"
+    },
+    "hashtags": [
+     "#Cuba",
+     "#Frappes"
+    ],
+    "liens": {
+     "20 Minutes": "https://www.20minutes.fr/monde/etats-unis/4272442-20261228-attaque-contre-cuba-entre-soutien-condamnation-point-reactions-monde?at_medium=display&at_campaign=149",
+     "20 Minutes France": "https://www.20minutes.fr/monde/etats-unis/4272408-20261228-attaque-contre-cuba-position-clef-revanche-historique-minerais-rares-cherche-vraiment-washington?at_medium=display&at_campaign=149",
+     "BBC Afrique": "https://www.bbc.com/afrique/articles/cq4ggz82e4j2o?at_medium=RSS&at_campaign=rss",
+     "BFMTV": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-cuba-jamais-le-pays-n-a-elabore-de-plans-pour-attaquer-les-etats-unis-affirme-ernesto-soberon-guzma-l-ambassadeur-de-cuba-a-l-onu_VN-202612280386.html",
+     "Courrier international": "https://www.courrierinternational.com/article/vu-de-caracas-venezuela-cuba-deux-interventions-americaines-qui-portent-le-meme-sceau_298493",
+     "DNA": "https://www.dna.fr/defense-guerre-conflit/2026/12/28/apres-plusieurs-jours-de-menaces-donald-trump-annonce-une-frappe-americaine-sur-le-port-de-la-havane",
+     "France 24": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-toutes-les-options-restent-sur-la-table-dit-donald-trump-apr%C3%A8s-les-frappes",
+     "France 3 Régions": "https://france3-regions.franceinfo.fr/paris-ile-de-france/seine-et-marne/s-attaquer-aux-appellations-c-est-s-attaquer-a-un-savoir-faire-les-producteurs-de-brie-aop-de-meaux-et-de-melun-defendent-leur-fromage-face-aux-etats-unis-3472439.html",
+     "Jeune Afrique": "https://www.jeuneafrique.com/1874231/politique/attaque-americaine-contre-cuba-lafrique-du-sud-denonce-un-acte-dagression/",
+     "L'Est Républicain": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/28/disparition-de-joy-pres-de-luneville-un-corps-retrouve-le-procureur-va-s-exprimer",
+     "La Dépêche": "https://www.ladepeche.fr/2026/12/28/direct-les-etats-unis-lancent-une-frappe-de-precision-contre-cuba-annonce-trump-13722386.php",
+     "Le Figaro": "https://www.lefigaro.fr/international/300-appareils-iraniens-et-russes-la-base-navale-de-guantanamo-pour-cible-que-sait-on-du-programme-de-drones-cubain-frappe-par-les-etats-unis-20261228",
+     "Le Figaro France": "https://www.lefigaro.fr/international/attaques-a-cuba-la-havane-annonce-la-rupture-de-ses-relations-diplomatiques-avec-les-etats-unis-20261228",
+     "Le Monde": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/28/trump-se-felicite-des-bombardements-menes-a-la-havane-tandis-que-cuba-dement-avoir-developpe-des-armes-offensives-visant-les-etats-unis_6826072_6717263.html",
+     "Le Parisien": "https://www.leparisien.fr/international/etats-unis/ces-armes-pouvaient-nous-atteindre-pour-justifier-les-frappes-americaines-a-cuba-donald-trump-assure-que-lile-menacait-les-etats-unis-28-12-2026-HBLS6JT7FNGSBFJ33C7J6OCCSY.php",
+     "Le Progrès": "https://www.leprogres.fr/defense-guerre-conflit/2026/12/28/l-impression-que-le-monde-allait-s-ecrouler-a-la-havane-la-sideration-des-habitants-au-lendemain-des-frappes",
+     "Midi Libre": "https://www.midilibre.fr/2026/12/28/frappes-americaines-a-cuba-ca-ne-fait-pas-rever-270-euros-sur-un-site-chinois-les-drones-detruits-representaient-ils-vraiment-une-menace-13722891.php",
+     "Nice-Matin": "https://www.nicematin.com/societe/politique/les-frappes-de-trump-sur-cuba-largement-condamnees-a-travers-le-monde-10783236",
+     "Ouest-France": "https://www.ouest-france.fr/sante/les-etats-unis-autorisent-des-essais-cliniques-pour-determiner-si-leau-de-javel-peut-guerir-des-malades-du-cancer-55e44030-02d7-11f2-b7d9-eb0434d0b818?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "RFI": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-les-%C3%A9tats-unis-ont-lanc%C3%A9-une-frappe-de-pr%C3%A9cision-contre-cuba-selon-le-pr%C3%A9sident-donald-trump",
+     "RTS": "https://www.rts.ch/info/monde/2026/minute-par-minute/29460160.html?rts_source=rss_t",
+     "Sud Ouest": "https://www.sudouest.fr/international/frappe-americaine-contre-cuba-de-nombreux-pays-condamnent-l-attaque-de-donald-trump-sur-la-havane-32048653.php",
+     "actu.fr": "https://actu.fr/monde/le-changement-politique-doit-commencer-a-cuba-donald-trump-menace-la-havane-d-aller-jusqu-au-bout_65226975.html",
+     "franceinfo": "https://www.franceinfo.fr/monde/cuba/en-images-apres-les-frappes-americaines-a-cuba-les-habitants-de-la-havane-decouvrent-les-degats-et-ceux-de-miami-celebrent-donald-trump_8347157.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    "date_affichee": "28 décembre 2026"
+   },
+   {
+    "articles": [
+     {
+      "source": "France 24",
+      "titre": "Finlande : Poutine admet une \"défaillance technique\" après qu'un missile russe a été abattu",
+      "resume": "Le président russe, Vladimir Poutine, a échangé lundi par téléphone avec son homologue finlandais, Alexander Stubb. Il a reconnu une \"défaillance technique\" après qu'un missile de croisière russe a été abattu la semaine passée en Finlande.",
+      "lien": "https://www.france24.com/fr/europe/20261228-finlande-poutine-admet-d%C3%A9faillance-technique-apr%C3%A8s-missile-russe-abattu-russie-guerre",
+      "date": "2026-12-28T16:21:01+00:00",
+      "groupe": "France 24",
+      "image": "https://s.france24.com/media/display/01b8e664-02d7-11f2-90d3-dda51d11c6f2/w:1024/p:16x9/AP26360413175685.jpg"
+     },
+     {
+      "source": "Le Monde",
+      "titre": "Missile russe abattu en Finlande : Vladimir Poutine a reconnu une « défaillance technique », affirme la présidence finlandaise",
+      "resume": "Lors d’un appel à son initiative, le président de la Russie en a informé son homologue finlandais Alexander Stubb, lundi. Le missile identifié comme russe par Helsinki, avait été abattu dans son espace aérien le 23 décembre.",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/28/missile-russe-abattu-en-finlande-vladimir-poutine-a-reconnu-une-defaillance-technique-affirme-la-presidence-finlandaise_6826073_3210.html",
+      "date": "2026-12-28T16:47:49+00:00",
+      "groupe": "Le Monde",
+      "image": "https://img.lemde.fr/2026/12/26/559/0/5112/2556/644/322/60/0/58f5834_ftp-1-1ic2gotfbxgz-7449b36ffd24421992ebe46bdbd874a7-0-bbd52baa59c44839a42e0b5d703415e8.jpg"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "Vladimir Poutine reconnaît qu'un missile russe a bien violé l'espace aérien de la Finlande avant d'être abattu et défend la thèse d'une \"défaillance technique\"",
+      "resume": "L'incident, inédit depuis la Seconde Guerre mondiale, avait été largement condamné par l'Otan et les pays de l'Union européenne. Le président finlandais a réitéré lundi la \"gravité\" de l'intrusion aérienne et prévenu Poutine \"qu'une telle situation ne devait plus jamais se reproduire\".",
+      "lien": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-28T16:24:22+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/PYLPs9MEEwiDFzc07UTKREnOa80/0x0:4888x2749/432x243/filters:format(jpg)/2026/12/28/6b3288f103933068455593.jpg"
+     },
+     {
+      "source": "20 Minutes France",
+      "titre": "Engin volant abattu en Finlande : L’enquête confirme qu’il s’agit bien un missile russe",
+      "resume": "L’engin abattu en Finlande le mercredi 23 décembre était bien un missile de croisière russe Kh-101, d’après les conclusions de l’enquête de la police",
+      "lien": "https://www.20minutes.fr/monde/4272219-20261227-engin-volant-abattu-finlande-enquete-confirme-agit-bien-missile-russe?at_medium=display&at_campaign=149",
+      "date": "2026-12-27T20:55:51+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/q1L65FI4TbWqbaEzTg7Q7ik/1200x768_sur-cette-photo-prise-par-le-pilote-de-l-avion-de-chasse-l-endroit-ou-l-armee-de-l-air-finlandaise-a-intercepte-un-drone-presume-est-visible-dans-la-region-de-havukkamaeki-a-environ-20-kilometres-au-nord-est-de-pihtipudas-dans-le-centre-de-la-finlande-le-mercredi-23-decembre-2026-appel-via-ap-dsob103-26357548312890-2612231624"
+     },
+     {
+      "source": "BFMTV",
+      "titre": "Missile russe abattu: Vladimir Poutine reconnaît une \"défaillance technique\" auprès de la Finlande",
+      "resume": "La présidence finlandaise assure, ce lundi 28 décembre, avoir été contactée par Vladimir Poutine. Celui-ci aurait reconnu qu'une \"défaillance technique\" aurait provoqué l'égarement d'un drone abattu dans l'espace aérien du pays nordique.",
+      "lien": "https://www.bfmtv.com/international/europe/missile-russe-abattu-vladimir-poutine-reconnait-une-defaillance-technique-aupres-de-la-finlande_AD-202612280378.html",
+      "date": "2026-12-28T16:04:34+00:00",
+      "groupe": "BFMTV",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3devC6OeNQYJa4Hipj7Y5A9-sSM=/0x107:2048x1259/800x0/images/L-armee-de-l-air-finlandaise-a-intercepte-un-aeronef-sans-pilote-dans-la-region-de-Havukkamaki-a-environ-20-kilometres-au-nord-est-de-Pihtipudas-en-Finlande-centrale-le-23-decembre-2026-2407265.jpg"
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît une « défaillance technique », affirme Helsinki",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/international/missile-russe-abattu-en-finlande-vladimir-poutine-reconnait-une-defaillance-technique-affirme-helsinki-28-12-2026-CNSWYVEE6REUXCBMWXNDRE6MJQ.php",
+      "date": "2026-12-28T16:51:28.465736+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "Ouest-France",
+      "titre": "Missile de croisière russe abattu en Finlande : Vladimir Poutine admet « une défaillance technique »",
+      "resume": "Vladimir Poutine a reconnu, ce lundi 28 décembre, lors d’un appel téléphonique qu’il a demandé avec le président finlandais, que l’objet volant abattu par Helsinki était bien un missile de croisière russe. Il a évoqué une « défaillance technique ».",
+      "lien": "https://www.ouest-france.fr/europe/finlande/missile-de-croisiere-russe-abattu-en-finlande-vladimir-poutine-admet-une-defaillance-technique-08273388-02d3-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "date": "2026-12-28T16:26:11+00:00",
+      "groupe": "Ouest-France",
+      "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyY2ZhOWQ1YjMyMGQyY2ZkYTA1YjY0M2U4Y2RmMjhjYmU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=91c64b1cfc0f287c86f73ae8f1599dd9fecec5361caf5e1d964068c1f5439788"
+     },
+     {
+      "source": "Sud Ouest",
+      "titre": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît une « défaillance technique »",
+      "resume": "Le président russe Vladimir Poutine a admis lors d’un échange téléphonique avec son homologue finlandais Alexander Stubb que le missile de croisière abattu la semaine dernière avait dévié de sa trajectoire",
+      "lien": "https://www.sudouest.fr/international/missile-russe-abattu-en-finlande-vladimir-poutine-reconnait-une-defaillance-technique-32050015.php",
+      "date": "2026-12-28T16:00:17+00:00",
+      "groupe": "Sud Ouest",
+      "image": "https://media.sudouest.fr/32050015/1200x-1/poutine-economie.jpg"
+     },
+     {
+      "source": "La Dépêche",
+      "titre": "Un missile russe abattu en Finlande : \"Il s'agit d'une défaillance technique\", Vladimir Poutine livre de premières explications et reconnaît la faute du Kremlin",
+      "resume": "Vladimir Poutine a concédé ce lundi 28 décembre qu’un missile russe avait violé l’espace aérien finlandais la semaine dernière, abattu à Pyhäjärvi après 35 minutes de traque.",
+      "lien": "https://www.ladepeche.fr/2026/12/28/un-missile-russe-abattu-en-finlande-il-sagit-dune-defaillance-technique-vladimir-poutine-livre-de-premieres-explications-et-reconnait-la-faute-du-13722910.php",
+      "date": "2026-12-28T16:21:28+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.ladepeche.fr/api/v1/images/view/6b3285b7b1199c4c0104f4a0/standard/image.jpg?v=1"
+     },
+     {
+      "source": "Midi Libre",
+      "titre": "Guerre en Ukraine : un missile russe chargé d’explosifs abattu en Finlande, Vladimir Poutine reconnaît une \"défaillance technique\"",
+      "resume": "Vladimir Poutine a reconnu qu’un missile russe abattu le 23 décembre en Finlande y était entré à cause d’une défaillance technique, a indiqué lundi 28 décembre la présidence finlandaise. Alexander Stubb a prévenu...",
+      "lien": "https://www.midilibre.fr/2026/12/28/guerre-en-ukraine-un-missile-russe-charge-dexplosifs-abattu-en-finlande-vladimir-poutine-reconnait-une-defaillance-technique-13722916.php",
+      "date": "2026-12-28T16:49:37+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.midilibre.fr/api/v1/images/view/6b328de814f883a09504be1a/standard/image.jpg?v=1"
+     },
+     {
+      "source": "Le Progrès",
+      "titre": "Finlande. Missile russe abattu : Poutine a plaidé une « défaillance technique », assure Helsinki",
+      "resume": "L'engin abattu la semaine dernière était un missile de croisière russe. Vladimir Poutine a appelé son homologue finlandais ce lundi.",
+      "lien": "https://www.leprogres.fr/defense-guerre-conflit/2026/12/28/missile-russe-abattu-poutine-a-plaide-une-defaillance-technique-assure-helsinki",
+      "date": "2026-12-28T16:26:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     },
+     {
+      "source": "L'Est Républicain",
+      "titre": "Finlande. Missile russe abattu : Poutine a plaidé une « défaillance technique », assure Helsinki",
+      "resume": "L'engin abattu la semaine dernière était un missile de croisière russe. Vladimir Poutine a appelé son homologue finlandais ce lundi.",
+      "lien": "https://www.estrepublicain.fr/defense-guerre-conflit/2026/12/28/missile-russe-abattu-poutine-a-plaide-une-defaillance-technique-assure-helsinki",
+      "date": "2026-12-28T16:26:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     }
+    ],
+    "sources": [
+     "20 Minutes France",
+     "BFMTV",
+     "France 24",
+     "L'Est Républicain",
+     "La Dépêche",
+     "Le Monde",
+     "Le Parisien",
+     "Le Progrès",
+     "Midi Libre",
+     "Ouest-France",
+     "Sud Ouest",
+     "franceinfo"
+    ],
+    "sig": [
+     "abattu",
+     "defail",
+     "finlan",
+     "missil",
+     "poutin",
+     "russe",
+     "techni",
+     "vladim"
+    ],
+    "score": 132.99933784694446,
+    "suite": null,
+    "pays": "Russie",
+    "requete": "Moscow Russia",
+    "prioritaire": true,
+    "titre": "Poutine reconnaît une défaillance après le missile en Finlande",
+    "texte": "Vladimir Poutine a téléphoné au président finlandais Alexander Stubb. Il a reconnu une défaillance technique, après l'abattement d'un missile de croisière russe dans l'espace aérien finlandais.",
+    "texte_long": "Vladimir Poutine a téléphoné au président finlandais Alexander Stubb. Il a reconnu une défaillance technique, après l'abattement d'un missile de croisière russe dans l'espace aérien finlandais.",
+    "flash": "Vladimir Poutine reconnaît une défaillance technique après qu'un missile russe a été abattu dans l'espace aérien finlandais.",
+    "politique": true,
+    "_chiffre_brut": null,
+    "iso": [
+     "RUS",
+     "FIN"
+    ],
+    "personne": "Vladimir Poutine",
+    "avec": "Alexander Stubb",
+    "chiffre": null,
+    "lien": {
+     "de": "RUS",
+     "vers": "FIN",
+     "type": "echange"
+    },
+    "hashtags": [
+     "#Finlande",
+     "#Diplomatie"
+    ],
+    "liens": {
+     "20 Minutes France": "https://www.20minutes.fr/monde/4272219-20261227-engin-volant-abattu-finlande-enquete-confirme-agit-bien-missile-russe?at_medium=display&at_campaign=149",
+     "BFMTV": "https://www.bfmtv.com/international/europe/missile-russe-abattu-vladimir-poutine-reconnait-une-defaillance-technique-aupres-de-la-finlande_AD-202612280378.html",
+     "France 24": "https://www.france24.com/fr/europe/20261228-finlande-poutine-admet-d%C3%A9faillance-technique-apr%C3%A8s-missile-russe-abattu-russie-guerre",
+     "L'Est Républicain": "https://www.estrepublicain.fr/defense-guerre-conflit/2026/12/28/missile-russe-abattu-poutine-a-plaide-une-defaillance-technique-assure-helsinki",
+     "La Dépêche": "https://www.ladepeche.fr/2026/12/28/un-missile-russe-abattu-en-finlande-il-sagit-dune-defaillance-technique-vladimir-poutine-livre-de-premieres-explications-et-reconnait-la-faute-du-13722910.php",
+     "Le Monde": "https://www.lemonde.fr/international/article/2026/12/28/missile-russe-abattu-en-finlande-vladimir-poutine-a-reconnu-une-defaillance-technique-affirme-la-presidence-finlandaise_6826073_3210.html",
+     "Le Parisien": "https://www.leparisien.fr/international/missile-russe-abattu-en-finlande-vladimir-poutine-reconnait-une-defaillance-technique-affirme-helsinki-28-12-2026-CNSWYVEE6REUXCBMWXNDRE6MJQ.php",
+     "Le Progrès": "https://www.leprogres.fr/defense-guerre-conflit/2026/12/28/missile-russe-abattu-poutine-a-plaide-une-defaillance-technique-assure-helsinki",
+     "Midi Libre": "https://www.midilibre.fr/2026/12/28/guerre-en-ukraine-un-missile-russe-charge-dexplosifs-abattu-en-finlande-vladimir-poutine-reconnait-une-defaillance-technique-13722916.php",
+     "Ouest-France": "https://www.ouest-france.fr/europe/finlande/missile-de-croisiere-russe-abattu-en-finlande-vladimir-poutine-admet-une-defaillance-technique-08273388-02d3-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "Sud Ouest": "https://www.sudouest.fr/international/missile-russe-abattu-en-finlande-vladimir-poutine-reconnait-une-defaillance-technique-32050015.php",
+     "franceinfo": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    "date_affichee": "28 décembre 2026"
+   },
+   {
+    "articles": [
+     {
+      "source": "RFI",
+      "titre": "Présidentielle en France: comment David Lisnard envisage son mandat s'il est élu",
+      "resume": "En cette fin d'année 2026, David Lisnard apparaît comme le troisième homme de la présidentielle à venir, derrière Marine Le Pen et Jean-Luc Mélenchon, donnés favoris par les sondages. Le maire de Cannes va devoir confirmer au mois de janvier que sa progression n'est pas éphémère et donner à voir ce qu'il propose aux Français. Dans une interview à la revue Le Grand Continent, le candidat Nouvelle Énergie donne des pistes sur la manière dont il envisage de présider la France.",
+      "lien": "https://www.rfi.fr/fr/france/20261228-pr%C3%A9sidentielle-en-france-comment-david-lisnard-envisage-son-mandat-s-il-est-%C3%A9lu",
+      "date": "2026-12-28T14:45:05+00:00",
+      "groupe": "RFI",
+      "image": "https://s.rfi.fr/media/display/4bca90ca-02c5-11f2-abc0-93f4f5b28d02/w:1024/p:16x9/2026-12-15T113748Z-167111030-RC227PABLW51-RTRMADP-3-FRANCE-POLITICS-LISNARD.jpg"
+     },
+     {
+      "source": "Le Figaro France",
+      "titre": "Présidentielle 2027 : David Lisnard veut «rétablir le septennat, renouvelable une fois»",
+      "resume": "Dans un entretien paru ce lundi dans «Le Grand Continent», le candidat Nouvelle Énergie à l’élection présidentielle formule plusieurs propositions visant à réformer les institutions. À commencer par la fonction de président de la République.",
+      "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-veut-retablir-le-septennat-renouvelable-une-fois-20261228",
+      "date": "2026-12-28T13:51:06+00:00",
+      "groupe": "Le Figaro",
+      "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/28/47a9b63c1aeb0c61c6a3e2625afec7d8e735d12eb0d43fb49d6c27fc6ed11978.JPG"
+     },
+     {
+      "source": "Le Figaro France",
+      "titre": "Immigration : comment fonctionne le «modèle canadien» dont David Lisnard veut s’inspirer pour la France ?",
+      "resume": "DÉCRYPTAGE - Le candidat libéral a déclaré vouloir mettre en place un système de quotas avec l’objectif de diviser «par huit» le nombre de titres de séjour accordés et de booster l’économie. Pour ce faire, il prend Ottawa pour exemple.",
+      "lien": "https://www.lefigaro.fr/social/immigration-comment-fonctionne-le-modele-canadien-dont-david-lisnard-veut-s-inspirer-pour-la-france-20261228",
+      "date": "2026-12-28T09:01:53+00:00",
+      "groupe": "Le Figaro",
+      "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/22/30cb189b0faf27f113c0b418fce9696b3b0ca177e555a864c04160d2c27d4144.jpg"
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "Présidentielle 2027 : David Lisnard se dit favorable au rétablissement du septennat, et promet de recourir « largement » aux ordonnances",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-dit-pour-retablir-le-septennat-et-promet-de-recourir-largement-aux-ordonnances-28-12-2026-YNLXBFLQNBGNRJTP4O3VVPZM7Y.php",
+      "date": "2026-12-28T16:51:28.466960+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "La Dépêche",
+      "titre": "DIRECT. Présidentielle 2027 : David Lisnard souhaite rétablir le septennat présidentiel \"renouvelable une fois\" s'il est élu en avril prochain",
+      "resume": "Retrouvez les échos de la campagne de la présidentielle 2027, pour la journée du lundi 28 décembre 2026 sur ladepeche.fr",
+      "lien": "https://www.ladepeche.fr/2026/12/28/direct-presidentielle-2027-emmanuel-macron-va-presenter-ses-derniers-voeux-aux-francais-en-tant-que-president-ce-jeudi-31-decembre-13722366.php",
+      "date": "2026-12-28T13:03:21+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.ladepeche.fr/api/v1/images/view/6b323a82de6a16ae050c5a92/standard/image.jpg?v=1"
+     },
+     {
+      "source": "La Dépêche",
+      "titre": "ENTRETIEN. Présidentielle 2027 : dynamique de Lisnard, annonce attendue de Hollande, retraits de candidats... pourquoi janvier sera décisif \"Le classement de Noël n'est pas le classement final\"",
+      "resume": "À presque trois mois du scrutin de la présidentielle, le politologue Bruno Cautrès analyse les enjeux de la prochaine rentrée politique de janvier : retraits possibles à droite, dynamique de David Lisnard, incertitude...",
+      "lien": "https://www.ladepeche.fr/2026/12/28/entretien-presidentielle-2027-dynamique-de-lisnard-annonce-attendue-de-hollande-retraits-de-candidats-pourquoi-janvier-sera-decisif-le-classement-de-13721577.php",
+      "date": "2026-12-28T05:33:02+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.ladepeche.fr/api/v1/images/view/6b312831f76e65ea470ede7c/standard/image.jpg?v=1"
+     },
+     {
+      "source": "La Dépêche",
+      "titre": "Gaz, timbres, retraites, taxe attentat, DPE... tout ce qui va changer à partir du 1er janvier 2027",
+      "resume": "Plusieurs changements vont intervenir dans la vie quotidienne des Français à partir de ce 1er janvier 2027. Nouvelle année oblige, ces évolutions sont plus nombreuses que les mois précédents. La Dépêche vous les...",
+      "lien": "https://www.ladepeche.fr/2026/12/28/gaz-timbres-retraites-taxe-attentat-dpe-tout-ce-qui-va-changer-a-partir-du-1er-janvier-2027-13721559.php",
+      "date": "2026-12-28T09:00:23+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.ladepeche.fr/api/v1/images/view/6b31a950176e2b23fb07425c/standard/image.jpg?v=1"
+     },
+     {
+      "source": "Midi Libre",
+      "titre": "Présidentielle 2027 : recours aux ordonnances, interdiction du voile, retour du septennat… David Lisnard dévoile son programme",
+      "resume": "David Lisnard propose de rétablir un septennat renouvelable une fois et d’interdire le Syndicat de la magistrature. Dans un entretien publié lundi par Le Grand Continent, le candidat Nouvelle Énergie à la...",
+      "lien": "https://www.midilibre.fr/2026/12/28/presidentielle-2027-recours-aux-ordonnances-interdiction-du-voile-retour-du-septennat-david-lisnard-devoile-son-programme-13722492.php",
+      "date": "2026-12-28T10:19:35+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.midilibre.fr/api/v1/images/view/6b3236fda547f38afd074ae4/standard/image.jpg?v=1"
+     },
+     {
+      "source": "Le Progrès",
+      "titre": "Loi. Ces places de stationnement seront illégales à partir du 1er janvier : que risquez-vous ?",
+      "resume": "A partir de vendredi, au niveau national, les places situées à moins de 5 mètres en amont d'un passage piéton deviendront illégales, même si elles sont encore matérialisées au sol.",
+      "lien": "https://www.leprogres.fr/societe/2026/12/28/ces-places-de-stationnement-seront-illegales-a-partir-du-1er-janvier-que-risquez-vous",
+      "date": "2026-12-28T10:02:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     },
+     {
+      "source": "Le Progrès",
+      "titre": "Présidentielle 2027. Retour au septennat, interdiction du Syndicat de la magistrature... David Lisnard dévoile plusieurs mesures",
+      "resume": "Dans un entretien exclusif à la revue Le Grand Continent, le candidat Nouvelle Énergie à la présidentielle a promis de recourir « largement » aux ordonnances, dès l'été 2027, « comme l’a fait le Général » de Gaulle, s'il est élu.",
+      "lien": "https://www.leprogres.fr/elections/2026/12/28/retour-au-septennat-interdiction-du-syndicat-de-la-magistrature-david-lisnard-devoile-plusieurs-mesures",
+      "date": "2026-12-28T15:01:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     },
+     {
+      "source": "L'Est Républicain",
+      "titre": "Présidentielle 2027. Retour au septennat, interdiction du Syndicat de la magistrature... David Lisnard dévoile plusieurs mesures",
+      "resume": "Dans un entretien exclusif à la revue Le Grand Continent, le candidat Nouvelle Énergie à la présidentielle a promis de recourir « largement » aux ordonnances, dès l'été 2027, « comme l’a fait le Général » de Gaulle, s'il est élu.",
+      "lien": "https://www.estrepublicain.fr/elections/2026/12/28/retour-au-septennat-interdiction-du-syndicat-de-la-magistrature-david-lisnard-devoile-plusieurs-mesures",
+      "date": "2026-12-28T15:01:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     }
+    ],
+    "sources": [
+     "L'Est Républicain",
+     "La Dépêche",
+     "Le Figaro France",
+     "Le Parisien",
+     "Le Progrès",
+     "Midi Libre",
+     "RFI"
+    ],
+    "sig": [
+     "2027",
+     "david",
+     "devoil",
+     "interd",
+     "janvie",
+     "lisnar",
+     "presid",
+     "septen"
+    ],
+    "score": 97.99933818694444,
+    "suite": null,
+    "pays": "France",
+    "requete": "Paris France",
+    "prioritaire": true,
+    "titre": "David Lisnard veut rétablir le septennat présidentiel",
+    "texte": "David Lisnard, candidat à la présidentielle, se dit favorable au rétablissement du septennat, renouvelable une fois. Il propose aussi de recourir largement aux ordonnances, selon ses déclarations dans Le Grand Continent.",
+    "texte_long": "David Lisnard, candidat à la présidentielle, se dit favorable au rétablissement du septennat, renouvelable une fois. Il propose aussi de recourir largement aux ordonnances, selon ses déclarations dans Le Grand Continent.",
+    "flash": "David Lisnard, candidat à la présidentielle, se dit favorable au rétablissement du septennat, renouvelable une fois.",
+    "politique": true,
+    "_chiffre_brut": {
+     "nombre": "7",
+     "legende": "ans de mandat proposé"
+    },
+    "iso": [
+     "FRA"
+    ],
+    "personne": "David Lisnard",
+    "avec": null,
+    "chiffre": null,
+    "lien": null,
+    "hashtags": [
+     "#Institutions"
+    ],
+    "liens": {
+     "L'Est Républicain": "https://www.estrepublicain.fr/elections/2026/12/28/retour-au-septennat-interdiction-du-syndicat-de-la-magistrature-david-lisnard-devoile-plusieurs-mesures",
+     "La Dépêche": "https://www.ladepeche.fr/2026/12/28/direct-presidentielle-2027-emmanuel-macron-va-presenter-ses-derniers-voeux-aux-francais-en-tant-que-president-ce-jeudi-31-decembre-13722366.php",
+     "Le Figaro France": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-veut-retablir-le-septennat-renouvelable-une-fois-20261228",
+     "Le Parisien": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-dit-pour-retablir-le-septennat-et-promet-de-recourir-largement-aux-ordonnances-28-12-2026-YNLXBFLQNBGNRJTP4O3VVPZM7Y.php",
+     "Le Progrès": "https://www.leprogres.fr/societe/2026/12/28/ces-places-de-stationnement-seront-illegales-a-partir-du-1er-janvier-que-risquez-vous",
+     "Midi Libre": "https://www.midilibre.fr/2026/12/28/presidentielle-2027-recours-aux-ordonnances-interdiction-du-voile-retour-du-septennat-david-lisnard-devoile-son-programme-13722492.php",
+     "RFI": "https://www.rfi.fr/fr/france/20261228-pr%C3%A9sidentielle-en-france-comment-david-lisnard-envisage-son-mandat-s-il-est-%C3%A9lu"
+    },
+    "date_affichee": "28 décembre 2026"
+   },
+   {
+    "articles": [
+     {
+      "source": "franceinfo France",
+      "titre": "Paracétamol fabriqué en France : \"des retombées économiques et sociales, avec de l'emploi\", attendues par le maire de la ville d'Isère où est produit le médicament",
+      "resume": "Robert Duranton, maire de Roussillon, en Isère, a salué \"une très bonne nouvelle, importante\" pour sa commune et tout le territoire.",
+      "lien": "https://www.franceinfo.fr/sante/medicament/paracetamol-fabrique-en-france-des-retombees-economiques-et-sociales-avec-de-l-emploi-attendues-par-le-maire-de-la-ville-d-isere-ou-est-produit-le-medicament_8347115.html#xtor=RSS-3-%5Bfrance%5D",
+      "date": "2026-12-28T12:33:41+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/V_YcMio3VoYwvhryPUruLlzjMMw/0x110:2121x1304/432x243/filters:format(jpg)/2021/10/16/phpyMDNjC.jpg"
+     },
+     {
+      "source": "France 3 Régions",
+      "titre": "Usine en Isère, accord avec les laboratoires : ce qu'il faut savoir sur le paracétamol \"Made in France\" commercialisé dès juillet 2027",
+      "resume": "Lundi 28 décembre, le ministère de l’Industrie a annoncé que les premières boîtes de paracétamol \"Made in France\" arriveront dans les pharmacies en juillet 2027. Le principe actif proviendra de la nouvelle usine de Roussillon, en Isère. Un projet décidé en 2020 pour relancer la production de médicaments dans l’Hexagone.",
+      "lien": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/usine-en-isere-accord-avec-les-laboratoires-ce-qu-il-faut-savoir-sur-le-paracetamol-made-in-france-commercialise-des-juillet-2027-3472400.html",
+      "date": "2026-12-28T12:03:39+00:00",
+      "groupe": "franceinfo",
+      "image": "https://france3-regions.franceinfo.fr/image/20NdYoEkf_WtXQzAU_KN-zzkCbM/930x620/filters:format(webp)/regions/2026/12/28/6b3244f0a3e36791407777.jpg"
+     },
+     {
+      "source": "Le Monde France",
+      "titre": "Paracétamol : les premières boîtes du médicament fabriqué en France arriveront dans les pharmacies en juillet 2027",
+      "resume": "Son prix sera revalorisé de « 6 centimes d’euros » pour les industriels, « sans augmentation de prix pour le patient », a assuré le ministre délégué à l’industrie.",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/28/paracetamol-les-premieres-boites-du-medicament-fabrique-en-france-arriveront-dans-les-pharmacies-en-juillet-2027_6826043_3234.html",
+      "date": "2026-12-28T09:14:31+00:00",
+      "groupe": "Le Monde",
+      "image": "https://img.lemde.fr/2026/11/25/0/0/7488/3744/644/322/60/0/51433e3_ftp-1-r5ao00wi1mqn-afp-d8md3wg.jpg"
+     },
+     {
+      "source": "20 Minutes France",
+      "titre": "Médicaments : Des boîtes de paracétamol « Made in France » disponibles en pharmacie à partir de juillet",
+      "resume": "Après le Covid-19, un retour de la production nationale de certains médicaments avaient été décidé. Et ça commence par le paracétamol",
+      "lien": "https://www.20minutes.fr/sante/4272374-20261228-medicament-boites-paracetamol-made-in-france-pharmacie-partir-juillet?at_medium=display&at_campaign=149",
+      "date": "2026-12-28T08:09:11+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/7nbpHu2LRH6SP2B8Gi1YWCk/1200x768_hausse-annoncee-de-7-centimes-du-prix-des-boites-de-paracetamol-dafalgan-efferalgan-doliprane-a-compter-du-1er-juillet-2027-greuezfrancois-0w1a0510-credit-francois-greuez-sipa-2611271244"
+     },
+     {
+      "source": "Le Parisien",
+      "titre": "Paracétamol made in France : l’État dévoile la date de la relocalisation effective de la production",
+      "resume": "",
+      "lien": "https://www.leparisien.fr/economie/paracetamol-made-in-france-letat-devoile-la-date-de-la-relocalisation-effective-de-la-production-28-12-2026-4FK3IWEFR5EXJIO7RKY7L7ZHSA.php",
+      "date": "2026-12-28T16:51:28.467367+00:00",
+      "groupe": "Le Parisien",
+      "image": ""
+     },
+     {
+      "source": "La Dépêche",
+      "titre": "\"Une avancée historique pour le médicament le plus utilisé par les Français\" : trois industriels, dont UPSA, s'unissent pour relocaliser durablement la production de paracétamol en France",
+      "resume": "Avec le soutien du Gouvernement, SEQENS, Opella et UPSA ont conclu un accord permettant de sécuriser le lancement et la pérennité de la production française de paracétamol, depuis le principe actif jusqu'aux...",
+      "lien": "https://www.ladepeche.fr/2026/12/28/une-avancee-historique-pour-le-medicament-le-plus-utilise-par-les-francais-trois-industriels-dont-upsa-sunissent-pour-relocaliser-durablement-la-13722560.php",
+      "date": "2026-12-28T11:52:50+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.ladepeche.fr/api/v1/images/view/6b324d6005b03b2f5d00692c/standard/image.jpg?v=1"
+     },
+     {
+      "source": "Midi Libre",
+      "titre": "Enfin un paracétamol 100 % français : le ministre de l’Industrie annonce son arrivé pour juillet 2027",
+      "resume": "Les premières boîtes de paracétamol 100 % français arriveront en pharmacie en juillet 2027, annonce le ministre délégué à l’Industrie. Le prix sera relevé de six centimes pour les industriels, sans hausse pour les...",
+      "lien": "https://www.midilibre.fr/2026/12/28/enfin-un-paracetamol-100-francais-le-ministre-de-lindustrie-annonce-son-arrive-pour-juillet-2027-13722667.php",
+      "date": "2026-12-28T15:03:02+00:00",
+      "groupe": "La Dépêche",
+      "image": "https://images.midilibre.fr/api/v1/images/view/6b326597ea91a3f64c02072e/standard/image.jpg?v=1"
+     }
+    ],
+    "sources": [
+     "20 Minutes France",
+     "France 3 Régions",
+     "La Dépêche",
+     "Le Monde France",
+     "Le Parisien",
+     "Midi Libre",
+     "franceinfo France"
+    ],
+    "sig": [
+     "2027",
+     "arrive",
+     "boites",
+     "france",
+     "juille",
+     "made",
+     "medica",
+     "parace"
+    ],
+    "score": 87.9993383,
+    "suite": null,
+    "pays": "France",
+    "requete": "Paris France",
+    "prioritaire": true,
+    "titre": "Un paracétamol made in France en pharmacie dès juillet 2027",
+    "texte": "Les premières boîtes de paracétamol fabriqué en France arriveront en pharmacie en juillet 2027, selon le ministère de l'Industrie. Le principe actif sera produit dans une usine de Roussillon, en Isère.",
+    "texte_long": "Les premières boîtes de paracétamol fabriqué en France arriveront en pharmacie en juillet 2027, selon le ministère de l'Industrie. Le principe actif sera produit dans une usine de Roussillon, en Isère.",
+    "flash": "Les premières boîtes de paracétamol fabriqué en France arriveront en pharmacie en juillet 2027, selon le ministère de l'Industrie.",
+    "politique": false,
+    "_chiffre_brut": {
+     "nombre": "2027",
+     "legende": "date de mise en vente"
+    },
+    "iso": [
+     "FRA"
+    ],
+    "personne": null,
+    "avec": null,
+    "chiffre": null,
+    "lien": null,
+    "hashtags": [
+     "#Industrie"
+    ],
+    "liens": {
+     "20 Minutes France": "https://www.20minutes.fr/sante/4272374-20261228-medicament-boites-paracetamol-made-in-france-pharmacie-partir-juillet?at_medium=display&at_campaign=149",
+     "France 3 Régions": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/usine-en-isere-accord-avec-les-laboratoires-ce-qu-il-faut-savoir-sur-le-paracetamol-made-in-france-commercialise-des-juillet-2027-3472400.html",
+     "La Dépêche": "https://www.ladepeche.fr/2026/12/28/une-avancee-historique-pour-le-medicament-le-plus-utilise-par-les-francais-trois-industriels-dont-upsa-sunissent-pour-relocaliser-durablement-la-13722560.php",
+     "Le Monde France": "https://www.lemonde.fr/economie/article/2026/12/28/paracetamol-les-premieres-boites-du-medicament-fabrique-en-france-arriveront-dans-les-pharmacies-en-juillet-2027_6826043_3234.html",
+     "Le Parisien": "https://www.leparisien.fr/economie/paracetamol-made-in-france-letat-devoile-la-date-de-la-relocalisation-effective-de-la-production-28-12-2026-4FK3IWEFR5EXJIO7RKY7L7ZHSA.php",
+     "Midi Libre": "https://www.midilibre.fr/2026/12/28/enfin-un-paracetamol-100-francais-le-ministre-de-lindustrie-annonce-son-arrive-pour-juillet-2027-13722667.php",
+     "franceinfo France": "https://www.franceinfo.fr/sante/medicament/paracetamol-fabrique-en-france-des-retombees-economiques-et-sociales-avec-de-l-emploi-attendues-par-le-maire-de-la-ville-d-isere-ou-est-produit-le-medicament_8347115.html#xtor=RSS-3-%5Bfrance%5D"
+    },
+    "date_affichee": "28 décembre 2026"
+   },
+   {
+    "articles": [
+     {
+      "source": "France 24",
+      "titre": "L'armée libanaise ouvre une enquête après de puissantes explosions à Beyrouth",
+      "resume": "Les puissantes explosions qui ont secoué, tôt lundi matin, la banlieue sud de Beyrouth, fief du mouvement pro-iranien Hezbollah, ont été provoquées par un incendie, selon l'armée libanaise. Une enquête a été ouverte.",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261228-armee-libanaise-enquete-explosions-beyrouth-hezbollah",
+      "date": "2026-12-28T13:16:04+00:00",
+      "groupe": "France 24",
+      "image": "https://s.france24.com/media/display/1d57d2b2-02bf-11f2-8b3e-c96e65c7c051/w:1024/p:16x9/AFP-20261228-AA-28122026-3100973-v1-HighRes-3PowerfulExplosionsRockBeirutasSout.jpg"
+     },
+     {
+      "source": "RFI",
+      "titre": "Liban: des explosions retentissent au sud de Beyrouth, le Hezbollah invoque un accident industriel",
+      "resume": "Trois puissantes explosions ont secoué tôt lundi 28 décembre au matin la banlieue sud de Beyrouth, fief du Hezbollah. Le mouvement pro-iranien a invoqué un accident industriel après avoir de nouveau bloqué d'importantes routes de la capitale, au lendemain de frappes israéliennes.",
+      "lien": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-des-explosions-retentissent-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
+      "date": "2026-12-28T05:27:25+00:00",
+      "groupe": "RFI",
+      "image": "https://s.rfi.fr/media/display/ed2088cc-027e-11f2-98eb-93f4f5b28d02/w:1024/p:16x9/AFP-20261228-E3GN9JZ-v1-HighRes-LebanonPolitics.jpg"
+     },
+     {
+      "source": "franceinfo",
+      "titre": "Après l'incendie à l'origine des explosions à Beyrouth, l'armée libanaise enquête sur les causes",
+      "resume": "\"Selon des informations préliminaires, un incendie s'est déclaré dans un immeuble du quartier Madi, provoquant plusieurs explosions à l'intérieur du bâtiment\", a détaillé l'armée dans un communiqué.",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/apres-l-incendie-a-l-origine-des-explosions-a-beyrouth-l-armee-libanaise-enquete-sur-les-causes_8347133.html#xtor=RSS-3-%5Bmonde%5D",
+      "date": "2026-12-28T13:09:40+00:00",
+      "groupe": "franceinfo",
+      "image": "https://www.franceinfo.fr/pictures/KBQtbJi9JVGnvzNPFxuitc6zN_k/0x749:5712x3962/432x243/filters:format(jpg)/2026/12/28/6b325eac17025488705265.jpg"
+     },
+     {
+      "source": "RTS",
+      "titre": "A Beyrouth, un incendie provoque de puissantes explosions dans un fief du Hezbollah",
+      "resume": "Des déflagrations entendues à des kilomètres, un immeuble ravagé par les flammes et des voitures calcinées: la banlieue sud de Beyrouth, fief du Hezbollah, a été secouée tôt lundi matin par des explosions provoquées par un incendie, aux causes encore indéterminées.",
+      "lien": "https://www.rts.ch/info/monde/2026/article/beyrouth-trois-explosions-dues-a-un-accident-industriel-29460095.html?rts_source=rss_t",
+      "date": "2026-12-28T15:12:00+00:00",
+      "groupe": "RTS",
+      "image": "https://img.rts.ch/articles/2026/image/d61cc098-29460094.image?w=320&h=180"
+     },
+     {
+      "source": "20 Minutes",
+      "titre": "Liban : De fortes explosions à Beyrouth, le Hezbollah évoque un accident industriel et non une frappe israélienne",
+      "resume": "Plusieurs explosions ont été entendues dans le sud de Beyrouth. Israël nie avoir frappé le Liban et le Hezbollah évoque un accident industriel qui n’a fait aucun blessé",
+      "lien": "https://www.20minutes.fr/monde/4272379-20261228-liban-fortes-explosions-beyrouth-hezbollah-evoque-accident-industriel-non-frappe-israelienne?at_medium=display&at_campaign=149",
+      "date": "2026-12-28T08:51:48+00:00",
+      "groupe": "20 Minutes",
+      "image": "https://img.20mn.fr/74UPHQtTSWOvFvOpn86hxyk/1200x768_des-membres-du-hezbollah-et-des-secouristes-se-rassemblent-sur-le-site-d-une-explosion-a-dahiyeh-dans-la-banlieue-sud-de-beyrouth-au-liban-le-lundi-28-decembre-2026-ap-photo-hassan-ammar-has105-26362082603555-2612280322"
+     },
+     {
+      "source": "Le Progrès",
+      "titre": "Liban. De puissantes explosions à Beyrouth dans un fief du Hezbollah, un incendie en serait à l'origine",
+      "resume": "Le mouvement pro-iranien a évoqué un accident industriel dans une usine de chaussures, mais l'armée n'a pas confirmé à ce stade cette thèse.",
+      "lien": "https://www.leprogres.fr/defense-guerre-conflit/2026/12/28/de-puissantes-explosions-a-beyrouth-dans-un-fief-du-hezbollah-un-incendie-en-serait-a-l-origine",
+      "date": "2026-12-28T13:36:00+00:00",
+      "groupe": "EBRA",
+      "image": ""
+     }
+    ],
+    "sources": [
+     "20 Minutes",
+     "France 24",
+     "Le Progrès",
+     "RFI",
+     "RTS",
+     "franceinfo"
+    ],
+    "sig": [
+     "accide",
+     "armee",
+     "beyrou",
+     "explos",
+     "hezbol",
+     "incend",
+     "liban",
+     "puissa"
+    ],
+    "score": 81.34143069805555,
+    "suite": null,
+    "pays": "Liban",
+    "requete": "Beirut Lebanon",
+    "prioritaire": true,
+    "titre": "Beyrouth : un incendie provoque des explosions dans la banlieue sud",
+    "texte": "À Beyrouth, de fortes explosions ont secoué tôt lundi la banlieue sud, fief du Hezbollah. Selon l'armée libanaise, elles ont été provoquées par un incendie dans un immeuble, et une enquête est ouverte.",
+    "texte_long": "À Beyrouth, de fortes explosions ont secoué tôt lundi la banlieue sud, fief du Hezbollah. Selon l'armée libanaise, elles ont été provoquées par un incendie dans un immeuble, et une enquête est ouverte.",
+    "flash": "À Beyrouth, un incendie dans un immeuble de la banlieue sud a provoqué de fortes explosions, selon l'armée libanaise qui enquête.",
+    "politique": false,
+    "_chiffre_brut": null,
+    "iso": [
+     "LBN"
+    ],
+    "personne": null,
+    "avec": null,
+    "chiffre": null,
+    "lien": null,
+    "hashtags": [
+     "#Liban",
+     "#Incendie"
+    ],
+    "liens": {
+     "20 Minutes": "https://www.20minutes.fr/monde/4272379-20261228-liban-fortes-explosions-beyrouth-hezbollah-evoque-accident-industriel-non-frappe-israelienne?at_medium=display&at_campaign=149",
+     "France 24": "https://www.france24.com/fr/moyen-orient/20261228-armee-libanaise-enquete-explosions-beyrouth-hezbollah",
+     "Le Progrès": "https://www.leprogres.fr/defense-guerre-conflit/2026/12/28/de-puissantes-explosions-a-beyrouth-dans-un-fief-du-hezbollah-un-incendie-en-serait-a-l-origine",
+     "RFI": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-des-explosions-retentissent-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
+     "RTS": "https://www.rts.ch/info/monde/2026/article/beyrouth-trois-explosions-dues-a-un-accident-industriel-29460095.html?rts_source=rss_t",
+     "franceinfo": "https://www.franceinfo.fr/monde/proche-orient/liban/apres-l-incendie-a-l-origine-des-explosions-a-beyrouth-l-armee-libanaise-enquete-sur-les-causes_8347133.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    "date_affichee": "28 décembre 2026"
+   }
+  ],
+  "mode": "anthropic",
+  "semaine": false,
+  "cree": "2026-12-28T16:51:51.664810+00:00",
+  "decision": null
+ }
+]
