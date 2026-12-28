@@ -1,146 +1,6 @@
 [
  {
   "sig": [
-   "beyrou",
-   "chef",
-   "frappe",
-   "hezbol",
-   "israel",
-   "liban",
-   "milita",
-   "mort"
-  ],
-  "date": "2026-12-27T16:51:38.828470+00:00",
-  "titre": "Le Hezbollah annonce la mort de son chef militaire au Liban"
- },
- {
-  "sig": [
-   "blesse",
-   "bouscu",
-   "camero",
-   "concer",
-   "franca",
-   "morts",
-   "rappeu",
-   "tiakol"
-  ],
-  "date": "2026-12-27T16:51:38.828479+00:00",
-  "titre": "Au Cameroun, une bousculade fait au moins 21 morts"
- },
- {
-  "sig": [
-   "170",
-   "bhv",
-   "defini",
-   "dernie",
-   "existe",
-   "grand",
-   "magasi",
-   "paris"
-  ],
-  "date": "2026-12-27T16:51:38.828483+00:00",
-  "titre": "Le BHV ferme définitivement ses portes à Paris"
- },
- {
-  "sig": [
-   "2027",
-   "candid",
-   "dois",
-   "guadel",
-   "meetin",
-   "presid",
-   "riner",
-   "teddy"
-  ],
-  "date": "2026-12-27T16:51:38.828485+00:00",
-  "titre": "Teddy Riner lance sa campagne présidentielle en Guadeloupe"
- },
- {
-  "sig": [
-   "antigo",
-   "aviv",
-   "gouver",
-   "heurts",
-   "israel",
-   "manife",
-   "millie",
-   "tel"
-  ],
-  "date": "2026-12-27T16:51:38.828488+00:00",
-  "titre": "Tel-Aviv : heurts lors d'une manifestation antigouvernementale"
- },
- {
-  "sig": [
-   "beyrou",
-   "chef",
-   "frappe",
-   "hezbol",
-   "israel",
-   "liban",
-   "milita",
-   "mort"
-  ],
-  "date": "2026-12-27T17:02:54.966356+00:00",
-  "titre": "Le Hezbollah annonce la mort de son chef militaire au Liban"
- },
- {
-  "sig": [
-   "blesse",
-   "bouscu",
-   "camero",
-   "concer",
-   "franca",
-   "morts",
-   "rappeu",
-   "tiakol"
-  ],
-  "date": "2026-12-27T17:02:54.966371+00:00",
-  "titre": "Au Cameroun, une bousculade fait au moins 21 morts"
- },
- {
-  "sig": [
-   "170",
-   "bhv",
-   "defini",
-   "dernie",
-   "existe",
-   "grand",
-   "magasi",
-   "paris"
-  ],
-  "date": "2026-12-27T17:02:54.966374+00:00",
-  "titre": "Le BHV ferme définitivement ses portes à Paris"
- },
- {
-  "sig": [
-   "2027",
-   "candid",
-   "dois",
-   "guadel",
-   "meetin",
-   "presid",
-   "riner",
-   "teddy"
-  ],
-  "date": "2026-12-27T17:02:54.966377+00:00",
-  "titre": "Teddy Riner lance sa campagne présidentielle en Guadeloupe"
- },
- {
-  "sig": [
-   "antigo",
-   "aviv",
-   "gouver",
-   "heurts",
-   "israel",
-   "manife",
-   "millie",
-   "tel"
-  ],
-  "date": "2026-12-27T17:02:54.966379+00:00",
-  "titre": "Tel-Aviv : heurts lors d'une manifestation antigouvernementale"
- },
- {
-  "sig": [
    "americ",
    "attaqu",
    "cuba",
@@ -150,7 +10,7 @@
    "trump",
    "unis"
   ],
-  "date": "2026-12-28T16:51:51.668858+00:00",
+  "date": "2026-12-28T18:15:03.623340+00:00",
   "titre": "Trump menace Cuba après des frappes américaines à La Havane"
  },
  {
@@ -164,7 +24,7 @@
    "techni",
    "vladim"
   ],
-  "date": "2026-12-28T16:51:51.668867+00:00",
+  "date": "2026-12-28T18:15:03.623355+00:00",
   "titre": "Poutine reconnaît une défaillance après le missile en Finlande"
  },
  {
@@ -178,7 +38,7 @@
    "presid",
    "septen"
   ],
-  "date": "2026-12-28T16:51:51.668870+00:00",
+  "date": "2026-12-28T18:15:03.623359+00:00",
   "titre": "David Lisnard veut rétablir le septennat présidentiel"
  },
  {
@@ -192,7 +52,7 @@
    "medica",
    "parace"
   ],
-  "date": "2026-12-28T16:51:51.668873+00:00",
+  "date": "2026-12-28T18:15:03.623361+00:00",
   "titre": "Un paracétamol made in France en pharmacie dès juillet 2027"
  },
  {
@@ -206,7 +66,7 @@
    "liban",
    "puissa"
   ],
-  "date": "2026-12-28T16:51:51.668875+00:00",
+  "date": "2026-12-28T18:15:03.623364+00:00",
   "titre": "Beyrouth : un incendie provoque des explosions dans la banlieue sud"
  }
 ]
