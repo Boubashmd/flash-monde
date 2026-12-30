@@ -4,76 +4,6 @@
    "americ",
    "attaqu",
    "cuba",
-   "donald",
-   "etats",
-   "frappe",
-   "trump",
-   "unis"
-  ],
-  "date": "2026-12-28T18:15:03.623340+00:00",
-  "titre": "Trump menace Cuba après des frappes américaines à La Havane"
- },
- {
-  "sig": [
-   "abattu",
-   "defail",
-   "finlan",
-   "missil",
-   "poutin",
-   "russe",
-   "techni",
-   "vladim"
-  ],
-  "date": "2026-12-28T18:15:03.623355+00:00",
-  "titre": "Poutine reconnaît une défaillance après le missile en Finlande"
- },
- {
-  "sig": [
-   "2027",
-   "david",
-   "devoil",
-   "interd",
-   "janvie",
-   "lisnar",
-   "presid",
-   "septen"
-  ],
-  "date": "2026-12-28T18:15:03.623359+00:00",
-  "titre": "David Lisnard veut rétablir le septennat présidentiel"
- },
- {
-  "sig": [
-   "2027",
-   "arrive",
-   "boites",
-   "france",
-   "juille",
-   "made",
-   "medica",
-   "parace"
-  ],
-  "date": "2026-12-28T18:15:03.623361+00:00",
-  "titre": "Un paracétamol made in France en pharmacie dès juillet 2027"
- },
- {
-  "sig": [
-   "accide",
-   "armee",
-   "beyrou",
-   "explos",
-   "hezbol",
-   "incend",
-   "liban",
-   "puissa"
-  ],
-  "date": "2026-12-28T18:15:03.623364+00:00",
-  "titre": "Beyrouth : un incendie provoque des explosions dans la banlieue sud"
- },
- {
-  "sig": [
-   "americ",
-   "attaqu",
-   "cuba",
    "etats",
    "frappe",
    "onu",
@@ -208,5 +138,145 @@
   ],
   "date": "2026-12-29T17:00:56.282001+00:00",
   "titre": "Le président du BHV sera jugé pour travail dissimulé"
+ },
+ {
+  "sig": [
+   "autori",
+   "cancer",
+   "feu",
+   "haute",
+   "medica",
+   "pancre",
+   "rembou",
+   "sante"
+  ],
+  "date": "2026-12-30T16:51:34.795093+00:00",
+  "titre": "La HAS favorable au remboursement d'un traitement du pancréas"
+ },
+ {
+  "sig": [
+   "130",
+   "1er",
+   "attend",
+   "eric",
+   "janvie",
+   "jusqu",
+   "rafale",
+   "tempet"
+  ],
+  "date": "2026-12-30T16:51:34.795101+00:00",
+  "titre": "La tempête Éric perturbe les TER le 1er janvier"
+ },
+ {
+  "sig": [
+   "abattu",
+   "bandit",
+   "cannes",
+   "corse",
+   "figure",
+   "grand",
+   "joseph",
+   "mencon"
+  ],
+  "date": "2026-12-30T16:51:34.795104+00:00",
+  "titre": "Cannes : Joseph Menconi, figure du banditisme corse, abattu"
+ },
+ {
+  "sig": [
+   "assemb",
+   "cybera",
+   "lecorn",
+   "nation",
+   "pirata",
+   "sebast",
+   "site",
+   "veut"
+  ],
+  "date": "2026-12-30T16:51:34.795106+00:00",
+  "titre": "Une cyberattaque rend le site de l'Assemblée inaccessible"
+ },
+ {
+  "sig": [
+   "americ",
+   "cuba",
+   "donald",
+   "etats",
+   "frappe",
+   "guerre",
+   "trump",
+   "unis"
+  ],
+  "date": "2026-12-30T16:51:34.795108+00:00",
+  "titre": "Cuba : Washington et ses alliés soutiennent les frappes"
+ },
+ {
+  "sig": [
+   "autori",
+   "cancer",
+   "feu",
+   "haute",
+   "medica",
+   "pancre",
+   "rembou",
+   "sante"
+  ],
+  "date": "2026-12-30T17:19:25.662105+00:00",
+  "titre": "La HAS favorable au remboursement d'un traitement du pancréas"
+ },
+ {
+  "sig": [
+   "130",
+   "1er",
+   "attend",
+   "eric",
+   "janvie",
+   "jusqu",
+   "rafale",
+   "tempet"
+  ],
+  "date": "2026-12-30T17:19:25.662117+00:00",
+  "titre": "La tempête Éric perturbe les TER le 1er janvier"
+ },
+ {
+  "sig": [
+   "abattu",
+   "bandit",
+   "cannes",
+   "corse",
+   "figure",
+   "grand",
+   "joseph",
+   "mencon"
+  ],
+  "date": "2026-12-30T17:19:25.662119+00:00",
+  "titre": "Cannes : Joseph Menconi, figure du banditisme corse, abattu"
+ },
+ {
+  "sig": [
+   "assemb",
+   "cybera",
+   "lecorn",
+   "nation",
+   "pirata",
+   "sebast",
+   "site",
+   "veut"
+  ],
+  "date": "2026-12-30T17:19:25.662121+00:00",
+  "titre": "Une cyberattaque rend le site de l'Assemblée inaccessible"
+ },
+ {
+  "sig": [
+   "americ",
+   "cuba",
+   "donald",
+   "etats",
+   "frappe",
+   "guerre",
+   "trump",
+   "unis"
+  ],
+  "date": "2026-12-30T17:19:25.662123+00:00",
+  "titre": "Cuba : Washington et ses alliés soutiennent les frappes"
  }
 ]
