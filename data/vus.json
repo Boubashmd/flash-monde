@@ -1,146 +1,6 @@
 [
  {
   "sig": [
-   "autori",
-   "cancer",
-   "feu",
-   "haute",
-   "medica",
-   "pancre",
-   "rembou",
-   "sante"
-  ],
-  "date": "2026-12-30T16:51:34.795093+00:00",
-  "titre": "La HAS favorable au remboursement d'un traitement du pancréas"
- },
- {
-  "sig": [
-   "130",
-   "1er",
-   "attend",
-   "eric",
-   "janvie",
-   "jusqu",
-   "rafale",
-   "tempet"
-  ],
-  "date": "2026-12-30T16:51:34.795101+00:00",
-  "titre": "La tempête Éric perturbe les TER le 1er janvier"
- },
- {
-  "sig": [
-   "abattu",
-   "bandit",
-   "cannes",
-   "corse",
-   "figure",
-   "grand",
-   "joseph",
-   "mencon"
-  ],
-  "date": "2026-12-30T16:51:34.795104+00:00",
-  "titre": "Cannes : Joseph Menconi, figure du banditisme corse, abattu"
- },
- {
-  "sig": [
-   "assemb",
-   "cybera",
-   "lecorn",
-   "nation",
-   "pirata",
-   "sebast",
-   "site",
-   "veut"
-  ],
-  "date": "2026-12-30T16:51:34.795106+00:00",
-  "titre": "Une cyberattaque rend le site de l'Assemblée inaccessible"
- },
- {
-  "sig": [
-   "americ",
-   "cuba",
-   "donald",
-   "etats",
-   "frappe",
-   "guerre",
-   "trump",
-   "unis"
-  ],
-  "date": "2026-12-30T16:51:34.795108+00:00",
-  "titre": "Cuba : Washington et ses alliés soutiennent les frappes"
- },
- {
-  "sig": [
-   "autori",
-   "cancer",
-   "feu",
-   "haute",
-   "medica",
-   "pancre",
-   "rembou",
-   "sante"
-  ],
-  "date": "2026-12-30T17:19:25.662105+00:00",
-  "titre": "La HAS favorable au remboursement d'un traitement du pancréas"
- },
- {
-  "sig": [
-   "130",
-   "1er",
-   "attend",
-   "eric",
-   "janvie",
-   "jusqu",
-   "rafale",
-   "tempet"
-  ],
-  "date": "2026-12-30T17:19:25.662117+00:00",
-  "titre": "La tempête Éric perturbe les TER le 1er janvier"
- },
- {
-  "sig": [
-   "abattu",
-   "bandit",
-   "cannes",
-   "corse",
-   "figure",
-   "grand",
-   "joseph",
-   "mencon"
-  ],
-  "date": "2026-12-30T17:19:25.662119+00:00",
-  "titre": "Cannes : Joseph Menconi, figure du banditisme corse, abattu"
- },
- {
-  "sig": [
-   "assemb",
-   "cybera",
-   "lecorn",
-   "nation",
-   "pirata",
-   "sebast",
-   "site",
-   "veut"
-  ],
-  "date": "2026-12-30T17:19:25.662121+00:00",
-  "titre": "Une cyberattaque rend le site de l'Assemblée inaccessible"
- },
- {
-  "sig": [
-   "americ",
-   "cuba",
-   "donald",
-   "etats",
-   "frappe",
-   "guerre",
-   "trump",
-   "unis"
-  ],
-  "date": "2026-12-30T17:19:25.662123+00:00",
-  "titre": "Cuba : Washington et ses alliés soutiennent les frappes"
- },
- {
-  "sig": [
    "1er",
    "2027",
    "eric",
@@ -278,5 +138,145 @@
   ],
   "date": "2026-12-31T16:57:38.234851+00:00",
   "titre": "Crans-Montana : un an après l'incendie, victimes toujours marquées"
+ },
+ {
+  "sig": [
+   "blesse",
+   "explos",
+   "feu",
+   "joie",
+   "nouvel",
+   "oise",
+   "six",
+   "ukrain"
+  ],
+  "date": "2027-01-01T16:51:37.472314+00:00",
+  "titre": "Kiev et Moscou s'accusent de violer la trêve du Nouvel An"
+ },
+ {
+  "sig": [
+   "americ",
+   "attaqu",
+   "castro",
+   "cuba",
+   "donald",
+   "presid",
+   "raul",
+   "trump"
+  ],
+  "date": "2027-01-01T16:51:37.472334+00:00",
+  "titre": "Raul Castro affirme que Cuba peut surmonter les obstacles"
+ },
+ {
+  "sig": [
+   "crans",
+   "drame",
+   "hommag",
+   "incend",
+   "montan",
+   "nuit",
+   "suisse",
+   "victim"
+  ],
+  "date": "2027-01-01T16:51:37.472338+00:00",
+  "titre": "Crans-Montana : un an après, hommage officiel aux victimes"
+ },
+ {
+  "sig": [
+   "000",
+   "electr",
+   "eric",
+   "foyers",
+   "prives",
+   "rafale",
+   "tempet",
+   "vigila"
+  ],
+  "date": "2027-01-01T16:51:37.472340+00:00",
+  "titre": "La tempête Éric prive des dizaines de milliers de foyers d'électricité"
+ },
+ {
+  "sig": [
+   "bande",
+   "dont",
+   "enfant",
+   "frappe",
+   "gaza",
+   "israel",
+   "morts",
+   "tirs"
+  ],
+  "date": "2027-01-01T16:51:37.472342+00:00",
+  "titre": "Gaza : au moins quinze morts dans des frappes israéliennes"
+ },
+ {
+  "sig": [
+   "blesse",
+   "explos",
+   "feu",
+   "joie",
+   "nouvel",
+   "oise",
+   "six",
+   "ukrain"
+  ],
+  "date": "2027-01-01T16:57:47.517885+00:00",
+  "titre": "Kiev et Moscou s'accusent de violer la trêve du Nouvel An"
+ },
+ {
+  "sig": [
+   "americ",
+   "attaqu",
+   "castro",
+   "cuba",
+   "donald",
+   "presid",
+   "raul",
+   "trump"
+  ],
+  "date": "2027-01-01T16:57:47.517896+00:00",
+  "titre": "Raul Castro affirme que Cuba peut surmonter les obstacles"
+ },
+ {
+  "sig": [
+   "crans",
+   "drame",
+   "hommag",
+   "incend",
+   "montan",
+   "nuit",
+   "suisse",
+   "victim"
+  ],
+  "date": "2027-01-01T16:57:47.517899+00:00",
+  "titre": "Crans-Montana : un an après, hommage officiel aux victimes"
+ },
+ {
+  "sig": [
+   "000",
+   "electr",
+   "eric",
+   "foyers",
+   "prives",
+   "rafale",
+   "tempet",
+   "vigila"
+  ],
+  "date": "2027-01-01T16:57:47.517901+00:00",
+  "titre": "La tempête Éric prive des dizaines de milliers de foyers d'électricité"
+ },
+ {
+  "sig": [
+   "bande",
+   "dont",
+   "enfant",
+   "frappe",
+   "gaza",
+   "israel",
+   "morts",
+   "tirs"
+  ],
+  "date": "2027-01-01T16:57:47.517903+00:00",
+  "titre": "Gaza : au moins quinze morts dans des frappes israéliennes"
  }
 ]
