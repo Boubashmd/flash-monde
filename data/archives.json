@@ -2673,5 +2673,260 @@
   ],
   "youtube": "Alk8wxIXWmM",
   "yt_attente": null
+ },
+ {
+  "date": "2027-01-02T17:08:29.827859+00:00",
+  "edition": "2027-01-02T17:51:14.240204+01:00",
+  "semaine": false,
+  "titre": "Washington et Tel-Aviv frappent l'Iran, Téhéran riposte",
+  "texte": "Suite des frappes contre l'Iran : plus d'un millier de cibles visées selon l'armée américaine. Au moins cent soixante et un morts et plusieurs centaines de blessés, d'après un dernier bilan.",
+  "iso": [
+   "USA",
+   "ISR",
+   "IRN"
+  ],
+  "pays": "États-Unis",
+  "sources": [
+   "20 Minutes",
+   "20 Minutes France",
+   "BBC Afrique",
+   "BFMTV",
+   "Courrier international",
+   "DNA",
+   "France 24",
+   "L'Est Républicain",
+   "La Dépêche",
+   "Le Dauphiné",
+   "Le Figaro",
+   "Le Figaro France",
+   "Le Monde",
+   "Le Parisien",
+   "Le Progrès",
+   "Midi Libre",
+   "Nice-Matin",
+   "RFI",
+   "RTS",
+   "Sud Ouest",
+   "actu.fr",
+   "franceinfo"
+  ],
+  "liens": {
+   "20 Minutes": "https://www.20minutes.fr/monde/4273088-20270102-suisse-trafic-aerien-fortement-perturbe-probleme-communications-radio?at_medium=display&at_campaign=149",
+   "20 Minutes France": "https://www.20minutes.fr/monde/etats-unis/4272922-20270102-etats-unis-deteste-etre-antiheros-democrates-prennent-congres-va-pouvoir-faire-donald-trump?at_medium=display&at_campaign=149",
+   "BBC Afrique": "https://www.bbc.com/afrique/articles/cmlyy39ejw43o?at_medium=RSS&at_campaign=rss",
+   "BFMTV": "https://www.bfmtv.com/international/moyen-orient/iran/video-apres-les-frappes-en-iran-un-drone-frappe-l-ambassade-americaine-a-bagdad_VN-202701020243.html",
+   "Courrier international": "https://www.courrierinternational.com/article/verbatim-trump-multiplie-les-accusations-contre-l-iran-et-sa-meilleure-arme-les-democrates_299412",
+   "DNA": "https://www.dna.fr/defense-guerre-conflit/2027/01/02/les-etats-unis-et-israel-frappent-de-nouveau-l-iran-qui-annonce-une-riposte",
+   "France 24": "https://www.france24.com/fr/france/20270102-france-partis-gauche-rn-fustigent-intervention-am%C3%A9ricano-isra%C3%A9lienne-iran",
+   "L'Est Républicain": "https://www.estrepublicain.fr/defense-guerre-conflit/2027/01/02/les-etats-unis-et-israel-frappent-de-nouveau-l-iran-qui-annonce-une-riposte",
+   "La Dépêche": "https://www.ladepeche.fr/2027/01/02/direct-guerre-en-iran-donald-trump-confirme-la-reprise-des-frappes-teheran-riposte-et-demande-une-reunion-durgence-de-lonu-13728406.php",
+   "Le Dauphiné": "https://www.ledauphine.com/defense-guerre-conflit/2027/01/02/les-etats-unis-et-israel-frappent-de-nouveau-l-iran-qui-annonce-une-riposte",
+   "Le Figaro": "https://www.lefigaro.fr/international/appel-a-la-desescalade-la-communaute-internationale-condamne-fermement-la-reprise-des-hostilites-au-moyen-orient-20270102",
+   "Le Figaro France": "https://www.lefigaro.fr/international/mere-de-toutes-les-bombes-guide-supreme-cible-pays-du-golfe-touches-le-recit-de-la-nuit-ou-la-guerre-en-iran-a-redemarre-20270102",
+   "Le Monde": "https://www.lemonde.fr/international/article/2027/01/02/iran-les-principaux-sites-touches-par-les-bombardements-israelo-americains-et-les-pays-vises-par-la-riposte-iranienne-en-infographie_6827496_3210.html",
+   "Le Parisien": "https://www.leparisien.fr/international/iran/guerre-en-iran-emmanuel-macron-annonce-lenvoi-dune-fregate-de-defense-aerienne-afin-dassurer-la-protection-de-chypre-02-01-2027-R5PWWHPESJF7HDXCVV2IZLTESE.php",
+   "Le Progrès": "https://www.leprogres.fr/defense-guerre-conflit/2027/01/02/les-etats-unis-et-israel-frappent-de-nouveau-l-iran-qui-annonce-une-riposte",
+   "Midi Libre": "https://www.midilibre.fr/2027/01/02/guerre-en-iran-au-moins-161-morts-en-iran-le-sort-de-khamenei-incertain-des-ambassades-americaines-frappees-ce-que-lon-sait-13728703.php",
+   "Nice-Matin": "https://www.nicematin.com/societe/conflits/emmanuel-macron-envoie-la-fregate-forbin-basee-a-toulon-pour-proteger-chypre-face-aux-frappes-iraniennes-10785061",
+   "RFI": "https://www.rfi.fr/fr/moyen-orient/20270102-frappes-en-iran-les-%C3%A9tats-unis-utilisent-la-m%C3%A8re-de-toutes-bombes-la-gbu-43-b",
+   "RTS": "https://www.rts.ch/info/monde/2027/minute-par-minute/29464299.html?rts_source=rss_t",
+   "Sud Ouest": "https://www.sudouest.fr/ile-de-france/paris/frappes-sur-l-iran-qu-est-ce-que-la-moab-la-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis-32085709.php",
+   "actu.fr": "https://actu.fr/ile-de-france/paris_75056/frappes-en-iran-ces-lieux-a-paris-que-laurent-nunez-demande-au-prefet-de-police-de-surveiller-particulierement_65241265.html",
+   "franceinfo": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/plus-de-1-000-cibles-le-chef-d-etat-major-americain-detaille-le-deroulement-des-bombardements-en-iran_8353652.html#xtor=RSS-3-%5Bmonde%5D"
+  },
+  "score": 187.99931767194445,
+  "personne": "Donald Trump",
+  "sig": [
+   "americ",
+   "etats",
+   "frappe",
+   "guerre",
+   "iran",
+   "israel",
+   "trump",
+   "unis"
+  ],
+  "youtube": "KfyURbuSSTI",
+  "yt_attente": null
+ },
+ {
+  "date": "2027-01-02T17:08:29.827873+00:00",
+  "edition": "2027-01-02T17:51:14.240204+01:00",
+  "semaine": false,
+  "titre": "La tempête Éric prive 350 000 foyers de courant",
+  "texte": "En France, la tempête Éric a fait au moins cinq blessés, dont deux graves. Samedi matin, environ trois cent cinquante mille foyers étaient encore privés d'électricité. La vigilance rouge a été levée dans les Landes et en Gironde.",
+  "iso": [
+   "FRA"
+  ],
+  "pays": "France",
+  "sources": [
+   "BFMTV",
+   "L'Est Républicain",
+   "La Dépêche",
+   "Le Figaro France",
+   "Le Parisien",
+   "Le Progrès",
+   "Midi Libre",
+   "Nice-Matin",
+   "Ouest-France",
+   "RFI",
+   "Sud Ouest",
+   "actu.fr"
+  ],
+  "liens": {
+   "BFMTV": "https://www.bfmtv.com/meteo/intemperies/tempete-eric-la-france-balayee-par-des-vents-violents-et-des-pluies-diluviennes-plusieurs-blesses-recenses_AD-202701020222.html",
+   "L'Est Républicain": "https://www.estrepublicain.fr/environnement/2027/01/02/la-tempete-eric-fait-envoler-une-partie-du-toit-d-un-hotel-restaurant-ses-chambres-toutes-neuves-menacees",
+   "La Dépêche": "https://www.ladepeche.fr/2027/01/02/tempete-eric-un-homme-retrouve-mort-dans-un-fosse-rempli-deau-en-lot-et-garonne-13728739.php",
+   "Le Figaro France": "https://www.lefigaro.fr/meteo/vents-violents-pluies-exceptionnelles-avalanches-la-france-entame-l-annee-sous-les-assauts-de-la-tempete-eric-20270101",
+   "Le Parisien": "https://www.leparisien.fr/paris-75/tempete-eric-a-paris-un-echafaudage-de-plusieurs-metres-seffondre-sur-un-bus-02-01-2027-E2BEV5PPFBFOTEXGT76V4I6HZQ.php",
+   "Le Progrès": "https://www.leprogres.fr/environnement/2027/01/02/un-samedi-rouge-dans-le-sens-des-retours-circulation-difficile-sur-les-routes-du-departement",
+   "Midi Libre": "https://www.midilibre.fr/2027/01/02/tempete-eric-un-sexagenaire-retrouve-mort-noye-dans-un-fosse-une-femme-toujours-portee-disparue-dans-la-region-13728809.php",
+   "Nice-Matin": "https://www.nicematin.com/meteo/la-plus-grande-prudence-apres-la-tempete-eric-les-trains-repartent-en-france-mais-la-ligne-des-alpes-reste-interrompue-en-provence-alpes-cote-d-azur-10785031",
+   "Ouest-France": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-350-000-foyers-restent-toujours-prives-delectricite-ce-samedi-matin-voici-les-regions-les-plus-touchees-fbca9532-068b-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "RFI": "https://www.rfi.fr/fr/france/20270101-routes-coup%C3%A9es-trains-annul%C3%A9s-pannes-de-courant-la-temp%C3%AAte-%C3%A9ric-perturbe-le-d%C3%A9but-d-ann%C3%A9e-en-france",
+   "Sud Ouest": "https://www.sudouest.fr/environnement/meteo/intemperies/tempetes/en-images-et-videos-tempete-eric-des-milliers-de-sinistres-dans-le-sud-ouest-a-cause-de-la-montee-des-eaux-32088167.php",
+   "actu.fr": "https://actu.fr/nouvelle-aquitaine/bordeaux_33063/la-tempete-eric-deferle-en-gironde-une-personne-agee-est-morte-de-nombreuses-evacuations-et-routes-fermees_65240647.html"
+  },
+  "score": 127.99931767527778,
+  "personne": null,
+  "sig": [
+   "dispar",
+   "electr",
+   "eric",
+   "foyers",
+   "france",
+   "routes",
+   "tempet",
+   "toujou"
+  ],
+  "youtube": "KfyURbuSSTI",
+  "yt_attente": null
+ },
+ {
+  "date": "2027-01-02T17:08:29.827879+00:00",
+  "edition": "2027-01-02T17:51:14.240204+01:00",
+  "semaine": false,
+  "titre": "Nouvel An : 821 véhicules incendiés, 552 interpellations",
+  "texte": "Pour la Saint-Sylvestre, le ministère de l'Intérieur recense huit cent vingt et un véhicules brûlés, contre onze cent soixante-treize l'an passé. Les interpellations atteignent cinq cent cinquante-deux, et au moins cinquante agents ont été blessés.",
+  "iso": [
+   "FRA"
+  ],
+  "pays": "France",
+  "sources": [
+   "La Dépêche",
+   "Midi Libre",
+   "Nice-Matin",
+   "Sud Ouest",
+   "franceinfo faits divers"
+  ],
+  "liens": {
+   "La Dépêche": "https://www.ladepeche.fr/2027/01/01/nouvel-an-moins-de-voitures-incendiees-50-policiers-et-gendarmes-blesses-quel-est-le-bilan-de-la-nuit-du-reveillon-dapres-les-autorites-13727513.php",
+   "Midi Libre": "https://www.midilibre.fr/2027/01/01/nouvel-an-821-vehicules-incendies-552-interpellations-et-plus-de-1-100-tirs-de-mortiers-le-bilan-de-la-saint-sylvestre-en-france-13727524.php",
+   "Nice-Matin": "https://www.nicematin.com/faits-divers/deuxieme-nuit-de-violences-urbaines-a-l-ariane-a-nice-cinq-interpellations-dont-trois-mineurs-et-un-crs-blesse-10785049",
+   "Sud Ouest": "https://www.sudouest.fr/justice/bilan-de-la-saint-sylvestre-821-vehicules-brules-et-1-100-tirs-de-mortiers-plus-de-500-arrestations-32083001.php",
+   "franceinfo faits divers": "https://www.franceinfo.fr/faits-divers/le-ministere-de-l-interieur-a-recense-821-vehicules-brules-552-interpellations-et-50-agents-blesses-lors-de-la-nuit-de-la-saint-sylvestre_8352794.html#xtor=RSS-3-%5Bfaits-divers%5D"
+  },
+  "score": 86.008626135,
+  "personne": null,
+  "sig": [
+   "821",
+   "bilan",
+   "blesse",
+   "interp",
+   "mortie",
+   "nuit",
+   "saint",
+   "sylves"
+  ],
+  "youtube": "KfyURbuSSTI",
+  "yt_attente": null
+ },
+ {
+  "date": "2027-01-02T17:08:29.827885+00:00",
+  "edition": "2027-01-02T17:51:14.240204+01:00",
+  "semaine": false,
+  "titre": "Un sapeur-pompier de 29 ans meurt dans un incendie à Longwy",
+  "texte": "À Longwy, un sapeur-pompier professionnel de vingt-neuf ans est mort lors d'un incendie d'immeuble.",
+  "iso": [
+   "FRA"
+  ],
+  "pays": "France",
+  "sources": [
+   "20 Minutes France",
+   "L'Est Républicain",
+   "La Dépêche",
+   "Le Parisien",
+   "Le Progrès",
+   "Midi Libre",
+   "Nice-Matin",
+   "Sud Ouest",
+   "franceinfo France",
+   "franceinfo faits divers"
+  ],
+  "liens": {
+   "20 Minutes France": "https://www.20minutes.fr/faits_divers/4273077-20270102-lorraine-pompier-29-ans-meurt-intervenant-incendie-autre-grievement-blesse?at_medium=display&at_campaign=149",
+   "L'Est Républicain": "https://www.estrepublicain.fr/faits-divers-justice/2027/01/02/mort-d-un-pompier-en-intervention-a-longwy-bastien-baudesson-de-chanville-d-arc-combattait-les-flammes-avec-son-binome",
+   "La Dépêche": "https://www.ladepeche.fr/2027/01/02/on-est-sous-le-choc-un-ancien-pilote-dairbus-et-maire-ariegeois-perd-la-vie-dans-un-violent-accident-avec-un-camion-dans-une-zone-commerciale-de-foix-13728681.php",
+   "Le Parisien": "https://www.leparisien.fr/faits-divers/meurthe-et-moselle-il-accomplissait-son-devoir-un-sapeur-pompier-de-29-ans-perd-tragiquement-la-vie-dans-un-violent-incendie-a-longwy-02-01-2027-5JHZPAAJQJDMNPCQWEADZVU3LQ.php",
+   "Le Progrès": "https://www.leprogres.fr/faits-divers-justice/2027/01/02/un-sapeur-pompier-professionnel-meurt-dans-l-incendie-d-une-pharmacie-a-longwy",
+   "Midi Libre": "https://www.midilibre.fr/2027/01/02/un-pompier-de-29-ans-meurt-dans-un-immeuble-en-feu-son-binome-de-28-ans-grievement-intoxique-et-hospitalise-apres-le-drame-13728559.php",
+   "Nice-Matin": "https://www.nicematin.com/faits-divers/la-nation-tout-entiere-est-a-leurs-cotes-un-sapeur-pompier-de-29-ans-meurt-dans-l-incendie-d-un-immeuble-a-longwy-son-binome-de-28-ans-gravement-blesse-10785018",
+   "Sud Ouest": "https://www.sudouest.fr/societe/securite/un-sapeur-pompier-de-29-ans-decede-dans-un-violent-incendie-en-lorraine-32085575.php",
+   "franceinfo France": "https://www.franceinfo.fr/faits-divers/un-sapeur-pompier-professionnel-est-mort-en-meurthe-et-moselle-lors-d-une-intervention-sur-un-incendie-a-longwy_8353391.html#xtor=RSS-3-%5Bfrance%5D",
+   "franceinfo faits divers": "https://www.franceinfo.fr/faits-divers/un-sapeur-pompier-professionnel-est-mort-en-meurthe-et-moselle-lors-d-une-intervention-sur-un-incendie-a-longwy_8353391.html#xtor=RSS-3-%5Bfaits-divers%5D"
+  },
+  "score": 82.99931752472222,
+  "personne": null,
+  "sig": [
+   "incend",
+   "interv",
+   "longwy",
+   "meurth",
+   "mosell",
+   "pompie",
+   "sapeur",
+   "violen"
+  ],
+  "youtube": "KfyURbuSSTI",
+  "yt_attente": null
+ },
+ {
+  "date": "2027-01-02T17:08:29.827888+00:00",
+  "edition": "2027-01-02T17:51:14.240204+01:00",
+  "semaine": false,
+  "titre": "Daniel Fasquelle quitte Retailleau et rallie David Lisnard",
+  "texte": "Daniel Fasquelle, trésorier de la campagne de Bruno Retailleau, annonce son ralliement à David Lisnard pour la présidentielle.",
+  "iso": [
+   "FRA"
+  ],
+  "pays": "France",
+  "sources": [
+   "L'Est Républicain",
+   "La Dépêche",
+   "Le Figaro France",
+   "Le Parisien",
+   "Nice-Matin"
+  ],
+  "liens": {
+   "L'Est Républicain": "https://www.estrepublicain.fr/elections/2027/01/02/david-lisnard-a-nettement-creuse-l-ecart-dans-les-sondages-le-vice-president-des-republicains-lache-bruno-retailleau",
+   "La Dépêche": "https://www.ladepeche.fr/2027/01/02/presidentielle-2027-comment-gerald-darmanin-tente-daider-edouard-philippe-toujours-devance-par-david-lisnard-dans-les-sondages-13727400.php",
+   "Le Figaro France": "https://www.lefigaro.fr/elections/presidentielles/plus-de-temps-a-perdre-faisons-bloc-derriere-david-lisnard-daniel-fasquelle-annonce-son-ralliement-en-appelant-les-lr-a-le-suivre-20270102",
+   "Le Parisien": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-retailleau-vire-le-tresorier-de-sa-campagne-daniel-fasquelle-apres-lannone-de-son-ralliement-a-david-lisnard-02-01-2027-BSF3QSNXLNAYTJCYQKGISTGD3A.php",
+   "Nice-Matin": "https://www.nicematin.com/societe/politique/mon-devoir-d-homme-de-droite-est-d-aider-david-lisnard-a-gagner-le-tresorier-de-campagne-de-bruno-retailleau-rallie-le-maire-de-cannes-pour-la-presidentielle-10785035"
+  },
+  "score": 72.99931736527778,
+  "personne": "David Lisnard",
+  "sig": [
+   "2027",
+   "aider",
+   "bruno",
+   "david",
+   "lisnar",
+   "presid",
+   "rallie",
+   "retail"
+  ],
+  "youtube": "KfyURbuSSTI",
+  "yt_attente": null
  }
 ]
